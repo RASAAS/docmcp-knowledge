@@ -6,6 +6,18 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### MDCG 2026-7：Eudamed技术文档评估报告与PSUR评价指南
+
+**2026-11-26** | EU MDR/IVDR | 法规更新 | !!! HIGH
+
+欧盟委员会发布了新的MDR指南MDCG 2026-7，内容涉及Eudamed技术文档评估报告和定期安全更新报告（PSUR）评价。该指南适用于依据《医疗器械法规》开展符合性评估和上市后监督的公告机构与制造商。相关方应审查该指南，确保其Eudamed提交、技术文档评估和PSUR评价符合建议的格式和内容要求。
+
+**标签**: `technical_documentation`, `psur`, `eudamed`
+
+[查看来源 (European Commission)](https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en)
+
+---
+
 ### 欧盟委员会发布医疗器械协调评估试点网络研讨会录像
 
 **2026-11-13** | EU MDR/IVDR | 法规更新 | !! MEDIUM

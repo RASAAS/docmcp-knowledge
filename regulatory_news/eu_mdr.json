@@ -1,7 +1,32 @@
 {
   "framework": "eu_mdr",
-  "last_updated": "2026-11-15T23:18:56Z",
+  "last_updated": "2026-11-29T00:10:11Z",
   "items": [
+    {
+      "id": "eu_mdr_20261129_mdcg_2026_7_guidance_on_technical_documentation_assessment_r",
+      "framework": "eu_mdr",
+      "category": "regulation_update",
+      "title": {
+        "en": "MDCG 2026-7: Guidance on Technical Documentation Assessment Report and PSUR Evaluation for Eudamed",
+        "zh": "MDCG 2026-7：Eudamed技术文档评估报告与PSUR评价指南"
+      },
+      "summary": {
+        "en": "The European Commission has issued MDCG 2026-7, a new MDR guidance document on the Technical Documentation Assessment Report and Periodic Safety Update Report (PSUR) evaluation for Eudamed. It targets notified bodies and manufacturers involved in conformity assessment and post-market surveillance under the Medical Devices Regulation. Stakeholders should review the guidance to align their Eudamed submissions, technical documentation assessments, and PSUR evaluations with the recommended format and content.",
+        "zh": "欧盟委员会发布了新的MDR指南MDCG 2026-7，内容涉及Eudamed技术文档评估报告和定期安全更新报告（PSUR）评价。该指南适用于依据《医疗器械法规》开展符合性评估和上市后监督的公告机构与制造商。相关方应审查该指南，确保其Eudamed提交、技术文档评估和PSUR评价符合建议的格式和内容要求。"
+      },
+      "source_url": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
+      "source_name": "European Commission",
+      "published_date": "2026-11-26",
+      "detected_date": "2026-11-29T00:10:11Z",
+      "importance": "high",
+      "tags": [
+        "technical_documentation",
+        "psur",
+        "eudamed"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "eu_mdr_20261115_ec_publishes_recording_of_webinar_on_pilot_coordinated_asses",
       "framework": "eu_mdr",

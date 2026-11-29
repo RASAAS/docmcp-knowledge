@@ -6,6 +6,18 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### MDCG 2026-7: Guidance on Technical Documentation Assessment Report and PSUR Evaluation for Eudamed
+
+**2026-11-26** | EU MDR/IVDR | Regulation Update | !!! HIGH
+
+The European Commission has issued MDCG 2026-7, a new MDR guidance document on the Technical Documentation Assessment Report and Periodic Safety Update Report (PSUR) evaluation for Eudamed. It targets notified bodies and manufacturers involved in conformity assessment and post-market surveillance under the Medical Devices Regulation. Stakeholders should review the guidance to align their Eudamed submissions, technical documentation assessments, and PSUR evaluations with the recommended format and content.
+
+**Tags**: `technical_documentation`, `psur`, `eudamed`
+
+[View Source (European Commission)](https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en)
+
+---
+
 ### EC Publishes Recording of Webinar on Pilot Coordinated Assessment for Medical Devices
 
 **2026-11-13** | EU MDR/IVDR | Regulation Update | !! MEDIUM
