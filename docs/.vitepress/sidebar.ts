@@ -3988,7 +3988,7 @@ export default {
       ]
     },
     {
-      "text": "EU MDR 合规动态 (27)",
+      "text": "EU MDR 合规动态 (28)",
       "collapsed": true,
       "items": [
         {
@@ -4046,6 +4046,10 @@ export default {
         {
           "text": "IVDR分类规则指南第五次修订：体外诊断医疗器械风险等级再评估与符合性评定路径调整",
           "link": "/zh/insights/eu-mdr-updates/fifth-revision-of-ivdr-classification-rules-risk-class-re-evaluation-and-conform"
+        },
+        {
+          "text": "从“申报合规”到“全生命周期证据治理”：MDCG 2026-7对Eudamed技术文档评估报告与PSUR评价的深层规制逻辑",
+          "link": "/zh/insights/eu-mdr-updates/from-filing-compliance-to-lifecycle-evidence-governance-the-regulatory-rationale"
         },
         {
           "text": "从两年试点到制度成型：欧盟医疗器械协调评估机制的运行实践与合规路径",

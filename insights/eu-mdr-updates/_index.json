@@ -1,8 +1,23 @@
 {
   "category": "insights/eu-mdr-updates",
-  "last_updated": "2026-11-15",
-  "count": 27,
+  "last_updated": "2026-11-29",
+  "count": 28,
   "entries": [
+    {
+      "id": "insights-from-filing-compliance-to-lifecycle-evidence-governance-the-regulatory-rationale",
+      "title": {
+        "zh": "从“申报合规”到“全生命周期证据治理”：MDCG 2026-7对Eudamed技术文档评估报告与PSUR评价的深层规制逻辑",
+        "en": "From Filing Compliance to Lifecycle Evidence Governance: The Regulatory Rationale of MDCG 2026-7 for Eudamed Technical Documentation Assessment Reports and PSUR Evaluation"
+      },
+      "published_date": "2026-11-26",
+      "subcategory": "eu-mdr-updates",
+      "source_url": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
+      "excerpt": {
+        "zh": "## 一、政策背景与出台意义  2026年11月26日，欧盟委员会医疗器械协调组（MDCG）发布MDCG 2026-7《Eudamed技术文档评估报告与PSUR评价指南》。该指南并非在《医疗器械法规》（EU）2017/745（MDR）之外新设法定实体，而是在MDR第52条、第56条、第86条、第92条以及Annex IX、Annex X、Annex XI等符合性评估和上市后监督要求的基础上，对两个",
+        "en": "## 1. Policy Background & Significance  On 26 November 2026, the Medical Device Coordination Group (MDCG) of the European Commission published MDCG 2026-7, “Guidance on Technical Documentation Assessm"
+      },
+      "status": "active"
+    },
     {
       "id": "insights-nine-category-harmonised-standards-upgrade-under-the-eu-mdr-presumption-of-confo",
       "title": {

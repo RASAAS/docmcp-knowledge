@@ -1,14 +1,14 @@
 ---
 title: EU MDR 合规动态
-generated: '2026-11-15'
-doc_count: 27
+generated: '2026-11-29'
+doc_count: 28
 ---
 
 # EU MDR 合规动态
 
 <!-- AUTO-GENERATED: do not edit below this line -->
 
-> 共 **27** 篇文档，最后更新：2026-11-15
+> 共 **28** 篇文档，最后更新：2026-11-29
 
 | 文档名称 | 文号 | 发布年份 |
 |----------|------|----------|
@@ -29,6 +29,7 @@ doc_count: 27
 | [EUDAMED数据库分阶段实施政策重要更新解读](/zh/insights/eu-mdr-updates/eudamed-implementation-phases) |  | 2025 |
 | [官方指南：EUDAMED UDI/器械模块操作详解](/zh/insights/eu-mdr-updates/eudamed-udi-user-guide-v3110) |  | 2025 |
 | [IVDR分类规则指南第五次修订：体外诊断医疗器械风险等级再评估与符合性评定路径调整](/zh/insights/eu-mdr-updates/fifth-revision-of-ivdr-classification-rules-risk-class-re-evaluation-and-conform) |  | 2026 |
+| [从“申报合规”到“全生命周期证据治理”：MDCG 2026-7对Eudamed技术文档评估报告与PSUR评价的深层规制逻辑](/zh/insights/eu-mdr-updates/from-filing-compliance-to-lifecycle-evidence-governance-the-regulatory-rationale) |  | 2026 |
 | [从两年试点到制度成型：欧盟医疗器械协调评估机制的运行实践与合规路径](/zh/insights/eu-mdr-updates/from-two-year-pilot-to-institutionalization-operational-practice-and-compliance) |  | 2026 |
 | [EUDAMED强制使用下SS(C)P管理职责转移：制造商直接上传时代的合规准备与三大关键时间节点](/zh/insights/eu-mdr-updates/management-transfer-of-ss-c-p-in-eudamed-after-mandatory-use-compliance-preparat) |  | 2026 |
 | [MDCG 2019-6 Rev5关于公告机构要求问答解析](/zh/insights/eu-mdr-updates/mdcg-2019-6-rev5) |  | 2025 |

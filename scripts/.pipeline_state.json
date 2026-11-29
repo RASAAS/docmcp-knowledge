@@ -97,7 +97,14 @@
       "subcategory": "eu-mdr-updates",
       "has_fulltext": false,
       "timestamp": "2026-11-15T23:23:20.832877"
+    },
+    "eu_mdr_20261129_mdcg_2026_7_guidance_on_technical_documentation_assessment_r": {
+      "status": "published",
+      "slug": "from-filing-compliance-to-lifecycle-evidence-governance-the-regulatory-rationale",
+      "subcategory": "eu-mdr-updates",
+      "has_fulltext": false,
+      "timestamp": "2026-11-29T00:12:23.103021"
     }
   },
-  "last_run": "2026-11-15T23:23:23.833124"
+  "last_run": "2026-11-29T00:12:26.103641"
 }
