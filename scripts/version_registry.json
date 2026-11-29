@@ -215,7 +215,7 @@
       "history": []
     }
   },
-  "last_updated": "2026-11-28T01:43:09.839646",
+  "last_updated": "2026-11-29T00:09:59.299396",
   "_schema_version": "1.0",
   "_description": "Version registry for regulatory documents tracked by docmcp-knowledge. Each entry tracks current version and full history. Updated automatically by fetch_updates.py when LLM confirms a version change."
 }
