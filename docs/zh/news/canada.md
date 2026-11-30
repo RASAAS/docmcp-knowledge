@@ -6,6 +6,90 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### 加拿大卫生部更新心血管系统医疗器械科学咨询委员会页面
+
+**2026-11-30** | Health Canada | 法规更新 | !! MEDIUM
+
+加拿大卫生部更新了心血管系统医疗器械科学咨询委员会网页。更新内容包括委员会最新信息，例如成员名单和会议记录。心血管医疗器械制造商和法规事务人员应查阅该页面，了解与注册申报和合规相关的变化。
+
+**标签**: `health_canada`, `cardiovascular_devices`, `advisory_committee`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/corporate/about-health-canada/public-engagement/external-advisory-bodies/medical-devices-used-cardiovascular-system.html)
+
+---
+
+### 加拿大卫生部更新医疗器械认可标准清单
+
+**2026-11-30** | Health Canada | 法规更新 | !! MEDIUM
+
+加拿大卫生部更新了医疗器械认可标准清单，此次检测到三个新增页面条目。更新可能涉及《医疗器械法规》下认可标准的增加或修订。在加拿大市场销售医疗器械的制造商和申办方应审查更新后的清单，确定适用的新认可标准，并根据需要更新技术文件或符合性声明，以保持合规。
+
+**标签**: `health_canada`, `recognized_standards`, `medical_devices`, `regulatory_update`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/standards/list-recognized.html)
+
+---
+
+### 医疗器械机构许可证申请表(FRM-0292)及指南(GUI-0016)更新
+
+**2026-11-30** | Health Canada | 法规更新 | !! MEDIUM
+
+本合规公告介绍加拿大卫生部对医疗器械机构许可证（MDEL）申请表FRM-0292及指南文件GUI-0016的更新。持有或申请MDEL的加拿大医疗器械制造商、进口商和分销商应查阅修订后的表格和指南，确保提交内容符合最新要求。相关方应使用更新后的文件进行新申请、续证和变更，并核实许可证信息准确。
+
+**标签**: `medical_device_establishment_licence`, `health_canada`, `regulatory_update`, `mdel`, `guidance_update`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/medical-devices-compliance-bulletin/updates-application-form-0292-gui-0016.html)
+
+---
+
+### 加拿大卫生部发布Medline品牌病床、护栏、床垫及配件性能召回警示
+
+**2026-11-25** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部已就Medline品牌病床、护栏、床垫及配件发布医疗器械召回/警示，原因为性能相关问题。使用这些Medline产品的医疗机构、护理人员和患者可能受到影响。相关用户应查阅官方召回通知，确认受影响型号或批次，并遵循建议的纠正或缓解措施，包括联系Medline或供应商。
+
+**标签**: `medical_device_recall`, `health_canada`, `patient_safety`, `performance_issue`, `hospital_beds`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/medline-brand-beds-rails-mattresses-and-accessories)
+
+---
+
+### Clef des Champs Inc.多种天然保健品因微生物污染超标被召回
+
+**2026-11-25** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部发布召回警报，多种Clef des Champs Inc.天然保健品因检测发现微生物污染超出规格而被召回。消费者应立即停止使用受影响产品，并退回购买点或按当地规定处置。如已使用相关产品并出现健康问题，应咨询医疗专业人员。
+
+**标签**: `natural_health_product`, `microbial_contamination`, `safety_recall`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/various-clef-champs-inc-natural-health-products-out-specification-microbial)
+
+---
+
+### 加拿大卫生部SmartPort植入式输液港兼容性警示
+
+**2026-11-25** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部针对SmartPort植入式输液港发布了一项与器械兼容性相关的召回/警示。该通知涉及使用受影响SmartPort植入式输液港的医疗机构和患者。相关用户应查看召回通知，识别受影响库存，并按建议进行兼容性检查或采取纠正措施。
+
+**标签**: `medical_device_recall`, `implantable_port`, `device_compatibility`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/smartport-implantable-ports)
+
+---
+
+### 加拿大卫生部召回Novum IQ注射泵：性能问题
+
+**2026-11-25** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部针对Novum IQ注射泵发布了一项医疗器械召回/警示，原因是性能问题。使用该注射泵的医疗机构和生物医学工程人员应查阅加拿大卫生部通知，核对受影响序列号或批号（如列出），并采取风险缓解、停用或退回等必要措施。
+
+**标签**: `health_canada`, `syringe_pump`, `performance_issue`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/novum-iq-syringe-pump)
+
+---
+
 ### 加拿大卫生部召回FP3D™树脂：性能问题
 
 **2026-10-21** | Health Canada | 安全通报 | !!! HIGH

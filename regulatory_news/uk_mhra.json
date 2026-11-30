@@ -1,7 +1,109 @@
 {
   "framework": "uk_mhra",
-  "last_updated": "2026-10-26T23:06:37Z",
+  "last_updated": "2026-11-30T01:16:28Z",
   "items": [
+    {
+      "id": "uk_mhra_20261130_mhra_safety_roundup_november_2026_latest_medicines_and_medic",
+      "framework": "uk_mhra",
+      "category": "safety_communication",
+      "title": {
+        "en": "MHRA Safety Roundup: November 2026 – Latest Medicines and Medical Device Safety Advice",
+        "zh": "MHRA发布2026年11月安全综述：药品与医疗器械安全建议"
+      },
+      "summary": {
+        "en": "The UK MHRA has published its November 2026 Safety Roundup, summarising the latest safety advice for users of medicines and medical devices. This periodic update is intended for healthcare professionals, patients, and device users, and highlights recent safety signals, alerts, and guidance. Affected stakeholders should review the roundup and implement any recommended actions relevant to their products or practice.",
+        "zh": "英国MHRA发布了2026年11月安全综述，汇总面向药品和医疗器械用户的最新安全建议。该定期更新面向医疗专业人员、患者和设备用户，重点介绍近期安全信号、警示和指南。相关方应查阅该综述，并针对其产品或实践采取建议的措施。"
+      },
+      "source_url": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026",
+      "source_name": "MHRA (UK)",
+      "published_date": "2026-11-26",
+      "detected_date": "2026-11-30T01:13:18Z",
+      "importance": "medium",
+      "tags": [
+        "mhra",
+        "safety_roundup",
+        "medical_devices",
+        "medicines_safety",
+        "post_market_surveillance"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "uk_mhra_20261130_field_safety_notices_16_to_20_november_2026",
+      "framework": "uk_mhra",
+      "category": "safety_communication",
+      "title": {
+        "en": "Field Safety Notices: 16 to 20 November 2026",
+        "zh": "2026年11月16日至20日现场安全通知"
+      },
+      "summary": {
+        "en": "The MHRA has published its weekly list of field safety notices (FSNs) for 16 to 20 November 2026, containing seven new entries. These notices alert healthcare providers, distributors, and manufacturers to medical device safety issues requiring attention. Affected parties should review the listed notices and implement any recommended corrective actions promptly.",
+        "zh": "MHRA发布了2026年11月16日至20日当周的现场安全通知清单，包含7条新通知。这些通知提醒医疗机构、分销商和制造商关注需要处理的医疗器械安全问题。相关方应尽快查阅所列通知并执行建议的纠正措施。"
+      },
+      "source_url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026",
+      "source_name": "MHRA (UK)",
+      "published_date": "2026-11-24",
+      "detected_date": "2026-11-30T01:13:29Z",
+      "importance": "high",
+      "tags": [
+        "field_safety_notice",
+        "mhra",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "uk_mhra_20261130_uk_mhra_field_safety_notices_9_13_november_2026",
+      "framework": "uk_mhra",
+      "category": "safety_communication",
+      "title": {
+        "en": "UK MHRA Field Safety Notices: 9–13 November 2026",
+        "zh": "英国MHRA 2026年11月9日至13日现场安全通告"
+      },
+      "summary": {
+        "en": "This item is the UK MHRA's weekly compilation of Field Safety Notices published between 9 and 13 November 2026. It lists seven new safety notices affecting medical devices and/or medicinal products in the UK market. Healthcare providers, device users, and regulatory affairs teams should review the listed notices and implement any manufacturer-required actions or risk mitigations promptly.",
+        "zh": "本条目为英国MHRA于2026年11月9日至13日发布的现场安全通告汇总。其中列出7项新的安全通告，涉及在英国市场的医疗器械和/或药品。相关医疗机构、设备使用者及法规事务团队应及时查阅所列通告，并按制造商要求采取纠正或风险控制措施。"
+      },
+      "source_url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-9-to-13-november-2026",
+      "source_name": "MHRA (UK)",
+      "published_date": "2026-11-17",
+      "detected_date": "2026-11-30T01:13:43Z",
+      "importance": "high",
+      "tags": [
+        "field_safety_notice",
+        "mhra",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "uk_mhra_20261130_mhra_field_safety_notices_2_to_6_november_2026_7_new_device",
+      "framework": "uk_mhra",
+      "category": "safety_communication",
+      "title": {
+        "en": "MHRA Field Safety Notices: 2 to 6 November 2026 – 7 New Device Alerts",
+        "zh": "MHRA发布2026年11月2日至6日现场安全通告（7项新警报）"
+      },
+      "summary": {
+        "en": "The UK MHRA has published its weekly list of Field Safety Notices (FSNs) for 2 to 6 November 2026, covering 7 new entries. These notices alert healthcare providers and users to device-related safety issues and required corrective actions. Affected organisations should review the listed notices, identify impacted devices, and implement the manufacturer’s recommended actions promptly. Regulatory affairs and vigilance teams should monitor these alerts for compliance and incident reporting.",
+        "zh": "英国MHRA发布了2026年11月2日至6日的现场安全通告（FSN）周列表，包含7条新条目。通告旨在提醒医疗机构和用户关注器械相关安全问题及所需纠正措施。相关机构应查阅通告、识别受影响器械并尽快执行制造商建议的措施。法规事务和警戒团队应跟踪这些警报以确保合规和事件报告。"
+      },
+      "source_url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-from-02-to-06-november2026",
+      "source_name": "MHRA (UK)",
+      "published_date": "2026-11-10",
+      "detected_date": "2026-11-30T01:13:54Z",
+      "importance": "high",
+      "tags": [
+        "field_safety_notice",
+        "mhra",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "uk_mhra_20261026_uk_government_confirms_indefinite_recognition_of_ce_marked_m",
       "framework": "uk_mhra",

@@ -6,6 +6,54 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### MHRA发布2026年11月安全综述：药品与医疗器械安全建议
+
+**2026-11-26** | UK MHRA | 安全通报 | !! MEDIUM
+
+英国MHRA发布了2026年11月安全综述，汇总面向药品和医疗器械用户的最新安全建议。该定期更新面向医疗专业人员、患者和设备用户，重点介绍近期安全信号、警示和指南。相关方应查阅该综述，并针对其产品或实践采取建议的措施。
+
+**标签**: `mhra`, `safety_roundup`, `medical_devices`, `medicines_safety`, `post_market_surveillance`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026)
+
+---
+
+### 2026年11月16日至20日现场安全通知
+
+**2026-11-24** | UK MHRA | 安全通报 | !!! HIGH
+
+MHRA发布了2026年11月16日至20日当周的现场安全通知清单，包含7条新通知。这些通知提醒医疗机构、分销商和制造商关注需要处理的医疗器械安全问题。相关方应尽快查阅所列通知并执行建议的纠正措施。
+
+**标签**: `field_safety_notice`, `mhra`, `medical_device_safety`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026)
+
+---
+
+### 英国MHRA 2026年11月9日至13日现场安全通告
+
+**2026-11-17** | UK MHRA | 安全通报 | !!! HIGH
+
+本条目为英国MHRA于2026年11月9日至13日发布的现场安全通告汇总。其中列出7项新的安全通告，涉及在英国市场的医疗器械和/或药品。相关医疗机构、设备使用者及法规事务团队应及时查阅所列通告，并按制造商要求采取纠正或风险控制措施。
+
+**标签**: `field_safety_notice`, `mhra`, `medical_device_safety`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-9-to-13-november-2026)
+
+---
+
+### MHRA发布2026年11月2日至6日现场安全通告（7项新警报）
+
+**2026-11-10** | UK MHRA | 安全通报 | !!! HIGH
+
+英国MHRA发布了2026年11月2日至6日的现场安全通告（FSN）周列表，包含7条新条目。通告旨在提醒医疗机构和用户关注器械相关安全问题及所需纠正措施。相关机构应查阅通告、识别受影响器械并尽快执行制造商建议的措施。法规事务和警戒团队应跟踪这些警报以确保合规和事件报告。
+
+**标签**: `field_safety_notice`, `mhra`, `medical_device_safety`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-from-02-to-06-november2026)
+
+---
+
 ### 英国政府确认无限期认可CE标志医疗器械
 
 **2026-10-21** | UK MHRA | 法规更新 | !!! HIGH

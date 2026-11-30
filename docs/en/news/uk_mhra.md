@@ -6,6 +6,54 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### MHRA Safety Roundup: November 2026 – Latest Medicines and Medical Device Safety Advice
+
+**2026-11-26** | UK MHRA | Safety Communication | !! MEDIUM
+
+The UK MHRA has published its November 2026 Safety Roundup, summarising the latest safety advice for users of medicines and medical devices. This periodic update is intended for healthcare professionals, patients, and device users, and highlights recent safety signals, alerts, and guidance. Affected stakeholders should review the roundup and implement any recommended actions relevant to their products or practice.
+
+**Tags**: `mhra`, `safety_roundup`, `medical_devices`, `medicines_safety`, `post_market_surveillance`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026)
+
+---
+
+### Field Safety Notices: 16 to 20 November 2026
+
+**2026-11-24** | UK MHRA | Safety Communication | !!! HIGH
+
+The MHRA has published its weekly list of field safety notices (FSNs) for 16 to 20 November 2026, containing seven new entries. These notices alert healthcare providers, distributors, and manufacturers to medical device safety issues requiring attention. Affected parties should review the listed notices and implement any recommended corrective actions promptly.
+
+**Tags**: `field_safety_notice`, `mhra`, `medical_device_safety`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026)
+
+---
+
+### UK MHRA Field Safety Notices: 9–13 November 2026
+
+**2026-11-17** | UK MHRA | Safety Communication | !!! HIGH
+
+This item is the UK MHRA's weekly compilation of Field Safety Notices published between 9 and 13 November 2026. It lists seven new safety notices affecting medical devices and/or medicinal products in the UK market. Healthcare providers, device users, and regulatory affairs teams should review the listed notices and implement any manufacturer-required actions or risk mitigations promptly.
+
+**Tags**: `field_safety_notice`, `mhra`, `medical_device_safety`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-9-to-13-november-2026)
+
+---
+
+### MHRA Field Safety Notices: 2 to 6 November 2026 – 7 New Device Alerts
+
+**2026-11-10** | UK MHRA | Safety Communication | !!! HIGH
+
+The UK MHRA has published its weekly list of Field Safety Notices (FSNs) for 2 to 6 November 2026, covering 7 new entries. These notices alert healthcare providers and users to device-related safety issues and required corrective actions. Affected organisations should review the listed notices, identify impacted devices, and implement the manufacturer’s recommended actions promptly. Regulatory affairs and vigilance teams should monitor these alerts for compliance and incident reporting.
+
+**Tags**: `field_safety_notice`, `mhra`, `medical_device_safety`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-from-02-to-06-november2026)
+
+---
+
 ### UK Government Confirms Indefinite Recognition of CE Marked Medical Devices
 
 **2026-10-21** | UK MHRA | Regulation Update | !!! HIGH

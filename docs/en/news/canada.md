@@ -6,6 +6,90 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### Health Canada Updates Scientific Advisory Committee on Cardiovascular System Medical Devices Page
+
+**2026-11-30** | Health Canada | Regulation Update | !! MEDIUM
+
+Health Canada has updated the webpage for its Scientific Advisory Committee on Medical Devices Used in the Cardiovascular System. The update includes current committee details such as membership and meeting records. Cardiovascular device manufacturers and regulatory affairs professionals should review the page for any changes relevant to submissions and compliance.
+
+**Tags**: `health_canada`, `cardiovascular_devices`, `advisory_committee`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/corporate/about-health-canada/public-engagement/external-advisory-bodies/medical-devices-used-cardiovascular-system.html)
+
+---
+
+### Health Canada Adds New Items to List of Recognized Standards for Medical Devices
+
+**2026-11-30** | Health Canada | Regulation Update | !! MEDIUM
+
+Health Canada has updated its list of recognized standards for medical devices, with three new page items detected. The update may add or revise standards recognized under Canada's Medical Devices Regulations. Medical device manufacturers and sponsors should review the revised list to identify applicable new standards and update technical documentation or declarations of conformity as needed to maintain compliance.
+
+**Tags**: `health_canada`, `recognized_standards`, `medical_devices`, `regulatory_update`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/standards/list-recognized.html)
+
+---
+
+### Updates to Medical Device Establishment Licence Application Form (FRM-0292) and Guidance (GUI-0016)
+
+**2026-11-30** | Health Canada | Regulation Update | !! MEDIUM
+
+This compliance bulletin announces updates to Health Canada's Medical Device Establishment Licence (MDEL) application form FRM-0292 and guidance document GUI-0016. Manufacturers, importers, and distributors of medical devices in Canada who hold or seek an MDEL should review the revised form and guidance to ensure submissions align with current requirements. Affected parties should use the updated documents for new applications, renewals, and amendments, and verify that licence information remains accurate.
+
+**Tags**: `medical_device_establishment_licence`, `health_canada`, `regulatory_update`, `mdel`, `guidance_update`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/medical-devices-compliance-bulletin/updates-application-form-0292-gui-0016.html)
+
+---
+
+### Health Canada Recall/Alert: Medline Brand Beds, Rails, Mattresses, and Accessories for Performance Issues
+
+**2026-11-25** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has published a medical device recall/alert for Medline brand beds, rails, mattresses, and accessories due to a performance-related concern. Healthcare facilities, caregivers, and patients using these Medline products may be affected. Affected users should consult the official recall notice, identify impacted models or lots, and follow the recommended corrective or mitigation actions, including contacting Medline or the supplier.
+
+**Tags**: `medical_device_recall`, `health_canada`, `patient_safety`, `performance_issue`, `hospital_beds`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/medline-brand-beds-rails-mattresses-and-accessories)
+
+---
+
+### Various Clef des Champs Inc. natural health products recalled due to out-of-specification microbial contamination
+
+**2026-11-25** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a recall alert for various Clef des Champs Inc. natural health products after testing found out-of-specification microbial contamination. Consumers should stop using the affected products immediately and return them to the point of purchase or dispose of them according to local guidelines. Anyone who has used an affected product and has health concerns should consult a healthcare professional.
+
+**Tags**: `natural_health_product`, `microbial_contamination`, `safety_recall`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/various-clef-champs-inc-natural-health-products-out-specification-microbial)
+
+---
+
+### Health Canada Alert: SmartPort Implantable Ports Device Compatibility Recall
+
+**2026-11-25** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a recall/alert for SmartPort Implantable Ports due to device compatibility concerns. The notice applies to healthcare facilities and patients using affected SmartPort implantable ports. Users should review the recall notice, identify affected inventory, and follow recommended compatibility checks or corrective actions.
+
+**Tags**: `medical_device_recall`, `implantable_port`, `device_compatibility`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/smartport-implantable-ports)
+
+---
+
+### Health Canada Recall: Novum IQ Syringe Pump Performance Issue
+
+**2026-11-25** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a medical device recall/alert for the Novum IQ Syringe Pump due to a performance concern. Healthcare providers and biomedical engineering teams using this syringe pump should review the Health Canada notice, identify affected units, and implement any required risk mitigation, quarantine, or return actions.
+
+**Tags**: `health_canada`, `syringe_pump`, `performance_issue`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/novum-iq-syringe-pump)
+
+---
+
 ### Health Canada Recall: FP3D™ Resins Due to Performance Issue
 
 **2026-10-21** | Health Canada | Safety Communication | !!! HIGH
