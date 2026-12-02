@@ -6,6 +6,52 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### PMDA Class II Recall of Metran Humming View Neonatal/Pediatric Ventilator (Recall #2-13065)
+
+**2026-12-02** | Japan PMDA | Safety Communication | !! MEDIUM
+
+The Japanese PMDA has posted a Class II recall (#2-13065) for the Humming View neonatal/pediatric ventilator manufactured by Metran Co., Ltd. Class II indicates a moderate risk of adverse health consequences that may be temporary or medically reversible. The available notice does not detail the specific device malfunction, but facilities using affected Humming View units should immediately follow the manufacturer's recall instructions, identify and quarantine affected devices, and complete required corrective actions.
+
+**Tags**: `pmda`, `class_ii_recall`, `ventilator`, `neonatal_pediatric`, `medical_device_safety`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13065)
+
+---
+
+### [Class II] tkb Pneu-Moist呼吸回路システム (呼吸回路セット) - 株式会社ＴＫＢ
+
+**2026-12-01** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Recall #2-13063: 呼吸回路セット / tkb Pneu-Moist呼吸回路システム by 株式会社ＴＫＢ. Type: 医療機器.
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13063)
+
+---
+
+### PMDA Class II Recall: Philips Japan Azurion Angiography X-Ray System (Recall #2-13062)
+
+**2026-11-30** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has issued a Class II recall (Recall #2-13062) for Philips Japan's Azurion angiographic X-ray diagnostic system, a stationary digital cardiovascular X-ray fluoroscopy device. The recall is based on a device safety issue detailed in the PMDA recall notice; Class II indicates a moderate risk. Healthcare facilities with affected Azurion systems should consult the PMDA or Philips Japan notice and follow required corrective actions such as inspection, repair, or use restrictions.
+
+**Tags**: `japan_pmda`, `class_ii_recall`, `angiography_xray`, `philips_japan`, `medical_device_safety`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13062)
+
+---
+
+### Japan PMDA Class II Recall: Philips Integris Allura, Azurion, Allura Centron Angiography X-Ray Systems
+
+**2026-11-26** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA announced a Class II recall (No. 2-13060) of stationary digital cardiovascular X-ray fluoroscopy systems from Philips Japan, affecting the Integris Allura Flat Detector, Azurion, and Allura Centron angiography X-ray diagnostic devices. The Class II designation indicates a moderate safety risk. Healthcare facilities using these systems should review the PMDA notice and contact Philips Japan for corrective actions.
+
+**Tags**: `pmda_recall`, `class_ii`, `angiography_x_ray`, `philips`, `cardiovascular_device`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13060)
+
+---
+
 ### [Class II] (1)PET/CT装置　uMI　Panvivo(2)PET/CT装置　ClariTom uMI 550 (X線CT組合せ型ポジトロンCT装置) - United Imaging Healthcare Japan株式会社
 
 **2026-11-24** | Japan PMDA | Safety Communication | !! MEDIUM

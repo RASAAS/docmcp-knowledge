@@ -6,6 +6,28 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### PMDA II级召回：Metran Humming View新生儿/小儿呼吸机（2-13065）
+
+**2026-12-02** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA发布了对Metran株式会社生产的Humming View新生儿/小儿呼吸机的II级召回（编号2-13065）。II级召回表示可能导致暂时性或可逆性不良健康后果的中等风险。使用该设备的医疗机构应立即根据制造商召回通知核查受影响设备、暂停使用并实施纠正措施，并联系Metran或当地经销商获取进一步指导。
+
+**标签**: `pmda`, `class_ii_recall`, `ventilator`, `neonatal_pediatric`, `medical_device_safety`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13065)
+
+---
+
+### [Class II] tkb Pneu-Moist呼吸回路システム (呼吸回路セット) - 株式会社ＴＫＢ
+
+**2026-12-01** | Japan PMDA | 安全通报 | !! MEDIUM
+
+Recall #2-13063: 呼吸回路セット / tkb Pneu-Moist呼吸回路システム by 株式会社ＴＫＢ. Type: 医療機器.
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13063)
+
+---
+
 ### 加拿大卫生部更新心血管系统医疗器械科学咨询委员会页面
 
 **2026-11-30** | Health Canada | 法规更新 | !! MEDIUM
@@ -42,6 +64,18 @@ title: 法规速递
 
 ---
 
+### PMDA二级召回：飞利浦日本Azurion血管造影X线诊断装置（召回编号2-13062）
+
+**2026-11-30** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA已发布一项二级召回（编号2-13062），涉及飞利浦日本制造的Azurion血管造影X线诊断装置（固定式数字心血管X线透视诊断装置）。此次召回基于PMDA召回通知中详述的设备安全问题，二级表示中等风险。使用受影响Azurion系统的医疗机构应查阅PMDA或飞利浦日本的通知，并执行要求的纠正措施，如检查、修理或使用限制。
+
+**标签**: `japan_pmda`, `class_ii_recall`, `angiography_xray`, `philips_japan`, `medical_device_safety`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13062)
+
+---
+
 ### MDCG 2026-7：Eudamed技术文档评估报告与PSUR评价指南
 
 **2026-11-26** | EU MDR/IVDR | 法规更新 | !!! HIGH
@@ -63,6 +97,18 @@ title: 法规速递
 **标签**: `mhra`, `safety_roundup`, `medical_devices`, `medicines_safety`, `post_market_surveillance`
 
 [查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026)
+
+---
+
+### 日本PMDA II级召回：飞利浦Integris Allura/Azurion/Allura Centron血管造影X线系统
+
+**2026-11-26** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA发布了株式会社飞利浦日本公司的II级召回（编号2-13060），涉及Integris Allura Flat Detector、Azurion和Allura Centron血管造影X线诊断装置（据置型数字式循环器用X线透视诊断装置）。该召回为II级，提示中等安全风险。相关医疗机构应查看PMDA通知，并联系飞利浦日本公司采取纠正措施。
+
+**标签**: `pmda_recall`, `class_ii`, `angiography_x_ray`, `philips`, `cardiovascular_device`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13060)
 
 ---
 
