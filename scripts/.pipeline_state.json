@@ -104,7 +104,196 @@
       "subcategory": "eu-mdr-updates",
       "has_fulltext": false,
       "timestamp": "2026-11-29T00:12:23.103021"
+    },
+    "nmpa_2026_56_abolish_10_standards": {
+      "status": "published",
+      "slug": "more-than-a-number-change-compliance-assessment-and-transitional-action-points-f",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": false,
+      "timestamp": "2026-12-03T20:06:03.011234"
+    },
+    "nmpa_2026_classification_adjustment": {
+      "status": "published",
+      "slug": "the-downgrade-channel-and-transitional-rules-of-classification-adjustment-an-in",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": false,
+      "timestamp": "2026-12-03T20:07:25.610940"
+    },
+    "nmpa_2026_udi_full_coverage": {
+      "status": "published",
+      "slug": "the-full-category-udi-deadline-is-set-a-compliance-turning-point-and-action-guid",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": false,
+      "timestamp": "2026-12-03T20:08:59.276231"
+    },
+    "nmpa_2026_udi_exemptions": {
+      "status": "published",
+      "slug": "seven-exemptions-one-alternative-nmpa-clarifies-the-implementation-boundaries-an",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": false,
+      "timestamp": "2026-12-03T20:11:18.315298"
+    },
+    "nmpa_20261026_a81a2a53106f3f6c": {
+      "status": "published",
+      "slug": "from-product-certificate-to-export-service-a-ten-year-systemic-overhaul-of-china",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:13:01.879343"
+    },
+    "nmpa_20261026_a18b6fd4aa4b9856": {
+      "status": "published",
+      "slug": "from-licensing-to-filing-china-s-internet-drug-and-medical-device-information-se",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:14:41.038445"
+    },
+    "nmpa_20261026_07820c6128642c11": {
+      "status": "published",
+      "slug": "china-releases-revised-medical-device-gmp-regulatory-shift-from-announcement-no",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:16:48.142605"
+    },
+    "nmpa_20261026_d89bb0a843858493": {
+      "status": "published",
+      "slug": "from-qualification-gatekeeping-to-system-compliance-a-deep-interpretation-of-the",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:18:25.256521"
+    },
+    "nmpa_20261026_cf92405915725a71": {
+      "status": "published",
+      "slug": "from-foreign-invested-plants-to-common-actual-controller-scope-expansion-and-com",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:20:18.028124"
+    },
+    "nmpa_20261026_5feeac2bf35bc319": {
+      "status": "published",
+      "slug": "from-special-authorization-to-zero-tariff-regulatory-logic-and-compliance-implem",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:21:49.551713"
+    },
+    "nmpa_20261026_6a52aba4842bd83c": {
+      "status": "published",
+      "slug": "quantitative-thresholds-and-a-one-shot-rectification-window-regulatory-logic-and",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:23:39.655327"
+    },
+    "nmpa_20261026_55729a6bbcf2efaf": {
+      "status": "published",
+      "slug": "from-regional-pilots-to-national-standards-institutional-breakthroughs-and-compl",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:25:53.615636"
+    },
+    "nmpa_20261026_f3dc964fc455fa23": {
+      "status": "published",
+      "slug": "from-paper-service-to-full-e-delivery-interpreting-nmpa-announcement-no-68-of-20",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:27:57.109813"
+    },
+    "nmpa_20261026_7011510944f04000": {
+      "status": "published",
+      "slug": "unveiling-the-new-classification-framework-systematic-restructuring-of-medical-d",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": false,
+      "timestamp": "2026-12-03T20:29:42.555261"
+    },
+    "nmpa_20261026_733f014dd98a647e": {
+      "status": "published",
+      "slug": "reshaping-the-contract-manufacturing-regulatory-framework-and-reinforcing-regist",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:31:05.110018"
+    },
+    "nmpa_20261026_bb4b92c6e6e22882": {
+      "status": "published",
+      "slug": "upgrading-quality-management-in-china-s-medical-device-distribution-an-in-depth",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:33:07.978968"
+    },
+    "nmpa_20261026_742c2dbdfbb1f205": {
+      "status": "published",
+      "slug": "clearing-the-last-mile-for-implementation-of-the-new-gb-9706-series-standards-a",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:34:31.709629"
+    },
+    "nmpa_20261026_6d4e274da23e9fb2": {
+      "status": "published",
+      "slug": "regulating-medical-device-third-party-logistics-the-quality-management-of-transp",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:35:55.084695"
+    },
+    "nmpa_20261026_13264311ccf2e413": {
+      "status": "published",
+      "slug": "comprehensive-upgrade-of-registration-qms-verification-under-the-mah-system-inte",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:37:14.003633"
+    },
+    "nmpa_20261026_f679c16a985be13b": {
+      "status": "published",
+      "slug": "q4-registration-fee-deferral-cash-flow-relief-and-compliance-boundaries-for-drug",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:38:57.572179"
+    },
+    "nmpa_20261026_eb603365ca31c235": {
+      "status": "published",
+      "slug": "voluntary-cancellation-of-a-high-risk-venous-indwelling-needle-registration-inst",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:40:49.883529"
+    },
+    "nmpa_20261026_4f04119a13ee123e": {
+      "status": "published",
+      "slug": "from-licensing-to-full-chain-governance-in-depth-interpretation-of-the-new-measu",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:42:17.875516"
+    },
+    "nmpa_20261203_china_medical_device_production_supervision_and_administrati": {
+      "status": "published",
+      "slug": "from-mah-system-to-full-chain-supervision-a-deep-regulatory-interpretation-of-ch",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:44:07.119033"
+    },
+    "nmpa_20261026_26d10fac6319bd2e": {
+      "status": "published",
+      "slug": "from-arthroscopic-passive-instruments-to-dental-desensitizers-nmpa-s-eight-regis",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:46:04.249508"
+    },
+    "nmpa_20261026_b807bf3907dbe1b9": {
+      "status": "published",
+      "slug": "five-device-naming-guidelines-finalized-from-same-name-different-devices-to-life",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:48:03.661932"
+    },
+    "nmpa_20261026_436ca9c2cc51dd36": {
+      "status": "published",
+      "slug": "from-infrastructure-compliance-to-capability-driven-regulation-core-logic-and-im",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:49:40.481525"
+    },
+    "nmpa_20261026_fee96c397746dd00": {
+      "status": "published",
+      "slug": "from-reviewer-experience-to-regulatory-governance-a-deep-dive-into-the-new-lifec",
+      "subcategory": "nmpa-updates",
+      "has_fulltext": true,
+      "timestamp": "2026-12-03T20:51:39.416447"
     }
   },
-  "last_run": "2026-11-29T00:12:26.103641"
+  "last_run": "2026-12-03T20:51:42.416574"
 }

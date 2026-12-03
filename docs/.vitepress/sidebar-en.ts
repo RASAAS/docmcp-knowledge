@@ -6,11 +6,11 @@ export default {
       "link": "/en/insights/"
     },
     {
-      "text": "NMPA Updates (8)",
+      "text": "NMPA Updates (35)",
       "collapsed": true,
       "items": [
         {
-          "text": "View in Chinese (8 articles)",
+          "text": "View in Chinese (35 articles)",
           "link": "/zh/insights/nmpa-updates"
         }
       ]

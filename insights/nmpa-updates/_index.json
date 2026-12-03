@@ -1,8 +1,413 @@
 {
   "category": "insights/nmpa-updates",
-  "last_updated": "2026-09-16",
-  "count": 8,
+  "last_updated": "2026-12-03",
+  "count": 35,
   "entries": [
+    {
+      "id": "insights-from-reviewer-experience-to-regulatory-governance-a-deep-dive-into-the-new-lifec",
+      "title": {
+        "zh": "从“审评经验”到“规范治理”：医疗器械注册技术审查指导原则全生命周期管理新规深度解读",
+        "en": "From “Reviewer Experience” to “Regulatory Governance”: A Deep-Dive into the New Lifecycle Management Rules for Medical Device Registration Technical Review Guidelines"
+      },
+      "published_date": "2018-12-31",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5434791.htm",
+      "excerpt": {
+        "zh": "# 从“审评经验”到“规范治理”：医疗器械注册技术审查指导原则全生命周期管理新规深度解读  ## 一、政策背景与意义  2018年5月28日，国家药品监督管理局办公室印发《医疗器械注册技术审查指导原则制修订工作管理规范》（药监办〔2018〕13号，以下简称《管理规范》），并明确自发布之日起实施。该文件以通知形式下发至各省、自治区、直辖市食品药品监督管理局及器审中心。从表面看，这是一份规范指导原则“",
+        "en": "# From “Reviewer Experience” to “Regulatory Governance”: A Deep-Dive into the New Lifecycle Management Rules for Medical Device Registration Technical Review Guidelines  ## 1. Policy Background and Si"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-infrastructure-compliance-to-capability-driven-regulation-core-logic-and-im",
+      "title": {
+        "zh": "从硬件达标到能力驱动：医疗器械检验检测机构能力建设新规的核心逻辑与落地路径",
+        "en": "From Infrastructure Compliance to Capability-Driven Regulation: Core Logic and Implementation Pathway of New Capacity-Building Rules for Medical Device Testing Institutions"
+      },
+      "published_date": "2019-11-15",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2019-11/15/content_5452284.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与出台意义  2019年8月22日，国家药品监督管理局印发《医疗器械检验检测机构能力建设指导原则》（国药监科外〔2019〕36号，以下简称《指导原则》），并于2019年11月15日通过国家药监局网站公开发布。该通知的印发对象为各省、自治区、直辖市药品监督管理局，新疆生产建设兵团药品监督管理局以及各有关单位。这是继《医疗器械检验检测中心（院、所）建设标准》（建标188-2017）之",
+        "en": "## I. Policy Background and Significance  On 22 August 2019, the National Medical Products Administration (NMPA) issued the *Guiding Principles for Capacity Building of Medical Device Testing Institut"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-five-device-naming-guidelines-finalized-from-same-name-different-devices-to-life",
+      "title": {
+        "zh": "五类器械命名规则落地：从“同名异械”走向全生命周期通用名称管理——NMPA 2020年第79号通告深度解读",
+        "en": "Five Device Naming Guidelines Finalized: From “Same Name, Different Devices” to Lifecycle-Based Generic Name Management — An In-Depth Interpretation of NMPA Announcement No. 79 of 2020"
+      },
+      "published_date": "2020-12-08",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2020-12/08/content_5567873.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2020年12月8日，国家药品监督管理局发布《国家药监局关于发布骨科手术器械通用名称命名指导原则等5项指导原则的通告》（2020年第79号），一次发布5项医疗器械通用名称命名指导原则，分别为：  1. 《骨科手术器械通用名称命名指导原则》 2. 《输血、透析和体外循环器械通用名称命名指导原则》 3. 《无源手术器械通用名称命名指导原则》 4. 《无源植入器械通用名称命名",
+        "en": "## 1. Policy Background and Significance  On December 8, 2020, the National Medical Products Administration (NMPA) issued Announcement No. 79 of 2020, releasing five guiding principles for the generic"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-arthroscopic-passive-instruments-to-dental-desensitizers-nmpa-s-eight-regis",
+      "title": {
+        "zh": "从关节镜无源器械到牙科脱敏剂：NMPA八项注册审查指导原则的审评逻辑、影响与合规应对",
+        "en": "From Arthroscopic Passive Instruments to Dental Desensitizers: NMPA’s Eight Registration Review Guidances—Regulatory Logic, Impact and Compliance Strategies"
+      },
+      "published_date": "2021-12-17",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2021-12/17/content_5661507.htm",
+      "excerpt": {
+        "zh": "# 从关节镜无源器械到牙科脱敏剂：NMPA八项注册审查指导原则的审评逻辑、影响与合规应对  ## 一、政策背景与发布意义  2021年12月17日，国家药品监督管理局发布《关于发布关节镜下无源手术器械产品等8项注册审查指导原则的通告》（2021年第102号），成文日期为2021年12月10日。此次集中发布8项产品注册审查指导原则，是继《医疗器械注册与备案管理办法》（国家市场监督管理总局令第47号）",
+        "en": "# From Arthroscopic Passive Instruments to Dental Desensitizers: NMPA’s Eight Registration Review Guidances—Regulatory Logic, Impact and Compliance Strategies  ## 1. Policy Background and Significance"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-mah-system-to-full-chain-supervision-a-deep-regulatory-interpretation-of-ch",
+      "title": {
+        "zh": "从MAH制度到全链条监管：《医疗器械生产监督管理办法》（53号令）重构生产合规框架的深度解读",
+        "en": "From MAH System to Full-Chain Supervision: A Deep Regulatory Interpretation of China's Medical Device Production Supervision and Administration Measures (SAMR Order No. 53)"
+      },
+      "published_date": "2022-03-23",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-03/23/content_5680761.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与重大意义  2022年3月10日，国家市场监督管理总局以第53号令发布了修订后的《医疗器械生产监督管理办法》（以下简称\"新办法\"），自2022年5月1日起施行，同日废止2014年7月30日原国家食品药品监督管理总局令第7号公布的原《医疗器械生产监督管理办法》。  新办法是继2021年6月1日施行《医疗器械监督管理条例》（国务院令第739号，以下简称\"新条例\"）之后，国家药品监督",
+        "en": "## I. Policy Background & Significance  On March 10, 2022, the State Administration for Market Regulation (SAMR) published the revised \"Medical Device Production Supervision and Administration Measure"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-licensing-to-full-chain-governance-in-depth-interpretation-of-the-new-measu",
+      "title": {
+        "zh": "从许可到全链条治理：新《医疗器械经营监督管理办法》核心变革与合规应对深度解读",
+        "en": "From Licensing to Full-Chain Governance: In-Depth Interpretation of the New Measures for the Supervision and Administration of Medical Device Distribution"
+      },
+      "published_date": "2022-03-23",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-03/23/content_5680762.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与出台意义  2022年3月10日，国家市场监督管理总局发布第54号令，公布修订后的《医疗器械经营监督管理办法》（以下简称\"新《办法》\"），自2022年5月1日起正式施行，同时废止2014年7月30日原国家食品药品监督管理总局令第8号公布的旧版办法。此次修订是继2021年修订《医疗器械监督管理条例》（国务院令第739号）之后，医疗器械流通监管领域最为重要的一部配套部门规章更新，标",
+        "en": "## I. Policy Background and Significance  On March 10, 2022, the State Administration for Market Regulation (SAMR) issued Order No. 54, promulgating the revised *Measures for the Supervision and Admin"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-voluntary-cancellation-of-a-high-risk-venous-indwelling-needle-registration-inst",
+      "title": {
+        "zh": "主动注销高风险静脉留置针注册证：制度逻辑、法律效力与合规边界——国家药监局2022年第45号公告深度解读",
+        "en": "Voluntary Cancellation of a High-Risk Venous Indwelling Needle Registration: Institutional Logic, Legal Effect, and Compliance Boundaries — An In-Depth Reading of NMPA Announcement No. 45 of 2022"
+      },
+      "published_date": "2022-06-12",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-06/12/content_5695371.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与出台意义  2022年6月7日，国家药品监督管理局（以下简称“国家药监局”）发布《关于注销一次性使用静脉留置针医疗器械注册证书的公告》（2022年第45号），依据《医疗器械监督管理条例》规定，根据企业申请，注销江苏天普瑞医疗器械有限公司持有的“一次性使用静脉留置针”医疗器械注册证书，注册证号：国械注准20183140434。该公告成文日期为2022年6月7日，通过国家药监局官网",
+        "en": "## 1. Policy Background and Significance  On June 7, 2022, the National Medical Products Administration (NMPA) issued the Announcement on the Cancellation of the Medical Device Registration Certificat"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-q4-registration-fee-deferral-cash-flow-relief-and-compliance-boundaries-for-drug",
+      "title": {
+        "zh": "四季度注册费缓缴：药品医疗器械企业的现金流窗口与合规边界——国家药监局2022年第81号公告深度解读",
+        "en": "Q4 Registration Fee Deferral: Cash Flow Relief and Compliance Boundaries for Drug and Medical Device Applicants — An In-Depth Reading of NMPA Announcement No. 81 of 2022"
+      },
+      "published_date": "2022-10-02",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-10/02/content_5715644.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2022年9月29日，国家药品监督管理局（以下简称“国家药监局”）发布《国家药监局关于缓缴药品、医疗器械产品注册费的公告》（2022年第81号，以下简称“81号公告”）。81号公告的直接依据是财政部、国家发展改革委此前发布的《关于缓缴涉及企业、个体工商户部分行政事业性收费的公告》（财政部 国家发展改革委公告2022年第29号，以下简称“29号公告”）。  从宏观政策脉络",
+        "en": "## I. Policy Background and Significance  On September 29, 2022, the National Medical Products Administration (NMPA) issued the Announcement on Deferring the Payment of Drug and Medical Device Product"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-comprehensive-upgrade-of-registration-qms-verification-under-the-mah-system-inte",
+      "title": {
+        "zh": "注册人制度下注册核查全面升级：解读2022年第50号《医疗器械注册质量管理体系核查指南》",
+        "en": "Comprehensive Upgrade of Registration QMS Verification Under the MAH System: Interpreting NMPA Announcement No. 50 of 2022"
+      },
+      "published_date": "2022-10-10",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-10/10/content_5717090.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2022年10月10日，国家药品监督管理局发布《国家药监局关于发布医疗器械注册质量管理体系核查指南的通告》（2022年第50号），同步废止了2020年第19号通告对应的旧版指南。此次修订并非简单的文件更替，而是在医疗器械注册人制度全面落实、多项核心配套规章集中更新的背景下，对注册环节质量管理体系核查规则的一次系统性升级。  从监管框架看，2021年修订后的《医疗器械监督",
+        "en": "## 1. Policy Background and Significance  On October 10, 2022, the National Medical Products Administration (NMPA) issued Announcement No. 50 of 2022, releasing the revised Guidelines for Quality Mana"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-regulating-medical-device-third-party-logistics-the-quality-management-of-transp",
+      "title": {
+        "zh": "规范医疗器械委托运输贮存：第三方物流企业质量管理进入\"强监管\"时代——深度解读《医疗器械经营质量管理规范附录：专门提供医疗器械运输贮存服务的企业质量管理》",
+        "en": "Regulating Medical Device Third-Party Logistics: The Quality Management of Transport and Storage Service Providers Enters an Era of \"Enhanced Supervision\" — A Deep-Dive Interpretation of the NMPA Appendix on Quality Management for Enterprises Specially Providing Medical Device Transport and Storage Services"
+      },
+      "published_date": "2022-11-03",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-11/03/content_5724076.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  ### （一）法规沿革与监管逻辑  2022年10月31日，国家药品监督管理局（以下简称\"国家药监局\"）正式发布2022年第94号公告，发布《医疗器械经营质量管理规范附录：专门提供医疗器械运输贮存服务的企业质量管理》（以下简称\"本附录\"），自2023年1月1日起施行。本附录是《医疗器械经营质量管理规范》（以下简称\"GSP规范\"）实施以来的首个专业性附录文件，标志着医疗器",
+        "en": "## 二、核心变化分析  ### （一）首次明确\"运输贮存服务企业\"的法律地位与质量主体责任  本附录的核心变化之一，是在法规层面首次将\"专门提供医疗器械运输贮存服务的企业\"确立为一类独立的、需承担独立的质量管理主体责任的经营相关方。在此之前，第三方物流企业常被视为单纯的服务供应商，其质量管理责任通过委托合同间接约定，而非由法规直接规定。本附录的发布意味着：  **第一，质量主体责任法规化。** "
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-clearing-the-last-mile-for-implementation-of-the-new-gb-9706-series-standards-a",
+      "title": {
+        "zh": "打通新版GB 9706系列标准实施\"最后一公里\"——检验机构能力建设与资质认定提速政策深度解读",
+        "en": "Clearing the \"Last Mile\" for Implementation of the New GB 9706 Series Standards: A Deep Regulatory Interpretation of Testing Institution Capacity Building and Accelerated Qualification Recognition"
+      },
+      "published_date": "2022-11-05",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/2022-11/05/content_5724797.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2022年11月3日，国家药品监督管理局综合司与市场监管总局办公厅联合印发《关于推动医疗器械检验机构能力建设 保障新版GB 9706系列标准资质认定工作的通知》（药监综械注〔2022〕87号，以下简称\"87号通知\"）。该通知的发布，正值新版GB 9706系列标准实施过渡期内检验检测能力供需矛盾日益凸显的关键节点，是国家药监局与市场监管总局首次就新版医用电气安全标准检验资",
+        "en": "## I. Policy Background and Significance  On November 3, 2022, the General Office of the National Medical Products Administration (NMPA) and the General Office of the State Administration for Market R"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-upgrading-quality-management-in-china-s-medical-device-distribution-an-in-depth",
+      "title": {
+        "zh": "从GSP修订看医疗器械流通环节质量管理升级——解读《医疗器械经营质量管理规范》（2023版）",
+        "en": "Upgrading Quality Management in China's Medical Device Distribution: An In-Depth Interpretation of the 2023 Medical Device Good Supply Practice"
+      },
+      "published_date": "2023-12-08",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202312/content_6919110.htm",
+      "excerpt": {
+        "zh": "# 从GSP修订看医疗器械流通环节质量管理升级——解读《医疗器械经营质量管理规范》（2023版）  2023年12月4日，国家药品监督管理局正式发布《医疗器械经营质量管理规范》（以下简称“新GSP”或“新规范”），以2023年第153号公告形式予以公布，自2024年7月1日起施行。原国家食品药品监督管理总局《关于施行医疗器械经营质量管理规范的公告》（2014年第58号）同时废止。这是我国医疗器械经",
+        "en": "# Upgrading Quality Management in China's Medical Device Distribution: An In-Depth Interpretation of the 2023 Medical Device Good Supply Practice  On December 4, 2023, the National Medical Products Ad"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-reshaping-the-contract-manufacturing-regulatory-framework-and-reinforcing-regist",
+      "title": {
+        "zh": "重构委托生产监管框架 压实注册人全生命周期责任——深度解读国家药监局2024年第38号公告",
+        "en": "Reshaping the Contract Manufacturing Regulatory Framework and Reinforcing Registrants' Full Lifecycle Responsibilities — An In-Depth Interpretation of NMPA Announcement No. 38 (2024)"
+      },
+      "published_date": "2024-04-03",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202404/content_6943385.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2024年4月2日，国家药品监督管理局（NMPA）发布《国家药监局关于进一步加强医疗器械注册人委托生产监督管理的公告》（2024年第38号，以下简称\"第38号公告\"），自2024年6月1日起施行。该公告是继《医疗器械监督管理条例》（国务院令第739号）确立医疗器械注册人制度以来，NMPA针对注册人委托生产领域发布的层级最高、条款最细、要求最系统的专项规范性文件。  从监",
+        "en": "## I. Policy Background and Significance  On April 2, 2024, the National Medical Products Administration (NMPA) issued the Announcement on Further Strengthening the Supervision and Administration of C"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-unveiling-the-new-classification-framework-systematic-restructuring-of-medical-d",
+      "title": {
+        "zh": "分类界定新规落地：医疗器械产品分类界定工作程序的系统性重构与合规应对",
+        "en": "Unveiling the New Classification Framework: Systematic Restructuring of Medical Device Classification Determination Procedures and Compliance Implications"
+      },
+      "published_date": "2024-05-14",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202405/content_6950906.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2024年5月14日，国家药品监督管理局发布《国家药监局关于规范医疗器械产品分类界定工作的公告》（2024年第59号，以下简称\"59号公告\"）。该公告是在《医疗器械监督管理条例》（国务院令第739号，以下简称《条例》）框架下，对我国医疗器械产品分类界定工作程序进行的一次系统性、全面性重构，标志着医疗器械分类管理制度从\"基础建设阶段\"进入\"精细化管理阶段\"。  医疗器械分",
+        "en": "## I. Policy Background and Significance  On May 14, 2024, the National Medical Products Administration (NMPA) issued the *Announcement on Standardizing the Classification Determination Work for Medic"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-paper-service-to-full-e-delivery-interpreting-nmpa-announcement-no-68-of-20",
+      "title": {
+        "zh": "从“纸质送达”到“一网通办”：医疗器械注册电子行政文书的制度突破与合规应对",
+        "en": "From Paper Service to Full E-Delivery: Interpreting NMPA Announcement No. 68 of 2024 on Electronic Administrative Documents for Medical Device Registration"
+      },
+      "published_date": "2024-06-02",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202406/content_6955195.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与监管逻辑  2024年5月31日，国家药监局签发《关于实施医疗器械注册有关事项行政文书电子化的公告》（2024年第68号，以下简称“68号公告”），决定自2024年6月1日起，对医疗器械不予注册、注册申请终止审查、说明书更改不予同意等行政文书实行电子化，申请人可通过国家药监局政务服务门户“我的办件”查询。68号公告明确，上述电子文书与纸质文书具有同等法律效力。  该公告虽然篇幅",
+        "en": "## I. Policy Background and Regulatory Significance  On May 31, 2024, the National Medical Products Administration (NMPA) issued Announcement No. 68 of 2024, the *NMPA Announcement on Implementing Ele"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-regional-pilots-to-national-standards-institutional-breakthroughs-and-compl",
+      "title": {
+        "zh": "从区域试点到全国规范：临床急需医疗器械临时进口使用管理新规的制度突破与合规要点",
+        "en": "From Regional Pilots to National Standards: Institutional Breakthroughs and Compliance Imperatives Under the New Rules for Temporary Import and Use of Clinically Urgent Medical Devices"
+      },
+      "published_date": "2024-07-20",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202407/content_6963650.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2024年6月19日，国家药品监督管理局会同国家卫生健康委印发《国家药监局 国家卫生健康委关于发布医疗机构临床急需医疗器械临时进口使用管理要求的公告》（2024年第97号），并在2024年7月20日正式公布。公告明确，所附《医疗机构临床急需医疗器械临时进口使用管理要求》自发布之日起施行。  从监管脉络看，该公告的出台并非孤立事件，而是我国医疗器械审评审批制度改革和临床急",
+        "en": "## 1. Policy Background and Significance  On June 19, 2024, the National Medical Products Administration (NMPA) and the National Health Commission (NHC) jointly issued the Announcement on the Release "
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-quantitative-thresholds-and-a-one-shot-rectification-window-regulatory-logic-and",
+      "title": {
+        "zh": "量化红线与一次性整改窗口：2024版医疗器械经营GSP现场检查指导原则的监管逻辑与合规应对",
+        "en": "Quantitative Thresholds and a One-Shot Rectification Window: Regulatory Logic and Compliance Responses under the 2024 On-Site Inspection Guidelines for Medical Device Distribution GSP"
+      },
+      "published_date": "2024-07-30",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202407/content_6965262.htm",
+      "excerpt": {
+        "zh": "## 政策背景与制定意义  2024年7月30日，国家药品监督管理局印发《医疗器械经营质量管理规范现场检查指导原则》（国药监械管〔2024〕20号，以下简称《指导原则》），自发布之日起施行。该文件是落实新修订《医疗器械经营质量管理规范》（以下简称《规范》）的关键配套检查规则，也是医疗器械经营环节监管从“原则性要求”走向“可量化、可执行、可预期”的重要标志。  新修订《规范》已于2024年7月1日起",
+        "en": "TITLE_EN: Quantitative Thresholds and a One-Shot Rectification Window: Regulatory Logic and Compliance Responses under the 2024 On-Site Inspection Guidelines for Medical Device Distribution GSP  ## Po"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-special-authorization-to-zero-tariff-regulatory-logic-and-compliance-implem",
+      "title": {
+        "zh": "从“特需”到“零关税”：海南博鳌乐城药械进口政策升级的监管逻辑与合规落地路径",
+        "en": "From \"Special Authorization\" to \"Zero Tariff\": Regulatory Logic and Compliance Implementation of the Upgraded Drug and Medical Device Import Policy at Hainan Boao Lecheng Pilot Zone"
+      },
+      "published_date": "2024-09-05",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202409/content_6972601.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2024年9月5日，财政部、国家卫生健康委、海关总署、税务总局、国家药监局五部门联合发布《关于海南自由贸易港药品、医疗器械“零关税”政策的通知》（财关税〔2024〕21号，以下简称《通知》），自公布之日起施行。这是海南自由贸易港“零关税”商品清单首次扩展至药品和医疗器械领域，也是博鳌乐城国际医疗旅游先行区（以下简称“先行区”）继“特许药械”政策之后迎来的又一项重大制度性",
+        "en": "## 1. Policy Background & Significance  On September 5, 2024, five central government departments — the Ministry of Finance, the National Health Commission, the General Administration of Customs, the "
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-foreign-invested-plants-to-common-actual-controller-scope-expansion-and-com",
+      "title": {
+        "zh": "从“外资设厂”到“同一实际控制人”：进口医疗器械境内生产新规的适用范围拓展与合规指引",
+        "en": "From “Foreign-Invested Plants” to “Common Actual Controller”: Scope Expansion and Compliance Pathways under NMPA Announcement No. 30 of 2025 on Domestic Manufacture of Imported Medical Devices"
+      },
+      "published_date": "2025-03-19",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202503/content_7014420.htm",
+      "excerpt": {
+        "zh": "# 从“外资设厂”到“同一实际控制人”：进口医疗器械境内生产新规的适用范围拓展与合规指引  ## 一、政策背景与意义  2025年3月17日，国家药品监督管理局发布《国家药监局关于进一步调整和优化进口医疗器械产品在中国境内企业生产有关事项的公告》（2025年第30号，以下简称“30号公告”）。该公告对2020年9月发布的《国家药监局关于进口医疗器械产品在中国境内企业生产有关事项的公告》（2020年",
+        "en": "# From “Foreign-Invested Plants” to “Common Actual Controller”: Scope Expansion and Compliance Pathways under NMPA Announcement No. 30 of 2025 on Domestic Manufacture of Imported Medical Devices  ## I"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-qualification-gatekeeping-to-system-compliance-a-deep-interpretation-of-the",
+      "title": {
+        "zh": "从“资质准入”到“体系合规”：医疗器械网络销售质量管理新规深度解读",
+        "en": "From Qualification Gatekeeping to System Compliance: A Deep Interpretation of the New Quality Management Specification for Medical Device Online Sales"
+      },
+      "published_date": "2025-04-29",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202504/content_7021640.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与出台意义  近年来，我国医疗器械网络销售呈现爆发式增长。传统电商平台、社交电商、直播带货等新业态使医疗器械快速从线下渠道向线上迁移，但与此同时，未取得资质销售、虚假宣传、销售未经注册或备案的产品、贮存运输条件不达标等问题也逐步暴露。原有以《医疗器械监督管理条例》（国务院令第739号）第四十七条和《医疗器械网络销售监督管理办法》（原国家食品药品监督管理总局令第38号）为基础的网络",
+        "en": "## I. Policy Background and Significance  In recent years, China's medical device online sales have grown rapidly. Traditional e-commerce platforms, social commerce, livestream selling and other new b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-china-releases-revised-medical-device-gmp-regulatory-shift-from-announcement-no",
+      "title": {
+        "zh": "新版《医疗器械生产质量管理规范》正式发布：从2014年第64号到2025年第107号的监管升级与合规准备",
+        "en": "China Releases Revised Medical Device GMP: Regulatory Shift from Announcement No. 64 (2014) to No. 107 (2025) and Compliance Preparation"
+      },
+      "published_date": "2025-11-06",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7047263.htm",
+      "excerpt": {
+        "zh": "# 新版《医疗器械生产质量管理规范》正式发布：从2014年第64号到2025年第107号的监管升级与合规准备  2025年11月4日，国家药品监督管理局成文发布《国家药监局关于发布医疗器械生产质量管理规范的公告》（2025年第107号），正式发布修订后的《医疗器械生产质量管理规范》，自2026年11月1日起施行；原国家食品药品监督管理总局《关于发布医疗器械生产质量管理规范的公告》（2014年第64",
+        "en": "# China Releases Revised Medical Device GMP: Regulatory Shift from Announcement No. 64 (2014) to No. 107 (2025) and Compliance Preparation  On November 4, 2025, the National Medical Products Administr"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-licensing-to-filing-china-s-internet-drug-and-medical-device-information-se",
+      "title": {
+        "zh": "从“审批发证”到“备案管理”：互联网药品医疗器械信息服务监管进入宽进严管新阶段——国家药监局2025年第123号公告深度解读",
+        "en": "From Licensing to Filing: China’s Internet Drug and Medical Device Information Service Enters a New Era of “Easier Entry, Stricter Post-Market Supervision” — A Deep Interpretation of NMPA Announcement No. 123 of 2025"
+      },
+      "published_date": "2025-12-23",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202512/content_7052491.htm",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2025年12月23日，国家药品监督管理局（以下简称“国家药监局”）公开发布《国家药监局关于发布互联网药品医疗器械信息服务备案管理规定的公告》（2025年第123号）。公告载明，为了规范互联网药品医疗器械信息服务备案，加强互联网药品医疗器械信息服务管理，依据《互联网信息服务管理办法》，国家药监局制定了《互联网药品医疗器械信息服务备案管理规定》（以下简称《备案管理规定》）",
+        "en": "## 1. Policy Background and Significance  On 23 December 2025, the National Medical Products Administration (NMPA) publicly issued the Announcement on the Issuance of the Provisions on the Filing Admi"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-from-product-certificate-to-export-service-a-ten-year-systemic-overhaul-of-china",
+      "title": {
+        "zh": "从“产品证明”到“出口服务”：医疗器械出口销售证明制度十年后系统性重构——NMPA 2025年第126号公告深度解读",
+        "en": "From Product Certificate to Export Service: A Ten-Year Systemic Overhaul of China’s Medical Device Export Sales Certificate Regime — An In-Depth Analysis of NMPA Announcement No. 126 of 2025"
+      },
+      "published_date": "2025-12-25",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202512/content_7052743.htm",
+      "excerpt": {
+        "zh": "# 从“产品证明”到“出口服务”：医疗器械出口销售证明制度十年后系统性重构——NMPA 2025年第126号公告深度解读  2025年12月24日，国家药品监督管理局（以下简称“国家药监局”）发布2025年第126号公告，正式公布修订后的《医疗器械出口销售证明管理规定》，并明确该规定自2026年5月1日起施行；原国家食品药品监督管理总局《关于发布医疗器械产品出口销售证明管理规定的通告》（2015年",
+        "en": "# From Product Certificate to Export Service: A Ten-Year Systemic Overhaul of China’s Medical Device Export Sales Certificate Regime — An In-Depth Analysis of NMPA Announcement No. 126 of 2025  On Dec"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-seven-exemptions-one-alternative-nmpa-clarifies-the-implementation-boundaries-an",
+      "title": {
+        "zh": "七类豁免、一项替代：NMPA新规厘清医疗器械UDI实施边界与可追溯底线",
+        "en": "Seven Exemptions, One Alternative: NMPA Clarifies the Implementation Boundaries and Traceability Bottom Line for Medical Device UDI"
+      },
+      "published_date": "2026-03-13",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260313151505167.html",
+      "excerpt": {
+        "zh": "# 七类豁免、一项替代：NMPA新规厘清医疗器械UDI实施边界与可追溯底线  ## 一、政策背景与意义  2026年3月13日，国家药品监督管理局发布2026年第15号公告，对医疗器械唯一标识（Unique Device Identifier，UDI）实施中的特定情形作出豁免与替代安排。公告明确七种免于实施唯一标识的情形，并对重复使用器械直接标记可能影响安全有效性的情形，提出“最小销售单元包装标记",
+        "en": "# Seven Exemptions, One Alternative: NMPA Clarifies the Implementation Boundaries and Traceability Bottom Line for Medical Device UDI  ## I. Policy Background and Significance  On March 13, 2026, the "
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-the-full-category-udi-deadline-is-set-a-compliance-turning-point-and-action-guid",
+      "title": {
+        "zh": "全品类UDI大限确定：三医联动下医疗器械唯一标识分步全覆盖的合规拐点与行动指南",
+        "en": "The Full-Category UDI Deadline Is Set: A Compliance Turning Point and Action Guide for Stepwise Full Coverage of Unique Device Identification Under the Tripartite Healthcare Linkage"
+      },
+      "published_date": "2026-03-13",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://udi.nmpa.gov.cn/toDetail.html?CatalogId=2&infoId=80",
+      "excerpt": {
+        "zh": "# 全品类UDI大限确定：三医联动下医疗器械唯一标识分步全覆盖的合规拐点与行动指南  ## 一、政策背景与意义  2026年3月13日，国家药品监督管理局会同国家卫生健康委员会、国家医疗保障局联合发布《国家药监局2026年第21号公告——医疗器械唯一标识全品类全覆盖时间表》。这是继此前已实施全部第三类医疗器械和103种第二类医疗器械唯一标识（UDI）之后，我国医疗器械唯一标识制度从“重点品种、分批",
+        "en": "# The Full-Category UDI Deadline Is Set: A Compliance Turning Point and Action Guide for Stepwise Full Coverage of Unique Device Identification Under the Tripartite Healthcare Linkage  ## 1. Policy Ba"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-the-downgrade-channel-and-transitional-rules-of-classification-adjustment-an-in",
+      "title": {
+        "zh": "分类调整的\"降级\"通道与过渡规则：NMPA第52号公告的合规深层解读",
+        "en": "The \"Downgrade\" Channel and Transitional Rules of Classification Adjustment: An In-Depth Compliance Analysis of NMPA Announcement No. 52 (2026)"
+      },
+      "published_date": "2026-06-01",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260601172053198.html",
+      "excerpt": {
+        "zh": "## 医疗器械分类调整的\"降级\"通道与过渡规则：NMPA第52号公告的合规深层解读  ### 一、政策背景与制度意义  #### （一）分类调整为何需要专门\"规范\"  医疗器械的分类管理是注册审查、质量监管和风险管理的基础制度。根据《医疗器械监督管理条例》（国务院令第739号，以下简称《条例》）第十六条，医疗器械按照风险程度由低到高分为第一类、第二类和第三类，分别实行备案管理、注册管理和严格注册管",
+        "en": "## The \"Downgrade\" Channel and Transitional Rules of Classification Adjustment: An In-Depth Compliance Analysis of NMPA Announcement No. 52 (2026)  ### I. Policy Background and Institutional Significa"
+      },
+      "status": "active"
+    },
+    {
+      "id": "insights-more-than-a-number-change-compliance-assessment-and-transitional-action-points-f",
+      "title": {
+        "zh": "标准替代不是“编号替换”：10项YY/T废止下的医疗器械合规评估与过渡期行动要点",
+        "en": "More Than a Number Change: Compliance Assessment and Transitional Action Points for the Withdrawal of 10 YY/T Medical Device Industry Standards"
+      },
+      "published_date": "2026-06-04",
+      "subcategory": "nmpa-updates",
+      "source_url": "https://www.nifdc.org.cn/nifdc/xxgk/zcfg/flfg/202606111618512078556.html",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2026年6月4日，国家药品监督管理局发布《国家药监局关于废止YY/T 1449.3—2016等10项医疗器械行业标准的公告》（2026年第56号）。公告明确，为优化医疗器械标准体系，废止YY/T 1449.3—2016等10项行业标准，相关标准分别由GB/T 12279.3—2025等国家标准替代。其中6项自公告发布之日起废止；YY/T 0882—2013于2026年",
+        "en": "## I. Policy Background and Significance  On June 4, 2026, the National Medical Products Administration (NMPA) issued Announcement No. 56 (2026) concerning the withdrawal of 10 medical device industry"
+      },
+      "status": "active"
+    },
     {
       "id": "insights-46-new-standards-take-effect-how-nmpa-is-redrawing-the-quality-baseline-for-high",
       "title": {
