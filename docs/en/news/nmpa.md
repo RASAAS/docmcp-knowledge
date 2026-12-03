@@ -246,6 +246,18 @@ Published 13 March 2026, defines 7 circumstances where medical devices are exemp
 
 ---
 
+### China Medical Device Production Supervision and Administration Measures (SAMR Order No. 53, Effective May 1, 2022)
+
+**2022-03-23** | NMPA | Regulation Update | !!! HIGH
+
+This item is China's revised Medical Device Production Supervision and Administration Measures, issued as State Administration for Market Regulation Order No. 53 and effective May 1, 2022. It applies to medical device manufacturers and marketing authorization holders in China, setting requirements for production licensing, record-filing, quality management systems, and production process oversight. Companies must ensure their production activities, changes, and ongoing compliance align with the new measures and cooperate with regulatory inspections.
+
+**Tags**: `medical_device`, `production_supervision`, `nmpa_regulation`, `quality_management`, `manufacturing_compliance`
+
+[View Source (市场监管总局)](https://www.gov.cn/zhengce/zhengceku/2022-03/23/content_5680761.htm)
+
+---
+
 ### 国家药监局关于发布关节镜下无源手术器械产品等8项注册审查指导原则的通告
 
 **2021-12-17** | NMPA | New Guidance | !!! HIGH
