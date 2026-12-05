@@ -45,6 +45,18 @@ title: 法规速递
 
 ## 最新动态
 
+### ANMAT暂停VIKINGO医疗器械和体外诊断产品跨辖区运输证书
+
+**2026-12-01** | Argentina ANMAT | 安全通报 | !!! HIGH
+
+阿根廷ANMAT已暂停VIKINGO公司持有的医疗器械和体外诊断（IVD）产品跨辖区运输证书。这意味着在暂停期间，该证书覆盖的VIKINGO产品不得在阿根廷各辖区之间运输或分销。公告未说明暂停原因及具体批次。监管事务人员应核查库存并停止相关VIKINGO产品的跨辖区分销。
+
+**标签**: `anmat`, `medical_devices`, `ivd`, `certificate_suspension`, `interjurisdictional_transit`, `vikingo`
+
+[查看来源 (Official Source)](https://www.argentina.gob.ar/noticias/anmat-suspendio-el-certificado-para-realizar-transito-interjurisdiccional-de-productos)
+
+---
+
 ### ANMAT注销55家医疗器械和体外诊断产品跨辖区运输机构资质
 
 **2026-11-18** | Argentina ANMAT | 安全通报 | !!! HIGH

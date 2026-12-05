@@ -28,6 +28,18 @@ Recall #2-13063: 呼吸回路セット / tkb Pneu-Moist呼吸回路システム 
 
 ---
 
+### ANMAT Suspends VIKINGO Certificate for Interjurisdictional Transit of Medical Devices and IVDs
+
+**2026-12-01** | Argentina ANMAT | Safety Communication | !!! HIGH
+
+Argentina's ANMAT suspended the interjurisdictional transit certificate held by VIKINGO for medical devices and in vitro diagnostic (IVD) products. This means VIKINGO products covered by the certificate cannot be moved or distributed between Argentine jurisdictions while the suspension is in force. The alert does not specify the underlying reason or affected lots. Regulatory affairs professionals should verify inventory and halt any interjurisdictional distribution of affected VIKINGO products.
+
+**Tags**: `anmat`, `medical_devices`, `ivd`, `certificate_suspension`, `interjurisdictional_transit`, `vikingo`
+
+[View Source (Official Source)](https://www.argentina.gob.ar/noticias/anmat-suspendio-el-certificado-para-realizar-transito-interjurisdiccional-de-productos)
+
+---
+
 ### Health Canada Updates Scientific Advisory Committee on Cardiovascular System Medical Devices Page
 
 **2026-11-30** | Health Canada | Regulation Update | !! MEDIUM

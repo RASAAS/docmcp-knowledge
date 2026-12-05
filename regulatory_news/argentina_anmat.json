@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "argentina_anmat_20261205_anmat_suspends_vikingo_certificate_for_interjurisdictional_t",
+      "framework": "argentina_anmat",
+      "category": "safety_communication",
+      "title": {
+        "en": "ANMAT Suspends VIKINGO Certificate for Interjurisdictional Transit of Medical Devices and IVDs",
+        "zh": "ANMAT暂停VIKINGO医疗器械和体外诊断产品跨辖区运输证书"
+      },
+      "summary": {
+        "en": "Argentina's ANMAT suspended the interjurisdictional transit certificate held by VIKINGO for medical devices and in vitro diagnostic (IVD) products. This means VIKINGO products covered by the certificate cannot be moved or distributed between Argentine jurisdictions while the suspension is in force. The alert does not specify the underlying reason or affected lots. Regulatory affairs professionals should verify inventory and halt any interjurisdictional distribution of affected VIKINGO products.",
+        "zh": "阿根廷ANMAT已暂停VIKINGO公司持有的医疗器械和体外诊断（IVD）产品跨辖区运输证书。这意味着在暂停期间，该证书覆盖的VIKINGO产品不得在阿根廷各辖区之间运输或分销。公告未说明暂停原因及具体批次。监管事务人员应核查库存并停止相关VIKINGO产品的跨辖区分销。"
+      },
+      "source_url": "https://www.argentina.gob.ar/noticias/anmat-suspendio-el-certificado-para-realizar-transito-interjurisdiccional-de-productos",
+      "source_name": "Official Source",
+      "published_date": "2026-12-01",
+      "detected_date": "2026-12-05T01:27:47Z",
+      "importance": "high",
+      "tags": [
+        "anmat",
+        "medical_devices",
+        "ivd",
+        "certificate_suspension",
+        "interjurisdictional_transit",
+        "vikingo"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
       "id": "argentina_anmat_20261121_anmat_cancels_authorizations_of_55_establishments_for_interj",
       "framework": "argentina_anmat",
       "category": "safety_communication",
@@ -238,5 +266,5 @@
       "status": "published"
     }
   ],
-  "last_updated": "2026-11-21T00:27:16Z"
+  "last_updated": "2026-12-05T01:27:47Z"
 }
