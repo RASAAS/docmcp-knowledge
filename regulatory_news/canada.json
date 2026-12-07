@@ -1,7 +1,214 @@
 {
   "framework": "canada",
-  "last_updated": "2026-11-30T01:16:28Z",
+  "last_updated": "2026-12-07T01:05:10Z",
   "items": [
+    {
+      "id": "canada_20261207_updated_medical_device_establishment_licence_mdel_applicatio",
+      "framework": "canada",
+      "category": "regulation_update",
+      "title": {
+        "en": "Updated: Medical Device Establishment Licence (MDEL) application instructions (FRM-0292)",
+        "zh": "加拿大医疗器械机构许可证（MDEL）申请指南（FRM-0292）更新"
+      },
+      "summary": {
+        "en": "Health Canada has updated the Medical Device Establishment Licence (MDEL) application instructions for form FRM-0292. This affects manufacturers, importers, and distributors of medical devices in Canada who must hold or renew an MDEL. Applicants should review the revised instructions to ensure correct completion and submission of MDEL applications and amendments.",
+        "zh": "加拿大卫生部更新了医疗器械机构许可证（MDEL）申请表 FRM-0292 的申请说明。此更新适用于在加拿大需要持有或更新 MDEL 的医疗器械制造商、进口商和分销商。申请人应查阅修订后的说明，以确保正确填写和提交 MDEL 申请及变更。"
+      },
+      "source_url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/forms/medical-device-establishment-licence-application-form-instructions-0292.html",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-07",
+      "detected_date": "2026-12-07T01:04:40Z",
+      "importance": "medium",
+      "tags": [
+        "mdel",
+        "medical_device",
+        "establishment_licence",
+        "health_canada",
+        "regulatory_compliance"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_health_canada_updates_guidance_on_medical_device_establishme",
+      "framework": "canada",
+      "category": "regulation_update",
+      "title": {
+        "en": "Health Canada Updates Guidance on Medical Device Establishment Licensing (GUI-0016)",
+        "zh": "加拿大卫生部更新医疗器械机构许可证指南（GUI-0016）"
+      },
+      "summary": {
+        "en": "Health Canada has revised GUI-0016, the guidance on medical device establishment licensing under the Medical Devices Regulations. The document affects manufacturers, importers, and distributors of medical devices in Canada, as well as those involved in annual licence reviews and establishment licence amendments. Regulated parties should review the updated guidance to confirm current application, amendment, notification, and record-keeping expectations for establishment licences.",
+        "zh": "加拿大卫生部已修订医疗器械机构许可证指南（GUI-0016）。该指南适用于在加拿大从事医疗器械生产、进口和销售的企业，涉及机构许可证申请、变更、年度审查和记录保存等要求。相关企业应查阅更新内容，核对自己的许可信息和合规流程，确保符合最新要求。"
+      },
+      "source_url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/guidance-medical-device-establishment-licensing-0016.html",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-07",
+      "detected_date": "2026-12-07T01:04:51Z",
+      "importance": "medium",
+      "tags": [
+        "health_canada",
+        "establishment_licensing",
+        "medical_device_compliance"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_updated_how_health_canada_inspects_medical_device_establishm",
+      "framework": "canada",
+      "category": "regulation_update",
+      "title": {
+        "en": "Updated: How Health Canada Inspects Medical Device Establishments (GUI-0064)",
+        "zh": "加拿大卫生部更新医疗器械场所检查指南 (GUI-0064)"
+      },
+      "summary": {
+        "en": "Health Canada has updated guidance document GUI-0064, which describes how it inspects medical device establishments. It applies to establishments required to hold a Medical Device Establishment Licence (MDEL), including manufacturers, importers, and distributors. The guidance covers inspection procedures, frequency, and compliance and enforcement actions. Regulatory affairs professionals should review the updated expectations to prepare for inspections and maintain compliance.",
+        "zh": "加拿大卫生部更新了指南文件 GUI-0064，说明其如何检查医疗器械场所。该指南适用于需持有医疗器械场所许可证（MDEL）的企业，包括制造商、进口商和分销商。指南介绍了检查程序、频率以及合规与执法措施。法规事务人员应审查更新后的要求，为检查做好准备并保持合规。"
+      },
+      "source_url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/inspects-medical-device-establishments-0064.html",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-07",
+      "detected_date": "2026-12-07T01:05:00Z",
+      "importance": "medium",
+      "tags": [
+        "health_canada",
+        "medical_device_inspection",
+        "gui-0064",
+        "mdel",
+        "compliance"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_updated_health_canada_guidance_risk_classification_for_medic",
+      "framework": "canada",
+      "category": "regulation_update",
+      "title": {
+        "en": "Updated Health Canada Guidance: Risk Classification for Medical Device Establishment Inspections (GUI-0079)",
+        "zh": "加拿大卫生部更新医疗器械企业检查风险分类指南（GUI-0079）"
+      },
+      "summary": {
+        "en": "This updated Health Canada guidance (GUI-0079) provides criteria for classifying observations identified during medical device establishment inspections. It applies to medical device manufacturers, importers, and distributors in Canada subject to Health Canada compliance inspections. Regulatory affairs professionals should review the revised risk categories and examples to prepare for inspections and respond appropriately to observations.",
+        "zh": "加拿大卫生部更新了指南 GUI-0079，为医疗器械企业检查中发现的观察项提供风险分类标准。该指南适用于接受加拿大卫生部合规检查的医疗器械制造商、进口商和分销商。法规事务人员应审查更新后的风险类别和示例，以便为检查做好准备并妥善回应观察项。"
+      },
+      "source_url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/guidance-risk-classification-medical-device-observations-0079.html",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-07",
+      "detected_date": "2026-12-07T01:05:10Z",
+      "importance": "medium",
+      "tags": [
+        "medical_devices",
+        "inspection",
+        "risk_classification",
+        "health_canada",
+        "gui-0079",
+        "compliance"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_health_canada_recall_compositcp_double_loaded_suture_anchors",
+      "framework": "canada",
+      "category": "safety_communication",
+      "title": {
+        "en": "Health Canada Recall: ComposiTCP Double Loaded Suture Anchors due to Performance",
+        "zh": "加拿大卫生部召回ComposiTCP双线缝合锚钉：性能问题"
+      },
+      "summary": {
+        "en": "Health Canada has issued a medical device recall/alert for ComposiTCP Double Loaded Suture Anchors due to a performance issue. This affects healthcare facilities, surgeons, and patients where these suture anchors are used or may have been implanted. Regulatory affairs and supply chain personnel should immediately identify affected inventory, follow the manufacturer's/Health Canada recall instructions, quarantine or return the product, and monitor for further safety communications.",
+        "zh": "加拿大卫生部已针对ComposiTCP双线缝合锚钉发布医疗器械召回/警示，原因是性能问题。该事项涉及使用或可能已植入该缝合锚钉的医疗机构、外科医生和患者。相关法规事务和供应链人员应立即核查受影响库存，遵循制造商/加拿大卫生部的召回指示，隔离或退回产品，并密切关注后续安全通报。"
+      },
+      "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-04",
+      "detected_date": "2026-12-07T01:03:53Z",
+      "importance": "high",
+      "tags": [
+        "medical_device_recall",
+        "suture_anchor",
+        "performance_issue"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_health_canada_recall_medline_sparklefresh_denture_adhesive_c",
+      "framework": "canada",
+      "category": "safety_communication",
+      "title": {
+        "en": "Health Canada Recall: Medline SparkleFresh Denture Adhesive Cream Performance Issue",
+        "zh": "加拿大卫生部召回Medline SparkleFresh义齿粘合剂膏（性能问题）"
+      },
+      "summary": {
+        "en": "Health Canada has published a recall/alert for Medline SparkleFresh Denture Adhesive Cream due to a performance issue. The notice affects users, healthcare facilities, and distributors who may have this product. Affected parties should check inventory, stop use, and follow Health Canada or Medline instructions for return or disposal. Regulatory affairs teams should confirm distribution and document the recall action.",
+        "zh": "加拿大卫生部已就Medline SparkleFresh义齿粘合剂膏的性能问题发布召回/警示。该通知涉及用户、医疗机构和分销商。相关方应核查库存、停止使用，并按照加拿大卫生部或Medline的指引进行退货或处置。法规事务团队应确认分销情况并记录召回行动。"
+      },
+      "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-04",
+      "detected_date": "2026-12-07T01:04:07Z",
+      "importance": "high",
+      "tags": [
+        "health_canada",
+        "medical_device_recall",
+        "performance_issue"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_health_canada_alert_elisa_intensive_care_ventilator_performa",
+      "framework": "canada",
+      "category": "safety_communication",
+      "title": {
+        "en": "Health Canada Alert: Elisa Intensive Care Ventilator Performance Issue",
+        "zh": "加拿大卫生部发布Elisa重症监护呼吸机性能问题警报"
+      },
+      "summary": {
+        "en": "Health Canada has issued a medical device recall/alert for the Elisa Intensive Care Ventilator due to a performance issue. This affects healthcare facilities and providers using the affected ventilator units. Users should identify affected devices, follow the manufacturer's recommended actions, and contact the manufacturer or Health Canada for further guidance if needed.",
+        "zh": "加拿大卫生部已就Elisa重症监护呼吸机因性能问题发布医疗器械召回/警报。该问题影响使用受影响呼吸机设备的医疗机构和医护人员。相关用户应识别受影响设备，遵循制造商的建议措施，并在需要时联系制造商或加拿大卫生部获取进一步指导。"
+      },
+      "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/elisa-intensive-care-ventilator",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-03",
+      "detected_date": "2026-12-07T01:04:21Z",
+      "importance": "high",
+      "tags": [
+        "medical_device_recall",
+        "ventilator_safety",
+        "performance_issue"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "canada_20261207_health_canada_recall_alert_cefaly_connected_performance_issu",
+      "framework": "canada",
+      "category": "safety_communication",
+      "title": {
+        "en": "Health Canada Recall Alert: CEFALY Connected Performance Issue",
+        "zh": "加拿大卫生部召回警示：CEFALY Connected 性能问题"
+      },
+      "summary": {
+        "en": "Health Canada has issued a medical device recall/alert for CEFALY Connected due to a performance issue. The affected product is the CEFALY Connected external trigeminal nerve stimulation device used for migraine treatment. Users in Canada should check the recall notice, stop using affected units if instructed, and contact the manufacturer or distributor for remediation.",
+        "zh": "加拿大卫生部就 CEFALY Connected 医疗器械发布召回/警示，原因是存在性能问题。受影响产品为用于偏头痛治疗的 CEFALY Connected 外部三叉神经刺激设备。加拿大用户应查阅召回通知，按要求停止使用受影响设备，并联系制造商或分销商进行后续处理。"
+      },
+      "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/cefaly-connected",
+      "source_name": "Health Canada",
+      "published_date": "2026-12-03",
+      "detected_date": "2026-12-07T01:04:32Z",
+      "importance": "high",
+      "tags": [
+        "medical_device_recall",
+        "performance_issue",
+        "health_canada"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "canada_20261130_health_canada_updates_scientific_advisory_committee_on_cardi",
       "framework": "canada",

@@ -6,6 +6,126 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### Updated: Medical Device Establishment Licence (MDEL) application instructions (FRM-0292)
+
+**2026-12-07** | Health Canada | Regulation Update | !! MEDIUM
+
+Health Canada has updated the Medical Device Establishment Licence (MDEL) application instructions for form FRM-0292. This affects manufacturers, importers, and distributors of medical devices in Canada who must hold or renew an MDEL. Applicants should review the revised instructions to ensure correct completion and submission of MDEL applications and amendments.
+
+**Tags**: `mdel`, `medical_device`, `establishment_licence`, `health_canada`, `regulatory_compliance`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/forms/medical-device-establishment-licence-application-form-instructions-0292.html)
+
+---
+
+### Health Canada Updates Guidance on Medical Device Establishment Licensing (GUI-0016)
+
+**2026-12-07** | Health Canada | Regulation Update | !! MEDIUM
+
+Health Canada has revised GUI-0016, the guidance on medical device establishment licensing under the Medical Devices Regulations. The document affects manufacturers, importers, and distributors of medical devices in Canada, as well as those involved in annual licence reviews and establishment licence amendments. Regulated parties should review the updated guidance to confirm current application, amendment, notification, and record-keeping expectations for establishment licences.
+
+**Tags**: `health_canada`, `establishment_licensing`, `medical_device_compliance`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/guidance-medical-device-establishment-licensing-0016.html)
+
+---
+
+### Updated: How Health Canada Inspects Medical Device Establishments (GUI-0064)
+
+**2026-12-07** | Health Canada | Regulation Update | !! MEDIUM
+
+Health Canada has updated guidance document GUI-0064, which describes how it inspects medical device establishments. It applies to establishments required to hold a Medical Device Establishment Licence (MDEL), including manufacturers, importers, and distributors. The guidance covers inspection procedures, frequency, and compliance and enforcement actions. Regulatory affairs professionals should review the updated expectations to prepare for inspections and maintain compliance.
+
+**Tags**: `health_canada`, `medical_device_inspection`, `gui-0064`, `mdel`, `compliance`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/inspects-medical-device-establishments-0064.html)
+
+---
+
+### Updated Health Canada Guidance: Risk Classification for Medical Device Establishment Inspections (GUI-0079)
+
+**2026-12-07** | Health Canada | Regulation Update | !! MEDIUM
+
+This updated Health Canada guidance (GUI-0079) provides criteria for classifying observations identified during medical device establishment inspections. It applies to medical device manufacturers, importers, and distributors in Canada subject to Health Canada compliance inspections. Regulatory affairs professionals should review the revised risk categories and examples to prepare for inspections and respond appropriately to observations.
+
+**Tags**: `medical_devices`, `inspection`, `risk_classification`, `health_canada`, `gui-0079`, `compliance`
+
+[View Source (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/guidance-risk-classification-medical-device-observations-0079.html)
+
+---
+
+### Health Canada Recall: ComposiTCP Double Loaded Suture Anchors due to Performance
+
+**2026-12-04** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a medical device recall/alert for ComposiTCP Double Loaded Suture Anchors due to a performance issue. This affects healthcare facilities, surgeons, and patients where these suture anchors are used or may have been implanted. Regulatory affairs and supply chain personnel should immediately identify affected inventory, follow the manufacturer's/Health Canada recall instructions, quarantine or return the product, and monitor for further safety communications.
+
+**Tags**: `medical_device_recall`, `suture_anchor`, `performance_issue`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors)
+
+---
+
+### Health Canada Recall: Medline SparkleFresh Denture Adhesive Cream Performance Issue
+
+**2026-12-04** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has published a recall/alert for Medline SparkleFresh Denture Adhesive Cream due to a performance issue. The notice affects users, healthcare facilities, and distributors who may have this product. Affected parties should check inventory, stop use, and follow Health Canada or Medline instructions for return or disposal. Regulatory affairs teams should confirm distribution and document the recall action.
+
+**Tags**: `health_canada`, `medical_device_recall`, `performance_issue`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream)
+
+---
+
+### Steriflush prefilled syringes in Procedure Packs: stop using affected products and quarantine remaining stock (DSI/2026/015)
+
+**2026-12-03** | UK MHRA | Safety Communication | !!! HIGH
+
+The UK MHRA has issued an alert covering Steriflush prefilled syringes supplied in Procedure Packs after Sterisets Manufacturing S.A. initiated a recall at the direction of Infarmed. The recall follows regulatory concerns identified during an inspection. Healthcare providers should immediately stop using affected syringes and quarantine all remaining stock.
+
+**Tags**: `drug_device_alert`, `recall`, `prefilled_syringes`, `procedure_packs`, `steriflush`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock)
+
+---
+
+### Health Canada Alert: Elisa Intensive Care Ventilator Performance Issue
+
+**2026-12-03** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a medical device recall/alert for the Elisa Intensive Care Ventilator due to a performance issue. This affects healthcare facilities and providers using the affected ventilator units. Users should identify affected devices, follow the manufacturer's recommended actions, and contact the manufacturer or Health Canada for further guidance if needed.
+
+**Tags**: `medical_device_recall`, `ventilator_safety`, `performance_issue`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/elisa-intensive-care-ventilator)
+
+---
+
+### Health Canada Recall Alert: CEFALY Connected Performance Issue
+
+**2026-12-03** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a medical device recall/alert for CEFALY Connected due to a performance issue. The affected product is the CEFALY Connected external trigeminal nerve stimulation device used for migraine treatment. Users in Canada should check the recall notice, stop using affected units if instructed, and contact the manufacturer or distributor for remediation.
+
+**Tags**: `medical_device_recall`, `performance_issue`, `health_canada`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/cefaly-connected)
+
+---
+
+### Field Safety Notices: 23 to 27 November 2026
+
+**2026-12-02** | UK MHRA | Safety Communication | !! MEDIUM
+
+This item is the MHRA's weekly compilation of Field Safety Notices (FSNs) issued between 23 and 27 November 2026. It lists safety communications for medical devices and related products, identifying affected devices and required actions. Healthcare providers, device users, and regulatory affairs teams should review the notices to determine if any devices in their inventory are affected. Affected organizations should follow the manufacturer's corrective actions and report any incidents as appropriate.
+
+**Tags**: `field_safety_notice`, `mhra`, `medical_devices`, `safety_alert`, `regulatory_compliance`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026)
+
+---
+
 ### PMDA Class II Recall of Metran Humming View Neonatal/Pediatric Ventilator (Recall #2-13065)
 
 **2026-12-02** | Japan PMDA | Safety Communication | !! MEDIUM

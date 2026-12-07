@@ -1,7 +1,61 @@
 {
   "framework": "uk_mhra",
-  "last_updated": "2026-11-30T01:16:28Z",
+  "last_updated": "2026-12-07T01:05:10Z",
   "items": [
+    {
+      "id": "uk_mhra_20261207_steriflush_prefilled_syringes_in_procedure_packs_stop_using",
+      "framework": "uk_mhra",
+      "category": "safety_communication",
+      "title": {
+        "en": "Steriflush prefilled syringes in Procedure Packs: stop using affected products and quarantine remaining stock (DSI/2026/015)",
+        "zh": "Steriflush预充式注射器（手术包内）：停用受影响产品并隔离剩余库存（DSI/2026/015）"
+      },
+      "summary": {
+        "en": "The UK MHRA has issued an alert covering Steriflush prefilled syringes supplied in Procedure Packs after Sterisets Manufacturing S.A. initiated a recall at the direction of Infarmed. The recall follows regulatory concerns identified during an inspection. Healthcare providers should immediately stop using affected syringes and quarantine all remaining stock.",
+        "zh": "英国MHRA发布警示，涉及手术包内供应的Steriflush预充式注射器。Sterisets Manufacturing S.A.在葡萄牙主管当局Infarmed指示下启动召回，原因是检查中发现监管问题。医疗机构和用户应立即停用受影响产品并隔离所有剩余库存。"
+      },
+      "source_url": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+      "source_name": "MHRA (UK)",
+      "published_date": "2026-12-03",
+      "detected_date": "2026-12-07T01:02:55Z",
+      "importance": "high",
+      "tags": [
+        "drug_device_alert",
+        "recall",
+        "prefilled_syringes",
+        "procedure_packs",
+        "steriflush"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "uk_mhra_20261207_field_safety_notices_23_to_27_november_2026",
+      "framework": "uk_mhra",
+      "category": "safety_communication",
+      "title": {
+        "en": "Field Safety Notices: 23 to 27 November 2026",
+        "zh": "现场安全通知：2026年11月23日至27日"
+      },
+      "summary": {
+        "en": "This item is the MHRA's weekly compilation of Field Safety Notices (FSNs) issued between 23 and 27 November 2026. It lists safety communications for medical devices and related products, identifying affected devices and required actions. Healthcare providers, device users, and regulatory affairs teams should review the notices to determine if any devices in their inventory are affected. Affected organizations should follow the manufacturer's corrective actions and report any incidents as appropriate.",
+        "zh": "该条目为英国MHRA发布的2026年11月23日至27日现场安全通知（FSN）周汇总。通知涉及相关医疗器械的安全信息，列出了受影响器械及需要采取的措施。医疗机构、器械使用者及法规事务团队应核对库存，确认是否有受影响的设备。受影响机构应按照制造商的纠正措施执行，并按要求报告相关事件。"
+      },
+      "source_url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+      "source_name": "MHRA (UK)",
+      "published_date": "2026-12-02",
+      "detected_date": "2026-12-07T01:03:05Z",
+      "importance": "medium",
+      "tags": [
+        "field_safety_notice",
+        "mhra",
+        "medical_devices",
+        "safety_alert",
+        "regulatory_compliance"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "uk_mhra_20261130_mhra_safety_roundup_november_2026_latest_medicines_and_medic",
       "framework": "uk_mhra",

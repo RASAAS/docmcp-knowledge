@@ -6,6 +6,30 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### Steriflush prefilled syringes in Procedure Packs: stop using affected products and quarantine remaining stock (DSI/2026/015)
+
+**2026-12-03** | UK MHRA | Safety Communication | !!! HIGH
+
+The UK MHRA has issued an alert covering Steriflush prefilled syringes supplied in Procedure Packs after Sterisets Manufacturing S.A. initiated a recall at the direction of Infarmed. The recall follows regulatory concerns identified during an inspection. Healthcare providers should immediately stop using affected syringes and quarantine all remaining stock.
+
+**Tags**: `drug_device_alert`, `recall`, `prefilled_syringes`, `procedure_packs`, `steriflush`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock)
+
+---
+
+### Field Safety Notices: 23 to 27 November 2026
+
+**2026-12-02** | UK MHRA | Safety Communication | !! MEDIUM
+
+This item is the MHRA's weekly compilation of Field Safety Notices (FSNs) issued between 23 and 27 November 2026. It lists safety communications for medical devices and related products, identifying affected devices and required actions. Healthcare providers, device users, and regulatory affairs teams should review the notices to determine if any devices in their inventory are affected. Affected organizations should follow the manufacturer's corrective actions and report any incidents as appropriate.
+
+**Tags**: `field_safety_notice`, `mhra`, `medical_devices`, `safety_alert`, `regulatory_compliance`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026)
+
+---
+
 ### MHRA Safety Roundup: November 2026 – Latest Medicines and Medical Device Safety Advice
 
 **2026-11-26** | UK MHRA | Safety Communication | !! MEDIUM

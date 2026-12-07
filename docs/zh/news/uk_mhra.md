@@ -6,6 +6,30 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### Steriflush预充式注射器（手术包内）：停用受影响产品并隔离剩余库存（DSI/2026/015）
+
+**2026-12-03** | UK MHRA | 安全通报 | !!! HIGH
+
+英国MHRA发布警示，涉及手术包内供应的Steriflush预充式注射器。Sterisets Manufacturing S.A.在葡萄牙主管当局Infarmed指示下启动召回，原因是检查中发现监管问题。医疗机构和用户应立即停用受影响产品并隔离所有剩余库存。
+
+**标签**: `drug_device_alert`, `recall`, `prefilled_syringes`, `procedure_packs`, `steriflush`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock)
+
+---
+
+### 现场安全通知：2026年11月23日至27日
+
+**2026-12-02** | UK MHRA | 安全通报 | !! MEDIUM
+
+该条目为英国MHRA发布的2026年11月23日至27日现场安全通知（FSN）周汇总。通知涉及相关医疗器械的安全信息，列出了受影响器械及需要采取的措施。医疗机构、器械使用者及法规事务团队应核对库存，确认是否有受影响的设备。受影响机构应按照制造商的纠正措施执行，并按要求报告相关事件。
+
+**标签**: `field_safety_notice`, `mhra`, `medical_devices`, `safety_alert`, `regulatory_compliance`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026)
+
+---
+
 ### MHRA发布2026年11月安全综述：药品与医疗器械安全建议
 
 **2026-11-26** | UK MHRA | 安全通报 | !! MEDIUM

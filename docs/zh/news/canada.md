@@ -6,6 +6,102 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### 加拿大医疗器械机构许可证（MDEL）申请指南（FRM-0292）更新
+
+**2026-12-07** | Health Canada | 法规更新 | !! MEDIUM
+
+加拿大卫生部更新了医疗器械机构许可证（MDEL）申请表 FRM-0292 的申请说明。此更新适用于在加拿大需要持有或更新 MDEL 的医疗器械制造商、进口商和分销商。申请人应查阅修订后的说明，以确保正确填写和提交 MDEL 申请及变更。
+
+**标签**: `mdel`, `medical_device`, `establishment_licence`, `health_canada`, `regulatory_compliance`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/forms/medical-device-establishment-licence-application-form-instructions-0292.html)
+
+---
+
+### 加拿大卫生部更新医疗器械机构许可证指南（GUI-0016）
+
+**2026-12-07** | Health Canada | 法规更新 | !! MEDIUM
+
+加拿大卫生部已修订医疗器械机构许可证指南（GUI-0016）。该指南适用于在加拿大从事医疗器械生产、进口和销售的企业，涉及机构许可证申请、变更、年度审查和记录保存等要求。相关企业应查阅更新内容，核对自己的许可信息和合规流程，确保符合最新要求。
+
+**标签**: `health_canada`, `establishment_licensing`, `medical_device_compliance`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences/directives-guidance-documents-policies/guidance-medical-device-establishment-licensing-0016.html)
+
+---
+
+### 加拿大卫生部更新医疗器械场所检查指南 (GUI-0064)
+
+**2026-12-07** | Health Canada | 法规更新 | !! MEDIUM
+
+加拿大卫生部更新了指南文件 GUI-0064，说明其如何检查医疗器械场所。该指南适用于需持有医疗器械场所许可证（MDEL）的企业，包括制造商、进口商和分销商。指南介绍了检查程序、频率以及合规与执法措施。法规事务人员应审查更新后的要求，为检查做好准备并保持合规。
+
+**标签**: `health_canada`, `medical_device_inspection`, `gui-0064`, `mdel`, `compliance`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/inspects-medical-device-establishments-0064.html)
+
+---
+
+### 加拿大卫生部更新医疗器械企业检查风险分类指南（GUI-0079）
+
+**2026-12-07** | Health Canada | 法规更新 | !! MEDIUM
+
+加拿大卫生部更新了指南 GUI-0079，为医疗器械企业检查中发现的观察项提供风险分类标准。该指南适用于接受加拿大卫生部合规检查的医疗器械制造商、进口商和分销商。法规事务人员应审查更新后的风险类别和示例，以便为检查做好准备并妥善回应观察项。
+
+**标签**: `medical_devices`, `inspection`, `risk_classification`, `health_canada`, `gui-0079`, `compliance`
+
+[查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/guidance-risk-classification-medical-device-observations-0079.html)
+
+---
+
+### 加拿大卫生部召回ComposiTCP双线缝合锚钉：性能问题
+
+**2026-12-04** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部已针对ComposiTCP双线缝合锚钉发布医疗器械召回/警示，原因是性能问题。该事项涉及使用或可能已植入该缝合锚钉的医疗机构、外科医生和患者。相关法规事务和供应链人员应立即核查受影响库存，遵循制造商/加拿大卫生部的召回指示，隔离或退回产品，并密切关注后续安全通报。
+
+**标签**: `medical_device_recall`, `suture_anchor`, `performance_issue`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors)
+
+---
+
+### 加拿大卫生部召回Medline SparkleFresh义齿粘合剂膏（性能问题）
+
+**2026-12-04** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部已就Medline SparkleFresh义齿粘合剂膏的性能问题发布召回/警示。该通知涉及用户、医疗机构和分销商。相关方应核查库存、停止使用，并按照加拿大卫生部或Medline的指引进行退货或处置。法规事务团队应确认分销情况并记录召回行动。
+
+**标签**: `health_canada`, `medical_device_recall`, `performance_issue`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream)
+
+---
+
+### 加拿大卫生部发布Elisa重症监护呼吸机性能问题警报
+
+**2026-12-03** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部已就Elisa重症监护呼吸机因性能问题发布医疗器械召回/警报。该问题影响使用受影响呼吸机设备的医疗机构和医护人员。相关用户应识别受影响设备，遵循制造商的建议措施，并在需要时联系制造商或加拿大卫生部获取进一步指导。
+
+**标签**: `medical_device_recall`, `ventilator_safety`, `performance_issue`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/elisa-intensive-care-ventilator)
+
+---
+
+### 加拿大卫生部召回警示：CEFALY Connected 性能问题
+
+**2026-12-03** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部就 CEFALY Connected 医疗器械发布召回/警示，原因是存在性能问题。受影响产品为用于偏头痛治疗的 CEFALY Connected 外部三叉神经刺激设备。加拿大用户应查阅召回通知，按要求停止使用受影响设备，并联系制造商或分销商进行后续处理。
+
+**标签**: `medical_device_recall`, `performance_issue`, `health_canada`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/cefaly-connected)
+
+---
+
 ### 加拿大卫生部更新心血管系统医疗器械科学咨询委员会页面
 
 **2026-11-30** | Health Canada | 法规更新 | !! MEDIUM
