@@ -60,9 +60,9 @@ Consolidated statistics:
 
 ## Batch download full text with ArticleFetcher {#af-fetch}
 
-After screening, export the DOI list from the relevant-articles toolbar and use **ArticleFetcher v0.5.1** to download open-access PDFs. The window title should read `Article Fetcher v0.5.1`. If you still have an older copy, download again and replace it.
+After screening, export the DOI list from the relevant-articles toolbar and use **ArticleFetcher v0.5.2** to download open-access PDFs. The window title should read `Article Fetcher v0.5.2`. v0.5.1 and earlier can save a different paper under the Step 4 filename. Delete those files and download again with v0.5.2.
 
-**Download ArticleFetcher v0.5.1:**
+**Download ArticleFetcher v0.5.2:**
 
 - Windows: [China](https://app.reguverse.com/downloads/ArticleFetcher-Windows.zip) · [International](https://app.team-ra.org/downloads/ArticleFetcher-Windows.zip)
 - macOS: [China](https://app.reguverse.com/downloads/ArticleFetcher-macOS-GUI.zip) · [International](https://app.team-ra.org/downloads/ArticleFetcher-macOS-GUI.zip)
@@ -76,7 +76,7 @@ You can also use the **Windows** / **macOS** links next to “Batch PDF download
    - **Output dir**: the folder where PDFs should be saved
    - **Email (API ID)**: an email for Unpaywall
    - Check **Bypass system proxy** if a VPN or proxy blocks downloads
-4. Click **Start Download**. When it finishes, the same folder contains `download_report.csv`.
+4. Click **Start Download**. When it finishes, the same folder contains `download_report.csv`. The tool reads the DOI on the first pages of each PDF. If that DOI is a different article, the file is not saved and the row is failed. Do not rename another PDF to the suggested filename and upload it.
 5. Back in Step 4, click **Import Batch Results** and select `download_report.csv` to mark which articles have full text.
 
 ![ArticleFetcher Fetch: choose the DOI CSV and output folder, then start the download](/guide/af/fetch.png)

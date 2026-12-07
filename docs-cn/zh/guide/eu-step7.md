@@ -31,7 +31,7 @@ Step 7 对拟纳入的全文做质量评分、来源分类和数据提取。来�
 
 ## 用 ArticleFetcher 按纳排归档 PDF {#af-organize}
 
-评价后可 **导出清单**，用 ArticleFetcher **Organize** 把 PDF 分到纳入/排除文件夹。须使用 v0.5.1 或更新版本。下载与 [Step 4](./eu-step4.html#af-fetch) 相同。
+评价后可 **导出清单**，用 ArticleFetcher **Organize** 把 PDF 分到纳入/排除文件夹。须使用 **v0.5.2** 或更新版本。下载与 [Step 4](./eu-step4.html#af-fetch) 相同。
 
 1. 在 Step 7 汇总处 **导出清单**，得到处置 CSV。
 2. 打开 ArticleFetcher 的 **Organize** 页：选择当初下载 PDF 的文件夹和该清单。
@@ -39,6 +39,8 @@ Step 7 对拟纳入的全文做质量评分、来源分类和数据提取。来�
 4. **Organize Files**。查看 `Included/`、`Excluded/`、`Unmatched/` 和 `organize_report.csv`。
 
 匹配顺序：完整文件名 → 筛选号 → 用下载报告按 DOI 补匹配。同一 DOI 的额外 PDF 各留一份；不会按「姓 + 年份」合并不同文章。
+
+Organize 不打开 PDF 核对正文。文件名是第 4 步题录、正文却是另一篇时，会仍按文件名归档，第 7 步也会按正文写成另一篇。请先用 v0.5.2 重新下载，再归档。
 
 ![ArticleFetcher Organize](/guide/af/organize.png)
 

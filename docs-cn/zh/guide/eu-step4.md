@@ -24,7 +24,7 @@ Step 4 按 Step 3 的纳入/排除标准做标题/摘要筛选，并按检索类
 
 ## 用 ArticleFetcher 批量下载全文 {#af-fetch}
 
-筛选完成后，可在相关文献表导出 DOI 列表，用 **ArticleFetcher v0.5.1** 批量下载开放获取全文。请使用窗口标题为 `Article Fetcher v0.5.1` 的版本。
+筛选完成后，可在相关文献表导出 DOI 列表，用 **ArticleFetcher v0.5.2** 批量下载开放获取全文。请使用窗口标题为 `Article Fetcher v0.5.2` 的版本。v0.5.1 及更早版本可能把另一篇文献的 PDF 存成第 4 步给出的文件名，请删掉这些文件后用 v0.5.2 重新下载。
 
 - Windows：[国内](https://app.reguverse.com/downloads/ArticleFetcher-Windows.zip) · [国际](https://app.team-ra.org/downloads/ArticleFetcher-Windows.zip)
 - macOS：[国内](https://app.reguverse.com/downloads/ArticleFetcher-macOS-GUI.zip) · [国际](https://app.team-ra.org/downloads/ArticleFetcher-macOS-GUI.zip)
@@ -33,7 +33,7 @@ Step 4 按 Step 3 的纳入/排除标准做标题/摘要筛选，并按检索类
 
 1. 点击 **导出 DOI**，保存 CSV（序号、标题、DOI、建议文件名）。
 2. 打开 ArticleFetcher 的 **Fetch** 页：选择该 CSV、输出文件夹，填写用于 Unpaywall 的邮箱；如遇代理干扰，勾选 **Bypass system proxy**。
-3. **Start Download**。完成后同一文件夹会有 `download_report.csv`。
+3. **Start Download**。完成后同一文件夹会有 `download_report.csv`。程序会核对 PDF 开头的 DOI。正文若是另一篇文献，该文件不会保存，报告里这一条为失败。不要把别的 PDF 改成建议文件名再上传。
 4. 回到 Step 4，**导入批量结果**，导入该报告，标记哪些文献已有全文。
 
 ![ArticleFetcher Fetch](/guide/af/fetch.png)
