@@ -6,6 +6,96 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### FDA通报BMC Medical与React Health Luna G3 APAP呼吸机固件修正
+
+**2026-12-08** | FDA | cdrh_news | !!! HIGH
+
+FDA CDRH发布了一则关于BMC Medical和React Health Luna G3 APAP气道正压通气设备的器械修正通知。该修正涉及一项固件更新，旨在解决已发现的设备问题。受影响患者、护理人员和医疗机构应确认其设备是否在范围内，并按照制造商说明更新固件。相关方应关注FDA和制造商的后续通知，以获取进一步说明或截止日期。
+
+**标签**: `positive_airway_pressure`, `firmware_correction`, `medical_device_recall`, `respiratory_devices`, `cdrh_update`
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap)
+
+---
+
+### FDA公告：Merit Medical召回并停用Surfacer Inside-Out Access导管系统
+
+**2026-12-08** | FDA | cdrh_news | !!! HIGH
+
+FDA已发布Merit Medical Systems Surfacer Inside-Out Access导管系统的召回和市场停用通知，该产品用于逆向中心静脉再通。此措施影响使用该导管系统的医疗机构和医护人员。相关用户应立即停止使用、隔离相关器械，并按照Merit Medical的退回或处置要求执行。
+
+**标签**: `recall`, `central_venous_access`, `merit_medical`, `fda`, `medical_device_safety`
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside)
+
+---
+
+### Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories
+
+**2026-12-08** | FDA | cdrh_news | !! MEDIUM
+
+CDRH News
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories)
+
+---
+
+### FDA宣布召回：Tandem Diabetes移除Tandem Mobi胰岛素泵
+
+**2026-12-08** | FDA | cdrh_news | !!! HIGH
+
+FDA CDRH发布消息，Tandem Diabetes Care正在召回/移除Tandem Mobi胰岛素泵。受影响人群包括使用该泵的患者、护理人员及相关医疗机构。受影响用户应立即按照FDA和制造商的通知核对设备，联系Tandem Diabetes Care进行退货或更换；法规事务人员应关注FDA召回页面获取具体型号和纠正/移除要求。
+
+**标签**: `insulin_pump_recall`, `tandem_diabetes`, `cdrh_news`, `medical_device_safety`
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps)
+
+---
+
+### Class I Recall: Pulmodyne Inc. - Intersurgical Smoothbore Breathing Systems, Model Numbers:    1) REF: 5025000, 2
+
+**2026-12-02** | FDA | recall_class1 | !! MEDIUM
+
+Recall #Z-0492-2027 by Pulmodyne Inc.. Reason: Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.. Quantity: 473 units.
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0492-2027)
+
+---
+
+### Arrow International 耐高压 Arrowg+ard Blue Advance 单腔 PICC 套件 I 级召回
+
+**2026-12-02** | FDA | recall_class1 | !!! HIGH
+
+FDA 已将 Arrow International, LLC 的召回编号 Z-0498-2027 判定为 I 级召回，涉及预装导丝的耐高压 Arrowg+ard Blue Advance 单腔 PICC 套件。本次召回数量为 1,390 件，原因是血管内、外周及中心导管和导丝的亲水涂层弹簧导丝在生理盐水湿润后可能不均匀膨胀，存在涂层脱落或栓塞风险。相关机构应立即识别并隔离受影响产品，停止使用，并按 Arrow International 的召回通知处理。
+
+**标签**: `class_i_recall`, `picc_kit`, `guidewire_coating`, `arrow_international`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0498-2027)
+
+---
+
+### Class I Recall: ARROW INTERNATIONAL, LLC - Pressure Injectable Arrowg+ard Blue Advance One-Lumen JACC with 80 cm Hydroph
+
+**2026-12-02** | FDA | recall_class1 | !! MEDIUM
+
+Recall #Z-0503-2027 by ARROW INTERNATIONAL, LLC. Reason: Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating. Quantity: 446.
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0503-2027)
+
+---
+
+### Pulmodyne Intersurgical 呼吸回路 I 级召回：软接头可能断开致通气丧失
+
+**2026-12-02** | FDA | recall_class1 | !!! HIGH
+
+Pulmodyne Inc. 正在召回 1,975 台 Intersurgical Smoothbore 呼吸回路（REF 5183000），原因是软接头可能从管路脱落，导致通气丧失或通气受损。此为 I 级召回，属于最严重级别，可能造成严重伤害或死亡。相关用户应立即隔离受影响设备，并遵循 Pulmodyne 的召回指示。
+
+**标签**: `class_i_recall`, `breathing_systems`, `ventilation_loss`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0494-2027)
+
+---
+
 ### FDA一级召回：Tandem Mobi胰岛素泵假性堵塞报警（80,938台）
 
 **2026-11-11** | FDA | recall_class1 | !!! HIGH

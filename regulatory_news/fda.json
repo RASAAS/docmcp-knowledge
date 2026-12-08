@@ -1,7 +1,201 @@
 {
   "framework": "fda",
-  "last_updated": "2026-11-24T04:09:08Z",
+  "last_updated": "2026-12-08T06:21:54Z",
   "items": [
+    {
+      "id": "fda_20261208_fda_announces_firmware_correction_for_bmc_medical_and_react",
+      "framework": "fda",
+      "category": "cdrh_news",
+      "title": {
+        "en": "FDA Announces Firmware Correction for BMC Medical and React Health Luna G3 APAP Devices",
+        "zh": "FDA通报BMC Medical与React Health Luna G3 APAP呼吸机固件修正"
+      },
+      "summary": {
+        "en": "FDA CDRH has published a device correction notice for BMC Medical and React Health Luna G3 APAP positive airway pressure devices. The correction involves a firmware update intended to address an identified device issue. Affected patients, caregivers, and healthcare providers should check whether their device is included and follow manufacturer instructions for the firmware update. Stakeholders should monitor FDA and manufacturer communications for any additional instructions or deadlines.",
+        "zh": "FDA CDRH发布了一则关于BMC Medical和React Health Luna G3 APAP气道正压通气设备的器械修正通知。该修正涉及一项固件更新，旨在解决已发现的设备问题。受影响患者、护理人员和医疗机构应确认其设备是否在范围内，并按照制造商说明更新固件。相关方应关注FDA和制造商的后续通知，以获取进一步说明或截止日期。"
+      },
+      "source_url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+      "source_name": "FDA",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-08T06:20:43Z",
+      "importance": "high",
+      "tags": [
+        "positive_airway_pressure",
+        "firmware_correction",
+        "medical_device_recall",
+        "respiratory_devices",
+        "cdrh_update"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_fda_announces_merit_medical_surfacer_inside_out_access_cathe",
+      "framework": "fda",
+      "category": "cdrh_news",
+      "title": {
+        "en": "FDA Announces Merit Medical Surfacer Inside-Out Access Catheter System Recall and Removal",
+        "zh": "FDA公告：Merit Medical召回并停用Surfacer Inside-Out Access导管系统"
+      },
+      "summary": {
+        "en": "FDA has announced a recall and market removal of the Merit Medical Systems Surfacer Inside-Out Access Catheter System, used for reverse central venous recanalization. The action affects healthcare facilities and providers using this catheter system. Users should immediately stop use, quarantine affected devices, and follow Merit Medical's return or disposal instructions.",
+        "zh": "FDA已发布Merit Medical Systems Surfacer Inside-Out Access导管系统的召回和市场停用通知，该产品用于逆向中心静脉再通。此措施影响使用该导管系统的医疗机构和医护人员。相关用户应立即停止使用、隔离相关器械，并按照Merit Medical的退回或处置要求执行。"
+      },
+      "source_url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
+      "source_name": "FDA",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-08T06:21:07Z",
+      "importance": "high",
+      "tags": [
+        "recall",
+        "central_venous_access",
+        "merit_medical",
+        "fda",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_electric_bed_recall_medline_removes_or_corrects_all_medline",
+      "framework": "fda",
+      "category": "cdrh_news",
+      "title": {
+        "en": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+        "zh": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories"
+      },
+      "summary": {
+        "en": "CDRH News",
+        "zh": "CDRH News"
+      },
+      "source_url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+      "source_name": "FDA",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-08T06:21:38Z",
+      "importance": "medium",
+      "tags": [],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_fda_announces_recall_tandem_diabetes_removes_tandem_mobi_ins",
+      "framework": "fda",
+      "category": "cdrh_news",
+      "title": {
+        "en": "FDA Announces Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
+        "zh": "FDA宣布召回：Tandem Diabetes移除Tandem Mobi胰岛素泵"
+      },
+      "summary": {
+        "en": "FDA’s CDRH announced that Tandem Diabetes Care is recalling/removing the Tandem Mobi insulin pump. The action affects patients, caregivers, and healthcare providers using or managing the Tandem Mobi system. Affected users should immediately follow FDA and manufacturer recall instructions, including checking affected devices and contacting Tandem Diabetes Care for return or replacement. Regulatory affairs professionals should monitor the FDA recall page for device identification and correction/removal requirements.",
+        "zh": "FDA CDRH发布消息，Tandem Diabetes Care正在召回/移除Tandem Mobi胰岛素泵。受影响人群包括使用该泵的患者、护理人员及相关医疗机构。受影响用户应立即按照FDA和制造商的通知核对设备，联系Tandem Diabetes Care进行退货或更换；法规事务人员应关注FDA召回页面获取具体型号和纠正/移除要求。"
+      },
+      "source_url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
+      "source_name": "FDA",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-08T06:21:54Z",
+      "importance": "high",
+      "tags": [
+        "insulin_pump_recall",
+        "tandem_diabetes",
+        "cdrh_news",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_class_i_recall_pulmodyne_inc_intersurgical_smoothbore_breath",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: Pulmodyne Inc. - Intersurgical Smoothbore Breathing Systems, Model Numbers:    1) REF: 5025000, 2",
+        "zh": "Class I Recall: Pulmodyne Inc. - Intersurgical Smoothbore Breathing Systems, Model Numbers:    1) REF: 5025000, 2"
+      },
+      "summary": {
+        "en": "Recall #Z-0492-2027 by Pulmodyne Inc.. Reason: Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.. Quantity: 473 units.",
+        "zh": "Recall #Z-0492-2027 by Pulmodyne Inc.. Reason: Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.. Quantity: 473 units."
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0492-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-02",
+      "detected_date": "2026-12-08T06:19:14Z",
+      "importance": "medium",
+      "tags": [],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_class_i_recall_arrow_international_pressure_injectable_arrow",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: Arrow International Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC Kit (Z-0498-2027)",
+        "zh": "Arrow International 耐高压 Arrowg+ard Blue Advance 单腔 PICC 套件 I 级召回"
+      },
+      "summary": {
+        "en": "FDA classified recall #Z-0498-2027 by Arrow International, LLC as a Class I recall for the Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC Kit pre-loaded with a guidewire. The recall covers 1,390 intravascular, peripheral, and central catheters and guidewires whose hydrophilic-coated spring wire guide components may swell inconsistently when hydrated with saline, creating a risk of coating separation or embolism. Users should immediately identify and quarantine affected products, discontinue use, and follow Arrow International's recall instructions.",
+        "zh": "FDA 已将 Arrow International, LLC 的召回编号 Z-0498-2027 判定为 I 级召回，涉及预装导丝的耐高压 Arrowg+ard Blue Advance 单腔 PICC 套件。本次召回数量为 1,390 件，原因是血管内、外周及中心导管和导丝的亲水涂层弹簧导丝在生理盐水湿润后可能不均匀膨胀，存在涂层脱落或栓塞风险。相关机构应立即识别并隔离受影响产品，停止使用，并按 Arrow International 的召回通知处理。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0498-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-02",
+      "detected_date": "2026-12-08T06:19:29Z",
+      "importance": "high",
+      "tags": [
+        "class_i_recall",
+        "picc_kit",
+        "guidewire_coating",
+        "arrow_international"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_class_i_recall_arrow_international_llc_pressure_injectable_a",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: ARROW INTERNATIONAL, LLC - Pressure Injectable Arrowg+ard Blue Advance One-Lumen JACC with 80 cm Hydroph",
+        "zh": "Class I Recall: ARROW INTERNATIONAL, LLC - Pressure Injectable Arrowg+ard Blue Advance One-Lumen JACC with 80 cm Hydroph"
+      },
+      "summary": {
+        "en": "Recall #Z-0503-2027 by ARROW INTERNATIONAL, LLC. Reason: Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating. Quantity: 446.",
+        "zh": "Recall #Z-0503-2027 by ARROW INTERNATIONAL, LLC. Reason: Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating. Quantity: 446."
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0503-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-02",
+      "detected_date": "2026-12-08T06:20:01Z",
+      "importance": "medium",
+      "tags": [],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261208_class_i_recall_pulmodyne_intersurgical_smoothbore_breathing",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: Pulmodyne Intersurgical Smoothbore Breathing Systems (REF 5183000) – Soft Connector Disconnection Risk",
+        "zh": "Pulmodyne Intersurgical 呼吸回路 I 级召回：软接头可能断开致通气丧失"
+      },
+      "summary": {
+        "en": "Pulmodyne Inc. is recalling 1,975 units of Intersurgical Smoothbore Breathing Systems (REF 5183000) because soft connectors may disconnect from the tube, potentially causing loss or compromise of ventilation. This is a Class I recall, the most serious type, indicating a risk of serious injury or death. Affected users should immediately identify and quarantine the devices and follow Pulmodyne's recall instructions.",
+        "zh": "Pulmodyne Inc. 正在召回 1,975 台 Intersurgical Smoothbore 呼吸回路（REF 5183000），原因是软接头可能从管路脱落，导致通气丧失或通气受损。此为 I 级召回，属于最严重级别，可能造成严重伤害或死亡。相关用户应立即隔离受影响设备，并遵循 Pulmodyne 的召回指示。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0494-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-02",
+      "detected_date": "2026-12-08T06:20:18Z",
+      "importance": "high",
+      "tags": [
+        "class_i_recall",
+        "breathing_systems",
+        "ventilation_loss"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "fda_20261124_class_i_recall_tandem_mobi_insulin_pump_due_to_false_positiv",
       "framework": "fda",

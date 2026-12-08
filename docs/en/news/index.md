@@ -6,6 +6,52 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### FDA Announces Firmware Correction for BMC Medical and React Health Luna G3 APAP Devices
+
+**2026-12-08** | FDA | cdrh_news | !!! HIGH
+
+FDA CDRH has published a device correction notice for BMC Medical and React Health Luna G3 APAP positive airway pressure devices. The correction involves a firmware update intended to address an identified device issue. Affected patients, caregivers, and healthcare providers should check whether their device is included and follow manufacturer instructions for the firmware update. Stakeholders should monitor FDA and manufacturer communications for any additional instructions or deadlines.
+
+**Tags**: `positive_airway_pressure`, `firmware_correction`, `medical_device_recall`, `respiratory_devices`, `cdrh_update`
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap)
+
+---
+
+### FDA Announces Merit Medical Surfacer Inside-Out Access Catheter System Recall and Removal
+
+**2026-12-08** | FDA | cdrh_news | !!! HIGH
+
+FDA has announced a recall and market removal of the Merit Medical Systems Surfacer Inside-Out Access Catheter System, used for reverse central venous recanalization. The action affects healthcare facilities and providers using this catheter system. Users should immediately stop use, quarantine affected devices, and follow Merit Medical's return or disposal instructions.
+
+**Tags**: `recall`, `central_venous_access`, `merit_medical`, `fda`, `medical_device_safety`
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside)
+
+---
+
+### Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories
+
+**2026-12-08** | FDA | cdrh_news | !! MEDIUM
+
+CDRH News
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories)
+
+---
+
+### FDA Announces Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps
+
+**2026-12-08** | FDA | cdrh_news | !!! HIGH
+
+FDA’s CDRH announced that Tandem Diabetes Care is recalling/removing the Tandem Mobi insulin pump. The action affects patients, caregivers, and healthcare providers using or managing the Tandem Mobi system. Affected users should immediately follow FDA and manufacturer recall instructions, including checking affected devices and contacting Tandem Diabetes Care for return or replacement. Regulatory affairs professionals should monitor the FDA recall page for device identification and correction/removal requirements.
+
+**Tags**: `insulin_pump_recall`, `tandem_diabetes`, `cdrh_news`, `medical_device_safety`
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps)
+
+---
+
 ### Updated: Medical Device Establishment Licence (MDEL) application instructions (FRM-0292)
 
 **2026-12-07** | Health Canada | Regulation Update | !! MEDIUM
@@ -111,6 +157,50 @@ Health Canada has issued a medical device recall/alert for CEFALY Connected due 
 **Tags**: `medical_device_recall`, `performance_issue`, `health_canada`
 
 [View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/cefaly-connected)
+
+---
+
+### Class I Recall: Pulmodyne Inc. - Intersurgical Smoothbore Breathing Systems, Model Numbers:    1) REF: 5025000, 2
+
+**2026-12-02** | FDA | recall_class1 | !! MEDIUM
+
+Recall #Z-0492-2027 by Pulmodyne Inc.. Reason: Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.. Quantity: 473 units.
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0492-2027)
+
+---
+
+### Class I Recall: Arrow International Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC Kit (Z-0498-2027)
+
+**2026-12-02** | FDA | recall_class1 | !!! HIGH
+
+FDA classified recall #Z-0498-2027 by Arrow International, LLC as a Class I recall for the Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC Kit pre-loaded with a guidewire. The recall covers 1,390 intravascular, peripheral, and central catheters and guidewires whose hydrophilic-coated spring wire guide components may swell inconsistently when hydrated with saline, creating a risk of coating separation or embolism. Users should immediately identify and quarantine affected products, discontinue use, and follow Arrow International's recall instructions.
+
+**Tags**: `class_i_recall`, `picc_kit`, `guidewire_coating`, `arrow_international`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0498-2027)
+
+---
+
+### Class I Recall: ARROW INTERNATIONAL, LLC - Pressure Injectable Arrowg+ard Blue Advance One-Lumen JACC with 80 cm Hydroph
+
+**2026-12-02** | FDA | recall_class1 | !! MEDIUM
+
+Recall #Z-0503-2027 by ARROW INTERNATIONAL, LLC. Reason: Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating. Quantity: 446.
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0503-2027)
+
+---
+
+### Class I Recall: Pulmodyne Intersurgical Smoothbore Breathing Systems (REF 5183000) – Soft Connector Disconnection Risk
+
+**2026-12-02** | FDA | recall_class1 | !!! HIGH
+
+Pulmodyne Inc. is recalling 1,975 units of Intersurgical Smoothbore Breathing Systems (REF 5183000) because soft connectors may disconnect from the tube, potentially causing loss or compromise of ventilation. This is a Class I recall, the most serious type, indicating a risk of serious injury or death. Affected users should immediately identify and quarantine the devices and follow Pulmodyne's recall instructions.
+
+**Tags**: `class_i_recall`, `breathing_systems`, `ventilation_loss`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0494-2027)
 
 ---
 
