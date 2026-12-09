@@ -1,7 +1,113 @@
 {
   "framework": "japan_pmda",
-  "last_updated": "2026-12-02T15:25:51Z",
+  "last_updated": "2026-12-09T04:04:36Z",
   "items": [
+    {
+      "id": "japan_pmda_20261209_class_ii_recall_of_farawave_ablation_catheter_by_boston_scie",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "Class II Recall of FARAWAVE Ablation Catheter by Boston Scientific Japan (Recall No. 2-13076)",
+        "zh": "波士顿科学日本 FARAWAVE 消融导管 II 级召回（编号 2-13076）"
+      },
+      "summary": {
+        "en": "The PMDA has issued a Class II recall (No. 2-13076) for the FARAWAVE catheter, an ablation cardiovascular catheter manufactured by Boston Scientific Japan K.K. This recall affects healthcare facilities that use the FARAWAVE catheter for cardiac ablation procedures. Facilities should immediately identify affected lots, quarantine unused devices, and follow the manufacturer and PMDA instructions for return or corrective action. Details of the specific safety issue are provided in the PMDA notice.",
+        "zh": "PMDA 已发布针对波士顿科学日本株式会社 FARAWAVE 导管（用于消融的心血管导管）的 II 级召回（编号 2-13076）。该召回涉及使用 FARAWAVE 导管进行心脏消融手术的医疗机构。相关机构应立即核对受影响批次，隔离未使用产品，并按照制造商和 PMDA 的要求进行退回或纠正处理。具体安全问题的详细说明见 PMDA 通知。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13076",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-09T04:03:31Z",
+      "importance": "medium",
+      "tags": [
+        "class_ii_recall",
+        "farawave_catheter",
+        "boston_scientific",
+        "pmda"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261209_pmda_class_ii_recall_icu_medical_japan_portex_special_endotr",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall: ICU Medical Japan PORTEX Special Endotracheal Tube (Non-Cuffed Ventilation Tube)",
+        "zh": "PMDA II类召回：ICU Medical Japan PORTEX特殊气管内导管（非套囊通气导管）"
+      },
+      "summary": {
+        "en": "Japan's PMDA has posted a Class II medical device recall (#2-13075) for the PORTEX Special Endotracheal Tube (non-cuffed ventilation tracheal tube) manufactured by ICU Medical Japan Co., Ltd. This product is an endotracheal tube used for ventilation. Healthcare facilities should identify affected lots, quarantine the products, and follow the manufacturer's recall or return instructions. The specific safety issue is not detailed in the available notice, but Class II indicates a moderate risk of adverse health consequences.",
+        "zh": "日本PMDA发布了一项医疗器械II类召回（#2-13075），涉及ICU Medical Japan株式会社生产的PORTEX特殊气管内导管（非套囊通气用气管导管）。该产品为通气用气管导管。医疗机构应核查受影响批次、停止使用并隔离产品，按照制造商召回要求处理。现有通知未详述具体不良原因，但II类召回提示可能造成中度健康风险。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13075",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-09T04:03:45Z",
+      "importance": "medium",
+      "tags": [
+        "pmda",
+        "recall",
+        "class_ii",
+        "endotracheal_tube",
+        "icu_medical_japan"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261209_pmda_class_ii_recall_2_13074_imris_electric_operating_table",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall 2-13074: IMRIS Electric Operating Table ORT200 by Saikyo Biotech",
+        "zh": "PMDA II级召回2-13074：西京生物科技IMRIS电动手术台ORT200"
+      },
+      "summary": {
+        "en": "PMDA has issued a Class II recall for the IMRIS Electric Operating Table ORT200, a general-purpose electric operating table distributed in Japan by Saikyo Biotech Co., Ltd. The recall indicates a moderate safety/performance issue; the specific technical reason is not detailed in the provided notice. Healthcare facilities should check for affected ORT200 units, follow any stop-use instructions, and contact Saikyo Biotech for inspection, repair, or replacement.",
+        "zh": "PMDA已发布II级召回（编号2-13074），涉及西京生物科技株式会社在日本经销的IMRIS电动手术台ORT200（通用电动手术台）。该召回表明存在中等安全/性能问题；本次通知未提供具体技术原因。医疗机构应核查是否有受影响设备，按指示停用并联系西京生物科技进行检查、维修或更换。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13074",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-08",
+      "detected_date": "2026-12-09T04:04:13Z",
+      "importance": "medium",
+      "tags": [
+        "class_ii_recall",
+        "electric_operating_table",
+        "pmda",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261209_pmda_class_ii_recall_getinge_flow_i_anesthesia_system_recall",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall: Getinge FLOW-i Anesthesia System (Recall No. 2-13072)",
+        "zh": "日本PMDA II类召回：Getinge FLOW-i麻醉系统（召回编号2-13072）"
+      },
+      "summary": {
+        "en": "Japan's PMDA has published a Class II recall (No. 2-13072) for the FLOW-i anesthesia system marketed by Getinge Group Japan K.K. This recall involves the anesthesia system and is classified as Class II, indicating a moderate safety risk. Affected facilities should review the official PMDA recall notice for the specific device issue and follow the manufacturer's instructions for inspection, correction, or other required actions.",
+        "zh": "日本PMDA发布了对Getinge Group Japan K.K.销售的FLOW-i麻醉系统的II类召回（编号2-13072）。该召回涉及麻醉系统，属于中等风险级别。受影响的医疗机构应查阅PMDA官方召回通知了解具体安全问题和制造商要求，并按指示对设备进行检查、更正或采取其他必要措施。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13072",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-07",
+      "detected_date": "2026-12-09T04:04:36Z",
+      "importance": "medium",
+      "tags": [
+        "pmda_recall",
+        "anesthesia_system",
+        "class_ii",
+        "getinge",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "japan_pmda_20261202_pmda_class_ii_recall_of_metran_humming_view_neonatal_pediatr",
       "framework": "japan_pmda",

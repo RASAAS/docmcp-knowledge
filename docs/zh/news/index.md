@@ -52,6 +52,42 @@ FDA CDRH发布消息，Tandem Diabetes Care正在召回/移除Tandem Mobi胰岛�
 
 ---
 
+### 波士顿科学日本 FARAWAVE 消融导管 II 级召回（编号 2-13076）
+
+**2026-12-08** | Japan PMDA | 安全通报 | !! MEDIUM
+
+PMDA 已发布针对波士顿科学日本株式会社 FARAWAVE 导管（用于消融的心血管导管）的 II 级召回（编号 2-13076）。该召回涉及使用 FARAWAVE 导管进行心脏消融手术的医疗机构。相关机构应立即核对受影响批次，隔离未使用产品，并按照制造商和 PMDA 的要求进行退回或纠正处理。具体安全问题的详细说明见 PMDA 通知。
+
+**标签**: `class_ii_recall`, `farawave_catheter`, `boston_scientific`, `pmda`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13076)
+
+---
+
+### PMDA II类召回：ICU Medical Japan PORTEX特殊气管内导管（非套囊通气导管）
+
+**2026-12-08** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA发布了一项医疗器械II类召回（#2-13075），涉及ICU Medical Japan株式会社生产的PORTEX特殊气管内导管（非套囊通气用气管导管）。该产品为通气用气管导管。医疗机构应核查受影响批次、停止使用并隔离产品，按照制造商召回要求处理。现有通知未详述具体不良原因，但II类召回提示可能造成中度健康风险。
+
+**标签**: `pmda`, `recall`, `class_ii`, `endotracheal_tube`, `icu_medical_japan`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13075)
+
+---
+
+### PMDA II级召回2-13074：西京生物科技IMRIS电动手术台ORT200
+
+**2026-12-08** | Japan PMDA | 安全通报 | !! MEDIUM
+
+PMDA已发布II级召回（编号2-13074），涉及西京生物科技株式会社在日本经销的IMRIS电动手术台ORT200（通用电动手术台）。该召回表明存在中等安全/性能问题；本次通知未提供具体技术原因。医疗机构应核查是否有受影响设备，按指示停用并联系西京生物科技进行检查、维修或更换。
+
+**标签**: `class_ii_recall`, `electric_operating_table`, `pmda`, `medical_device_safety`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13074)
+
+---
+
 ### 加拿大医疗器械机构许可证（MDEL）申请指南（FRM-0292）更新
 
 **2026-12-07** | Health Canada | 法规更新 | !! MEDIUM
@@ -97,6 +133,18 @@ FDA CDRH发布消息，Tandem Diabetes Care正在召回/移除Tandem Mobi胰岛�
 **标签**: `medical_devices`, `inspection`, `risk_classification`, `health_canada`, `gui-0079`, `compliance`
 
 [查看来源 (Health Canada)](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/information-health-product/medical-devices/guidance-risk-classification-medical-device-observations-0079.html)
+
+---
+
+### 日本PMDA II类召回：Getinge FLOW-i麻醉系统（召回编号2-13072）
+
+**2026-12-07** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA发布了对Getinge Group Japan K.K.销售的FLOW-i麻醉系统的II类召回（编号2-13072）。该召回涉及麻醉系统，属于中等风险级别。受影响的医疗机构应查阅PMDA官方召回通知了解具体安全问题和制造商要求，并按指示对设备进行检查、更正或采取其他必要措施。
+
+**标签**: `pmda_recall`, `anesthesia_system`, `class_ii`, `getinge`, `medical_device_safety`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13072)
 
 ---
 

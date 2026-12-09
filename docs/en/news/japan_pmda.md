@@ -6,6 +6,54 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### Class II Recall of FARAWAVE Ablation Catheter by Boston Scientific Japan (Recall No. 2-13076)
+
+**2026-12-08** | Japan PMDA | Safety Communication | !! MEDIUM
+
+The PMDA has issued a Class II recall (No. 2-13076) for the FARAWAVE catheter, an ablation cardiovascular catheter manufactured by Boston Scientific Japan K.K. This recall affects healthcare facilities that use the FARAWAVE catheter for cardiac ablation procedures. Facilities should immediately identify affected lots, quarantine unused devices, and follow the manufacturer and PMDA instructions for return or corrective action. Details of the specific safety issue are provided in the PMDA notice.
+
+**Tags**: `class_ii_recall`, `farawave_catheter`, `boston_scientific`, `pmda`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13076)
+
+---
+
+### PMDA Class II Recall: ICU Medical Japan PORTEX Special Endotracheal Tube (Non-Cuffed Ventilation Tube)
+
+**2026-12-08** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has posted a Class II medical device recall (#2-13075) for the PORTEX Special Endotracheal Tube (non-cuffed ventilation tracheal tube) manufactured by ICU Medical Japan Co., Ltd. This product is an endotracheal tube used for ventilation. Healthcare facilities should identify affected lots, quarantine the products, and follow the manufacturer's recall or return instructions. The specific safety issue is not detailed in the available notice, but Class II indicates a moderate risk of adverse health consequences.
+
+**Tags**: `pmda`, `recall`, `class_ii`, `endotracheal_tube`, `icu_medical_japan`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13075)
+
+---
+
+### PMDA Class II Recall 2-13074: IMRIS Electric Operating Table ORT200 by Saikyo Biotech
+
+**2026-12-08** | Japan PMDA | Safety Communication | !! MEDIUM
+
+PMDA has issued a Class II recall for the IMRIS Electric Operating Table ORT200, a general-purpose electric operating table distributed in Japan by Saikyo Biotech Co., Ltd. The recall indicates a moderate safety/performance issue; the specific technical reason is not detailed in the provided notice. Healthcare facilities should check for affected ORT200 units, follow any stop-use instructions, and contact Saikyo Biotech for inspection, repair, or replacement.
+
+**Tags**: `class_ii_recall`, `electric_operating_table`, `pmda`, `medical_device_safety`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13074)
+
+---
+
+### PMDA Class II Recall: Getinge FLOW-i Anesthesia System (Recall No. 2-13072)
+
+**2026-12-07** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has published a Class II recall (No. 2-13072) for the FLOW-i anesthesia system marketed by Getinge Group Japan K.K. This recall involves the anesthesia system and is classified as Class II, indicating a moderate safety risk. Affected facilities should review the official PMDA recall notice for the specific device issue and follow the manufacturer's instructions for inspection, correction, or other required actions.
+
+**Tags**: `pmda_recall`, `anesthesia_system`, `class_ii`, `getinge`, `medical_device_safety`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13072)
+
+---
+
 ### PMDA Class II Recall of Metran Humming View Neonatal/Pediatric Ventilator (Recall #2-13065)
 
 **2026-12-02** | Japan PMDA | Safety Communication | !! MEDIUM
