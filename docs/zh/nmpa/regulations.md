@@ -1,14 +1,14 @@
 ---
 title: NMPA 法规规章
-generated: '2026-10-29'
-doc_count: 59
+generated: '2026-12-10'
+doc_count: 60
 ---
 
 # NMPA 法规规章
 
 <!-- AUTO-GENERATED: do not edit below this line -->
 
-> 共 **59** 篇文档，最后更新：2026-10-29
+> 共 **60** 篇文档，最后更新：2026-12-10
 
 | 文档名称 | 文号 | 发布年份 |
 |----------|------|----------|
@@ -71,4 +71,5 @@ doc_count: 59
 | [国家药品监督管理局继续有效的医疗器械规范性文件目录](/zh/nmpa/regulations/nmpa-guidance-d031fc87172e) |  | 2020 |
 | [医疗器械拓展性临床试验管理规定（试行）](/zh/nmpa/regulations/nmpa-notice-2020-41) |  | 2020 |
 | [医疗器械定期风险评价报告撰写规范](/zh/nmpa/regulations/nmpa-notice-2020-46) |  | 2020 |
+| [关于扩大医疗器械注册人制度试点工作](/zh/nmpa/regulations/gov-2019-d3cd74edfa) |  | 2019 |
 
