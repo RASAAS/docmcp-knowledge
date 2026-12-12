@@ -2081,11 +2081,11 @@
   },
   "newzealand_medsafe/safety_comms": {
     "url": "https://medsafe.govt.nz/safety/SafetyCommunications.asp",
-    "last_checked": "2026-12-05T01:27:18.129111",
+    "last_checked": "2026-12-12T09:58:47.357412",
     "seen_ids": [
       "[Alert] Hand Control Replacement for  KayserBetten Safe Surround Genie \r\n\t\t\t\tBed",
-      "[Alert] Product \r\n\t\t\t\tAlert of Dexcom US G7 Sensors: Lots 1725204004 and 1725069002",
-      "[Alert] Stop using Euky Bear \r\n\t\t\t\tWarm Steam Vaporiser â model number EBSV2013"
+      "[Alert] Stop using Euky Bear \r\n\t\t\t\tWarm Steam Vaporiser â model number EBSV2013",
+      "[Alert] Product \r\n\t\t\t\tAlert of Dexcom US G7 Sensors: Lots 1725204004 and 1725069002"
     ]
   },
   "australia_tga/regulations_search": {
@@ -2110,33 +2110,33 @@
   },
   "mexico_cofepris/safety_alerts": {
     "url": "https://www.gob.mx/cofepris/acciones-y-programas/alertas-sanitarias-336947",
-    "last_checked": "2026-12-05T01:27:13.370252",
+    "last_checked": "2026-12-12T09:58:41.864372",
     "seen_titles": [
       "Imprime la página completa",
-      "COFEPRIS publica Visor de Registros Sanitarios de Dispositivos Médicos",
-      "En la investigación por Cyclospora cayetanensis, ni México ni EE.UU. han encontrado el parásito en lechugas de origen mexicano",
-      "COFEPRIS realiza investigación en la planta empacadora de chiles jalapeños en Nuevo León",
       "Contesta nuestra encuesta de satisfacción.",
+      "COFEPRIS fortalece acciones de coordinación para atender emergencias sanitarias en temporada de lluvias y huracanes 2026",
+      "COFEPRIS realiza investigación en la planta empacadora de chiles jalapeños en Nuevo León",
+      "COFEPRIS publica Visor de Registros Sanitarios de Dispositivos Médicos",
       "Riesgo de recolectar y consumir hongos silvestres",
-      "COFEPRIS acata declaratoria de inconstitucionalidad emitida por la SCJN en materia de autoconsumo lúdico de cannabis y tetrahidrocannabinol",
-      "COFEPRIS fortalece acciones de coordinación para atender emergencias sanitarias en temporada de lluvias y huracanes 2026"
+      "En la investigación por Cyclospora cayetanensis, ni México ni EE.UU. han encontrado el parásito en lechugas de origen mexicano",
+      "COFEPRIS acata declaratoria de inconstitucionalidad emitida por la SCJN en materia de autoconsumo lúdico de cannabis y tetrahidrocannabinol"
     ]
   },
   "argentina_anmat/safety_alerts": {
     "url": "https://www.argentina.gob.ar/anmat/alertas",
-    "last_checked": "2026-12-05T01:27:14.608331",
+    "last_checked": "2026-12-12T09:58:43.069974",
     "seen_titles": [
-      "18 de noviembre de 2026ANMAT dio de baja la habilitación de la firma FEMEDICAL S.A.",
-      "18 de noviembre de 2026ANMAT dio de baja las habilitaciones de 55 establecimientos que realizan tránsito interjurisdiccional de productos médicos y productos para diagnóstico de uso “in vitro”",
-      "03 de septiembre de 2026ANMAT prohibió los productos médicos de la marca “MEDICAL ADVANCE”",
-      "14 de septiembre de 2026ANMAT prohibió cualquier producto médico identificado como “Tornillo acondicionado individualmente” con la denominación \"BIO ASIST - IMPLANTS\"",
+      "01 de diciembre de 2026ANMAT suspendió el certificado para realizar tránsito interjurisdiccional de Productos Médicos y Productos para Diagnóstico de Uso In Vitro de la firma VIKINGO",
       "10 de agosto de 2026ANMAT prohíbe una unidad del producto médico DERMATOSCOPIO marca FotoFinder",
       "16 de septiembre de 2026ANMAT prohíbe todas las series de  equipo médico de alta frecuencia de la marca TEXEL",
-      "30 de junio de 2026ANMAT prohíbe un lote de un producto médico falsificado de la firma LINEDERM",
+      "18 de noviembre de 2026ANMAT dio de baja las habilitaciones de 55 establecimientos que realizan tránsito interjurisdiccional de productos médicos y productos para diagnóstico de uso “in vitro”",
       "20 de agosto de 2026ANMAT prohíbe un equipo médico de la marca ALMA LASERS SOPRANO ICE",
-      "03 de septiembre de 2026ANMAT prohíbe un lote del producto médico SCULPTRA® de la firma GALDERMA",
+      "14 de septiembre de 2026ANMAT prohibió cualquier producto médico identificado como “Tornillo acondicionado individualmente” con la denominación \"BIO ASIST - IMPLANTS\"",
+      "03 de septiembre de 2026ANMAT prohibió los productos médicos de la marca “MEDICAL ADVANCE”",
+      "18 de noviembre de 2026ANMAT dio de baja la habilitación de la firma FEMEDICAL S.A.",
       "01 de octubre de 2026ANMAT prohíbe un producto médico de la marca Smith & Nephew",
-      "01 de diciembre de 2026ANMAT suspendió el certificado para realizar tránsito interjurisdiccional de Productos Médicos y Productos para Diagnóstico de Uso In Vitro de la firma VIKINGO"
+      "03 de septiembre de 2026ANMAT prohíbe un lote del producto médico SCULPTRA® de la firma GALDERMA",
+      "30 de junio de 2026ANMAT prohíbe un lote de un producto médico falsificado de la firma LINEDERM"
     ]
   },
   "taiwan_tfda/safety_alerts": {
