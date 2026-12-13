@@ -6,6 +6,18 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### New FSCA 4.0 PDF Form Mandatory from 1 April 2027 for EU Medical Device Field Safety Corrective Actions
+
+**2026-12-07** | EU MDR/IVDR | Regulation Update | !! MEDIUM
+
+The European Commission has published a new Field Safety Corrective Action form, FSCA 4.0 PDF, which will become mandatory from 1 April 2027. Medical device manufacturers and other economic operators submitting FSCAs under the EU MDR/IVDR framework must use this new form by the deadline. Companies should update internal vigilance procedures, templates, and reporting systems to ensure a timely transition.
+
+**Tags**: `fsca`, `field_safety_corrective_action`, `eu_mdr`, `vigilance_reporting`
+
+[View Source (European Commission)](https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40)
+
+---
+
 ### MDCG 2026-7: Guidance on Technical Documentation Assessment Report and PSUR Evaluation for Eudamed
 
 **2026-11-26** | EU MDR/IVDR | Regulation Update | !!! HIGH

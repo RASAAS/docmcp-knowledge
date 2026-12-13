@@ -6,6 +6,18 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### 欧盟医疗器械FSCA 4.0 PDF新表自2027年4月1日起强制使用
+
+**2026-12-07** | EU MDR/IVDR | 法规更新 | !! MEDIUM
+
+欧洲委员会发布了新版现场安全纠正措施表格FSCA 4.0 PDF，自2027年4月1日起强制使用。根据欧盟MDR/IVDR提交FSCA的医疗器械制造商和相关经济经营者必须在截止日期前改用该新表格。企业应更新内部警戒程序、模板和报告系统，以确保平稳过渡。
+
+**标签**: `fsca`, `field_safety_corrective_action`, `eu_mdr`, `vigilance_reporting`
+
+[查看来源 (European Commission)](https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40)
+
+---
+
 ### MDCG 2026-7：Eudamed技术文档评估报告与PSUR评价指南
 
 **2026-11-26** | EU MDR/IVDR | 法规更新 | !!! HIGH

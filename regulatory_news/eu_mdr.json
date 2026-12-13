@@ -1,7 +1,33 @@
 {
   "framework": "eu_mdr",
-  "last_updated": "2026-11-29T00:10:11Z",
+  "last_updated": "2026-12-13T07:48:54Z",
   "items": [
+    {
+      "id": "eu_mdr_20261213_new_fsca_4_0_pdf_form_mandatory_from_1_april_2027_for_eu_med",
+      "framework": "eu_mdr",
+      "category": "regulation_update",
+      "title": {
+        "en": "New FSCA 4.0 PDF Form Mandatory from 1 April 2027 for EU Medical Device Field Safety Corrective Actions",
+        "zh": "欧盟医疗器械FSCA 4.0 PDF新表自2027年4月1日起强制使用"
+      },
+      "summary": {
+        "en": "The European Commission has published a new Field Safety Corrective Action form, FSCA 4.0 PDF, which will become mandatory from 1 April 2027. Medical device manufacturers and other economic operators submitting FSCAs under the EU MDR/IVDR framework must use this new form by the deadline. Companies should update internal vigilance procedures, templates, and reporting systems to ensure a timely transition.",
+        "zh": "欧洲委员会发布了新版现场安全纠正措施表格FSCA 4.0 PDF，自2027年4月1日起强制使用。根据欧盟MDR/IVDR提交FSCA的医疗器械制造商和相关经济经营者必须在截止日期前改用该新表格。企业应更新内部警戒程序、模板和报告系统，以确保平稳过渡。"
+      },
+      "source_url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40",
+      "source_name": "European Commission",
+      "published_date": "2026-12-07",
+      "detected_date": "2026-12-13T07:48:54Z",
+      "importance": "medium",
+      "tags": [
+        "fsca",
+        "field_safety_corrective_action",
+        "eu_mdr",
+        "vigilance_reporting"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "eu_mdr_20261129_mdcg_2026_7_guidance_on_technical_documentation_assessment_r",
       "framework": "eu_mdr",
