@@ -16,11 +16,11 @@ export default {
       ]
     },
     {
-      "text": "EU MDR Updates (28)",
+      "text": "EU MDR Updates (29)",
       "collapsed": true,
       "items": [
         {
-          "text": "View in Chinese (28 articles)",
+          "text": "View in Chinese (29 articles)",
           "link": "/zh/insights/eu-mdr-updates"
         }
       ]

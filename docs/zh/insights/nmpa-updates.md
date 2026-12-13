@@ -1,6 +1,6 @@
 ---
 title: NMPA 合规动态
-generated: '2026-12-03'
+generated: '2026-12-13'
 doc_count: 35
 ---
 
@@ -8,7 +8,7 @@ doc_count: 35
 
 <!-- AUTO-GENERATED: do not edit below this line -->
 
-> 共 **35** 篇文档，最后更新：2026-12-03
+> 共 **35** 篇文档，最后更新：2026-12-13
 
 | 文档名称 | 文号 | 发布年份 |
 |----------|------|----------|

@@ -1,14 +1,14 @@
 ---
 title: EU MDR 合规动态
-generated: '2026-12-03'
-doc_count: 28
+generated: '2026-12-13'
+doc_count: 29
 ---
 
 # EU MDR 合规动态
 
 <!-- AUTO-GENERATED: do not edit below this line -->
 
-> 共 **28** 篇文档，最后更新：2026-12-03
+> 共 **29** 篇文档，最后更新：2026-12-13
 
 | 文档名称 | 文号 | 发布年份 |
 |----------|------|----------|
@@ -34,6 +34,7 @@ doc_count: 28
 | [EUDAMED强制使用下SS(C)P管理职责转移：制造商直接上传时代的合规准备与三大关键时间节点](/zh/insights/eu-mdr-updates/management-transfer-of-ss-c-p-in-eudamed-after-mandatory-use-compliance-preparat) |  | 2026 |
 | [MDCG 2019-6 Rev5关于公告机构要求问答解析](/zh/insights/eu-mdr-updates/mdcg-2019-6-rev5) |  | 2025 |
 | [MDR合规深度解析：按照各国语言要求优化欧洲市场准入](/zh/insights/eu-mdr-updates/mdr-language-requirements) |  | 2025 |
+| [欧盟警戒报告体系迭代升级：FSCA 4.0新表格2027年4月1日强制实施的全景解读与企业合规应对路径](/zh/insights/eu-mdr-updates/navigating-the-fsca-4-0-mandate-a-comprehensive-regulatory-interpretation-of-the) |  | 2026 |
 | [欧盟UDI分配责任新规：MDCG 2026-5立场文件重塑制造商与经销商合规边界](/zh/insights/eu-mdr-updates/new-eu-udi-assignment-responsibility-rules-mdcg-2026-5-position-paper-reshapes-c) |  | 2026 |
 | [欧盟MDR协调标准九大类别升级：从(EU) 2026/1231看符合性推定与制造商文件审查新要求](/zh/insights/eu-mdr-updates/nine-category-harmonised-standards-upgrade-under-the-eu-mdr-presumption-of-confo) |  | 2026 |
 | [PMCF 问卷调查的伦理审查和知情同意](/zh/insights/eu-mdr-updates/pmcf-survey-ec-ic) |  | 2025 |

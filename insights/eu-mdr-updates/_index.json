@@ -1,8 +1,23 @@
 {
   "category": "insights/eu-mdr-updates",
-  "last_updated": "2026-11-29",
-  "count": 28,
+  "last_updated": "2026-12-13",
+  "count": 29,
   "entries": [
+    {
+      "id": "insights-navigating-the-fsca-4-0-mandate-a-comprehensive-regulatory-interpretation-of-the",
+      "title": {
+        "zh": "欧盟警戒报告体系迭代升级：FSCA 4.0新表格2027年4月1日强制实施的全景解读与企业合规应对路径",
+        "en": "Navigating the FSCA 4.0 Mandate: A Comprehensive Regulatory Interpretation of the EU's New Field Safety Corrective Action Reporting Framework Effective 1 April 2027"
+      },
+      "published_date": "2026-12-07",
+      "subcategory": "eu-mdr-updates",
+      "source_url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40",
+      "excerpt": {
+        "zh": "## 一、政策背景与意义  2026年12月7日，欧洲委员会通过欧盟医疗器械协调平台（EUDAMED）官方渠道发布了一则重要更新：新版现场安全纠正措施（Field Safety Corrective Action, FSCA）报告表格——**FSCA 4.0 PDF（文件编号 SB 11371）**——已正式发布，并将于**2027年4月1日起强制使用**。这一更新标志着欧盟医疗器械监管框架（MD",
+        "en": "# Navigating the FSCA 4.0 Mandate: A Comprehensive Regulatory Interpretation of the EU's New Field Safety Corrective Action Reporting Framework Effective 1 April 2027  ## 1. Policy Background & Signif"
+      },
+      "status": "active"
+    },
     {
       "id": "insights-from-filing-compliance-to-lifecycle-evidence-governance-the-regulatory-rationale",
       "title": {

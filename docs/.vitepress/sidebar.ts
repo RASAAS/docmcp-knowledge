@@ -10,7 +10,7 @@ export default {
       "link": "/zh/nmpa/guidance"
     },
     {
-      "text": "其他 (524)",
+      "text": "其他 (525)",
       "collapsed": true,
       "items": [
         {
@@ -1124,6 +1124,10 @@ export default {
         {
           "text": "抗人球蛋白检测试剂注册技术审查指导原则",
           "link": "/zh/nmpa/guidance/cmde-2018-36-ffbe"
+        },
+        {
+          "text": "抗微生物药物敏感性检测试剂注册审查指导原则",
+          "link": "/zh/nmpa/guidance/cmde-2026-3e68e7d497"
         },
         {
           "text": "抗核抗体检测试剂注册技术审查指导原则",
@@ -3702,7 +3706,7 @@ export default {
       "link": "/zh/nmpa/regulations"
     },
     {
-      "text": "法规全文 (59)",
+      "text": "法规全文 (60)",
       "collapsed": false,
       "items": [
         {
@@ -3748,6 +3752,10 @@ export default {
         {
           "text": "关于医疗器械主文档登记事项",
           "link": "/zh/nmpa/regulations/gov-2021-051a873d3e"
+        },
+        {
+          "text": "关于扩大医疗器械注册人制度试点工作",
+          "link": "/zh/nmpa/regulations/gov-2019-d3cd74edfa"
         },
         {
           "text": "关于第一类医疗器械备案有关事项的公告",
@@ -4096,7 +4104,7 @@ export default {
       ]
     },
     {
-      "text": "EU MDR 合规动态 (28)",
+      "text": "EU MDR 合规动态 (29)",
       "collapsed": true,
       "items": [
         {
@@ -4182,6 +4190,10 @@ export default {
         {
           "text": "医疗器械法规 (MDR) 技术文档编写说明",
           "link": "/zh/insights/eu-mdr-updates/mdr-td-bpg"
+        },
+        {
+          "text": "欧盟警戒报告体系迭代升级：FSCA 4.0新表格2027年4月1日强制实施的全景解读与企业合规应对路径",
+          "link": "/zh/insights/eu-mdr-updates/navigating-the-fsca-4-0-mandate-a-comprehensive-regulatory-interpretation-of-the"
         },
         {
           "text": "欧盟UDI分配责任新规：MDCG 2026-5立场文件重塑制造商与经销商合规边界",
