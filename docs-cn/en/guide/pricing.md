@@ -17,7 +17,7 @@ The shared cloud serves individual accounts only (Trial, Starter, Basic, and ind
 
 ## Dedicated machines
 
-A dedicated machine uses the same Qwen4-max as the shared cloud. Included credits and top-up prices match the former team plan. Bring-your-own model keys are not offered. Every row below is a one-year contract with no monthly option. Individual Pro's monthly price does not apply to these rows.
+Every row below is a one-year contract with no monthly option. Individual Pro's monthly price does not apply to these rows.
 
 | Plan | Yearly | Seats | Monthly Credits | Concurrent generation |
 |---|---:|---|---:|---|
@@ -27,7 +27,7 @@ A dedicated machine uses the same Qwen4-max as the shared cloud. Included credit
 | **Max, standard** | **¥98,000** | Same | 16,000 | 10 at once |
 | CRO | Same price as Max | Same as Max | 16,000 | Same as the Max size chosen, plus CRM |
 
-Six or more seats require Max. A machine in mainland China uses the existing overseas hop for live foreign database lookups. A machine outside mainland China connects directly. The regulatory texts live on that machine.
+Six or more seats require Max.
 
 ## Feature Comparison
 
