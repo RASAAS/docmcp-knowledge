@@ -6,6 +6,52 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### 加拿大召回可重复使用电外科圈套器及圈套线因性能问题
+
+**2026-12-11** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部因性能问题对可重复使用电外科圈套器及圈套线发布召回/警报。这些器械在电外科手术中可能无法按预期工作，可能影响患者安全。医疗机构应识别受影响批次，隔离器械，并遵循制造商的召回指示。
+
+**标签**: `medical_device_recall`, `electrosurgical_snares`, `performance_issue`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/reusable-electrosurgical-snares-snare-wires)
+
+---
+
+### 加拿大卫生部发布AC3 Optimus IABP性能问题召回警报
+
+**2026-12-10** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部因性能问题发布AC3 Optimus主动脉内球囊反搏泵（IABP）召回/警报。使用该设备的医疗机构应审查警报、识别受影响设备并遵循制造商建议的措施。该安全警报与加拿大医疗器械合规和患者安全监测相关。
+
+**标签**: `medical_device_recall`, `iabp`, `performance_issue`, `health_canada`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/ac3-optimus-iabp)
+
+---
+
+### 加拿大召回Icon 25 hCG尿液/血清检测试剂：标签包装与性能问题
+
+**2026-12-10** | Health Canada | 安全通报 | !!! HIGH
+
+加拿大卫生部发布Icon 25 hCG尿液/血清检测器械召回警报，涉及标签包装与性能问题。该产品为用于hCG检测的体外诊断试剂，在加拿大销售或使用的相关批次可能受影响。法规事务人员应核查库存、识别受影响批次，并按加拿大卫生部及制造商指示执行隔离、退货或纠正措施。
+
+**标签**: `health_canada`, `medical_device_recall`, `ivd`, `labelling_packaging`, `performance`
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/icon-25-hcg-urineserum)
+
+---
+
+### EVIS EXERA III Duodenovideoscope
+
+**2026-12-10** | Health Canada | 安全通报 | !! MEDIUM
+
+Sterility
+
+[查看来源 (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/evis-exera-iii-duodenovideoscope-2)
+
+---
+
 ### 加拿大医疗器械机构许可证（MDEL）申请指南（FRM-0292）更新
 
 **2026-12-07** | Health Canada | 法规更新 | !! MEDIUM

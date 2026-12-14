@@ -6,6 +6,52 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### Health Canada Recalls Reusable Electrosurgical Snares and Snare Wires for Performance Issues
+
+**2026-12-11** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a recall/alert for reusable electrosurgical snares and snare wires due to performance concerns. These devices may not function as intended during electrosurgical procedures, potentially affecting patient safety. Healthcare facilities should identify affected lots, quarantine the devices, and follow the manufacturer's recall instructions.
+
+**Tags**: `medical_device_recall`, `electrosurgical_snares`, `performance_issue`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/reusable-electrosurgical-snares-snare-wires)
+
+---
+
+### Health Canada recall alert for AC3 Optimus IABP due to performance issue
+
+**2026-12-10** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a recall/alert for the AC3 Optimus intra-aortic balloon pump (IABP) due to a performance concern. Healthcare facilities using this device should review the alert, identify affected units, and follow the manufacturer's recommended actions. This safety alert is relevant to Canadian medical device compliance and patient safety monitoring.
+
+**Tags**: `medical_device_recall`, `iabp`, `performance_issue`, `health_canada`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/ac3-optimus-iabp)
+
+---
+
+### Health Canada Recall: Icon 25 hCG Urine/Serum - Labelling/Packaging Performance Issue
+
+**2026-12-10** | Health Canada | Safety Communication | !!! HIGH
+
+Health Canada has issued a recall alert for the Icon 25 hCG Urine/Serum device due to labelling and packaging - performance concerns. The affected product is an in vitro diagnostic used for hCG detection. Regulatory affairs professionals should verify inventory, identify affected lots, and follow Health Canada and manufacturer instructions for quarantine, return, or corrective action.
+
+**Tags**: `health_canada`, `medical_device_recall`, `ivd`, `labelling_packaging`, `performance`
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/icon-25-hcg-urineserum)
+
+---
+
+### EVIS EXERA III Duodenovideoscope
+
+**2026-12-10** | Health Canada | Safety Communication | !! MEDIUM
+
+Sterility
+
+[View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/evis-exera-iii-duodenovideoscope-2)
+
+---
+
 ### Updated: Medical Device Establishment Licence (MDEL) application instructions (FRM-0292)
 
 **2026-12-07** | Health Canada | Regulation Update | !! MEDIUM

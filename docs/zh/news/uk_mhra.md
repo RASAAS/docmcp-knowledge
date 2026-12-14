@@ -6,6 +6,54 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### MHRA就软件和AI医疗器械预定变更控制计划指南征求意见
+
+**2026-12-11** | UK MHRA | 法规更新 | !!! HIGH
+
+MHRA已就软件和人工智能医疗器械的预定变更控制计划（PCCP）草案指南发起意见征询。这是英国政府回应国家委员会建议后交付的首个承诺。相关软件和AI医疗器械制造商应审阅该指南草案并向MHRA提交反馈，以影响最终版本。
+
+**标签**: `mhra`, `software_as_a_medical_device`, `artificial_intelligence`, `predetermined_change_control_plan`, `draft_guidance`, `consultation`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements)
+
+---
+
+### MHRA安全警报：婴儿肠绞痛禁用加热或冷冻肚围，存在严重烧伤风险（DSI/2026/017）
+
+**2026-12-09** | UK MHRA | 安全通报 | !!! HIGH
+
+MHRA发布安全警报DSI/2026/017，警告家长和照护者不要将加热或冷冻肚围用于婴儿，包括用于缓解肠绞痛、胀气、反流或相关不适，因为可能导致严重烧伤。供应商必须立即停止销售和供应这些产品。监管专业人员应将此视为强制性停售要求，并核查受影响库存。
+
+**标签**: `safety_alert`, `burn_risk`, `infant_devices`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017)
+
+---
+
+### MHRA 现场安全通告：2026年11月30日至12月4日
+
+**2026-12-08** | UK MHRA | 安全通报 | !! MEDIUM
+
+英国MHRA发布了2026年11月30日至12月4日的每周现场安全通告（FSN）清单，包含3条新条目。这些通告适用于在英国分销的特定医疗器械，需要医疗机构、设备供应商和用户关注。相关方应查阅所列FSN，识别库存中受影响的器械，并及时遵循制造商建议的措施。
+
+**标签**: `field_safety_notice`, `mhra`, `medical_device_safety`, `post_market_surveillance`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026)
+
+---
+
+### MHRA安全警报：预防胰岛素泵输注过量与不足（DSI/2026/016）
+
+**2026-12-08** | UK MHRA | 安全通报 | !!! HIGH
+
+英国MHRA发布安全警报DSI/2026/016，此前收到因胰岛素泵预充问题、堵塞和胰岛素泄漏导致意外过量或不足输注并造成严重伤害的报告。受影响的包括医护人员和胰岛素泵使用者。关键措施包括遵循安全使用步骤进行预充、监测堵塞和泄漏，并注意在特定情况下警报可能不会触发，不能仅依赖设备报警。
+
+**标签**: `insulin_pumps`, `safety_alert`, `infusion_pumps`
+
+[查看来源 (MHRA (UK))](https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016)
+
+---
+
 ### Steriflush预充式注射器（手术包内）：停用受影响产品并隔离剩余库存（DSI/2026/015）
 
 **2026-12-03** | UK MHRA | 安全通报 | !!! HIGH

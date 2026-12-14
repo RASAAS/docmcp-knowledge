@@ -6,6 +6,54 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### MHRA seeks views on draft Predetermined Change Control Plan guidance for software and AI medical devices
+
+**2026-12-11** | UK MHRA | Regulation Update | !!! HIGH
+
+The MHRA has launched a consultation on draft guidance for Predetermined Change Control Plans (PCCPs) for software and AI medical devices. This delivers the first commitment following the Government’s response to the National Commission’s recommendations. Manufacturers of software and AI medical devices should review the draft guidance and submit comments to MHRA to inform the final version.
+
+**Tags**: `mhra`, `software_as_a_medical_device`, `artificial_intelligence`, `predetermined_change_control_plan`, `draft_guidance`, `consultation`
+
+[View Source (MHRA (UK))](https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements)
+
+---
+
+### MHRA safety alert: Do not use heated or frozen tummy belts for baby colic due to serious burn risk (DSI/2026/017)
+
+**2026-12-09** | UK MHRA | Safety Communication | !!! HIGH
+
+The MHRA has issued safety alert DSI/2026/017 warning parents and caregivers not to use heated or frozen tummy belts on babies, including for relief of colic, wind, reflux or associated discomfort, because of the risk of serious burns. Suppliers must immediately stop selling and supplying these products. Regulatory professionals should treat this as a mandatory distribution stop and check for affected stock.
+
+**Tags**: `safety_alert`, `burn_risk`, `infant_devices`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017)
+
+---
+
+### MHRA Field Safety Notices: 30 November to 4 December 2026
+
+**2026-12-08** | UK MHRA | Safety Communication | !! MEDIUM
+
+The UK MHRA has published its weekly list of Field Safety Notices (FSNs) for 30 November to 4 December 2026, containing three new entries. These notices apply to specific medical devices distributed in the UK and require attention from healthcare providers, device suppliers, and users. Affected parties should review the listed FSNs, identify any impacted devices in their inventory, and follow the manufacturer's recommended actions promptly.
+
+**Tags**: `field_safety_notice`, `mhra`, `medical_device_safety`, `post_market_surveillance`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026)
+
+---
+
+### MHRA Safety Alert: Preventing Over- and Under-Infusion of Insulin from Insulin Pumps (DSI/2026/016)
+
+**2026-12-08** | UK MHRA | Safety Communication | !!! HIGH
+
+The UK MHRA has issued safety alert DSI/2026/016 following reports of serious harm from unintended over- and under-infusion of insulin associated with priming issues, blockages and insulin leakages. Healthcare professionals and insulin pump users are affected. Key actions include following safe use steps for priming, monitoring for blockages and leakages, and not relying solely on device alarms because alerts may not be triggered in certain circumstances.
+
+**Tags**: `insulin_pumps`, `safety_alert`, `infusion_pumps`
+
+[View Source (MHRA (UK))](https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016)
+
+---
+
 ### Steriflush prefilled syringes in Procedure Packs: stop using affected products and quarantine remaining stock (DSI/2026/015)
 
 **2026-12-03** | UK MHRA | Safety Communication | !!! HIGH
