@@ -7,29 +7,31 @@
 | Trial | Free | - | 150 | New users (30-day trial) |
 | Starter | $15/mo | $150/yr | 150 | Light usage, independent consultants |
 | Basic | $50/mo | $500/yr | 500 | Individual RA professionals |
-| Pro | $130/mo | $1,300/yr | 1,200 | Teams (3 seats included, add up to 5) |
-| Max | $1,150/mo | $11,500/yr | 15,000 | Large teams (10 seats included; extra by agreement) |
-| CRO | $1,150/mo | $11,500/yr | 15,000 | CRO organizations |
+| Pro (individual) | $130/mo | $1,300/yr | 1,200 | One person, no team |
 
 ::: info Annual Discount
-Yearly pricing equals 10 months of monthly billing -- get 2 months free.
+The table above is the shared cloud for individuals. Starter, Basic, and individual Pro can be billed monthly. Yearly billing equals 10 months of the monthly price. This discount does not apply to dedicated machines.
 :::
 
-## Extra team seats
+The shared cloud serves individual accounts only (Trial, Starter, Basic, and individual Pro). Individual Pro can be monthly or yearly and has one account. New Pro team, Max, and CRO subscriptions are dedicated machines: one machine per customer, yearly contract only, no monthly billing, and not self-serve on the account page. Teams already on the shared cloud stay through the current term and renew onto a dedicated machine.
 
-Pro / Max / CRO enterprise organizations can add team accounts. Members share the organization's Credits.
+## Dedicated machines
 
-| Plan | Included seats | Add-on rules | Add-on price | Credits |
-|------|----------------|--------------|--------------|---------|
-| **Pro** | 3 | Up to **2** extra seats (hard cap **5**). **First subscription year includes 1 complimentary extra seat** (total 4); from year 2, extra seats bill at Starter | Seats 4–5 billed at the **Starter** same-period rate: $15/seat/mo, $150/seat/yr | No extra Credits |
-| **Max** | 10 | Extra seats by written agreement (system cap 50) | **Not auto-priced**; amount is on the quote or written addendum | No extra Credits |
-| **CRO** | 10 | Same as Max | Same as Max | No extra Credits |
+A dedicated machine uses the same Qwen4-max as the shared cloud. Included credits and top-up prices match the former team plan. Bring-your-own model keys are not offered. Every row below is a one-year contract with no monthly option. Individual Pro's monthly price does not apply to these rows.
 
-Pro teams that need 6 or more seats should upgrade to Max. Extra seats only add login accounts; they **do not** increase the plan's AI Credits or translation quota. The complimentary 4th Pro seat applies to the first subscription year only.
+| Plan | Yearly | Seats | Monthly Credits | Concurrent generation |
+|---|---:|---|---:|---|
+| Pro team, minimum | ¥12,000 | 3 seats, up to 5. Year 1 includes 1 extra seat (4 total); seats 4–5 then bill at Starter ¥1,050/seat/year | 1,200 shared. Extra seats add no Credits | 1 at a time; others wait |
+| **Pro team, standard** | **¥15,000** | Same | 1,200 | 4 at once |
+| Max, minimum | ¥92,000 | 10 seats; more by written agreement (system cap 50) | 16,000 shared. Extra seats add no Credits | 2 at a time; others wait |
+| **Max, standard** | **¥98,000** | Same | 16,000 | 10 at once |
+| CRO | Same price as Max | Same as Max | 16,000 | Same as the Max size chosen, plus CRM |
+
+Six or more seats require Max. A machine in mainland China uses the existing overseas hop for live foreign database lookups. A machine outside mainland China connects directly. The regulatory texts live on that machine.
 
 ## Feature Comparison
 
-| Feature | Trial | Starter | Basic | Pro | Max | CRO |
+| Feature | Trial | Starter | Basic | Pro (individual) | Max (dedicated) | CRO (dedicated) |
 |---------|:-----:|:-------:|:-----:|:---:|:---:|:---:|
 | EU MDR Clinical Evaluation | v | v | v | v | v | v |
 | Risk Management | v | v | v | v | v | v |
@@ -45,13 +47,13 @@ Pro teams that need 6 or more seats should upgrade to Max. Extra seats only add 
 | PMCF Evaluation Report | - | - | - | v | v | v |
 | Periodic Safety Update Report | - | - | - | v | v | v |
 | NMPA Registration | - | - | - | v | v | v |
-| Team Accounts | - | - | - | 3 (add up to 5; year-1 gift of 1) | 10 (extra by agreement) | 10 (extra by agreement) |
+| Team Accounts | - | - | - | No (teams are dedicated) | Dedicated | Dedicated |
 | CRM Client Management | - | - | - | - | - | v |
 | Custom Model Selection | - | - | - | - | v | - |
 | Two-Factor Auth (2FA) | - | Required | Required | Required | Required | Required |
 
-::: tip CRO Plan
-The CRO plan includes all Max-tier features plus CRM client management, designed for CRO organizations managing multiple client projects.
+::: tip CRO
+CRO is a dedicated machine with the same features as Max, plus CRM. The shared cloud does not open new CRO teams.
 
 Already have an Assistant account, or applying for CRM portal access? Read [Assistant vs CRM](./crm-and-assistant) so you do not confuse portal collaboration with Assistant plans / Credits.
 :::
@@ -86,7 +88,7 @@ The "Total Evaluation" column below includes all 10 steps **+ full document gene
 | ~50 articles | 15 - 30 Credits | 105 - 210 Credits | Starter / Basic |
 | ~200 articles | 55 - 110 Credits | 180 - 335 Credits | Basic / Pro |
 | ~500 articles | 140 - 280 Credits | 350 - 615 Credits | Pro |
-| 800+ articles | 280 - 560 Credits | 560 - 965 Credits | Pro or above |
+| 800+ articles | 280 - 560 Credits | 560 - 965 Credits | Individual Pro, or dedicated Max |
 
 **Even if you manually write the search strategy (Step 3), Step 4 literature screening still requires the AI to process each article individually**, so more uploaded articles mean higher consumption. For large literature sets, consider pre-screening articles before uploading to optimize costs.
 :::
@@ -97,7 +99,7 @@ Actual consumption depends on input content length and complexity. Above values 
 
 ### Credit Top-up
 
-All paid plans support purchasing additional Credits:
+Individual plans and dedicated machines can both buy extra Credits. The Pro rate applies to individual Pro and to the Pro team. The Max and CRO rates apply only to those dedicated machines:
 
 | Plan | Price (per 20 Credits) |
 |------|----------------------|
@@ -110,7 +112,7 @@ Top-up Credits do not expire and carry over across billing periods.
 
 ### Bulk top-up packs (all paid plans)
 
-Small packs (20 Credits) still use the per-plan rates above. Bulk packs use a **unified rate** of about **¥1.30 / Credit** (USD $0.186 at 1:7). That is cheaper than the small pack, still higher than the annual-plan bundled rate, and is meant only for short bursts of extra usage — **not** as a substitute for upgrading or renewing.
+Small packs (20 Credits) still use the per-plan rates above. Bulk packs use one rate for individual plans and dedicated machines, about **¥1.30 / Credit** (USD $0.186 at 1:7). That is cheaper than the small pack and still higher than the per-Credit price inside an annual plan. It covers a short burst of extra usage. It does not replace renewal, and it does not replace moving from individual Pro to a dedicated machine.
 
 | Pack | USD | Approx. CNY | Unit rate |
 |------|----:|------------:|----------:|
@@ -128,11 +130,11 @@ Translation tool uses a **separate billing** system, independent from monthly AI
 
 Translation usage is not deducted from monthly Credits. Separate translation credits must be purchased.
 
-## One trial only, and enterprise payment comes after the contract
+## One trial only
 
 Each email and phone number has one 30-day free trial (150 Credits). After the account is deleted, a new trial cannot be registered. Choosing Enterprise and still selecting Free Trial also shows that the free trial has already been used.
 
-While the trial account still exists, payment appears on the Account page only after enterprise verification and the contract are complete. Payment is not available while verification shows Under review. Users who have already used the trial and have not deleted the account can join with a Pro, Max, or CRO team invitation link. If the account has been deleted, open a new account with a contracted paid invitation code. These paths do not issue another personal trial allowance.
+While a trial account still exists, individual plans are still paid on the Account page. New team subscriptions are not opened there; they are a one-year dedicated contract. Someone who has already used the trial can join a dedicated team with that machine's invitation. If the account has been deleted, open the new account with that machine's invitation code. These paths do not issue another personal trial allowance.
 
 See [Trial and enterprise signup](./trial-enterprise) for the full steps.
 
@@ -148,25 +150,29 @@ You can purchase top-up Credits at any time. Top-up Credits don't expire.
 
 ### Can I upgrade or downgrade?
 
-**Monthly plan upgrades**: You can choose to activate immediately or at the end of the current billing period.
-- **Activate immediately**: The new plan takes effect right away. Your current monthly credits will be reset to the new plan's allocation. Top-up credits carry over.
-- **At period end** (default): The new plan will activate automatically when your current billing period expires.
+Monthly billing exists only for individual plans on the shared cloud (Starter, Basic, and individual Pro). Dedicated machines have no monthly price.
 
-**Annual plan upgrades**: Moving to a higher plan (for example Pro to Max) takes effect at the end of the current annual billing period. Immediate activation is not available.
+**Individual monthly upgrades**: You can activate immediately or at the end of the current billing period.
+- **Activate immediately**: The new plan takes effect right away. The current month's credits reset to the new plan's allocation. Top-up credits carry over.
+- **At period end** (default): The new plan activates when the current billing period expires.
 
-**Early renewal (same annual plan)**: Annual subscribers can pay the next year's **same-plan** fee before expiry. After payment, one year of plan Credits is added on top of the remaining balance (unused plan Credits are not forfeited), and the expiry date is extended by twelve months from the original end date. Each account may prepay at most one billing year; if more than twelve months remain, wait until remaining time is under twelve months. Early renewal is not an upgrade.
+**Individual annual upgrades**: Moving to a higher individual plan on the shared cloud takes effect at the end of the current annual period.
 
-**Renewals at expiry**: If you do not use early renewal, renewing the same plan takes effect when the current billing period expires.
+**Moving to a dedicated machine**: That is a separate one-year contract. A monthly or individual annual plan is not converted into a team plan on the Account page. A dedicated year cannot be switched back to monthly billing during the term.
 
-**Downgrades**: Regardless of billing period, downgrades take effect at the end of the current billing period.
+**Early renewal (same individual annual plan)**: You can pay the next year's fee for the same individual plan before expiry. After payment, one year of plan Credits is added on top of the remaining balance (unused plan Credits are not forfeited), and the expiry date is extended by twelve months from the original end date. Each account may prepay at most one billing year; if more than twelve months remain, wait until remaining time is under twelve months. Early renewal is not an upgrade.
+
+**Renewals at expiry**: If you do not renew early, the same individual plan takes effect when the current period expires. A dedicated machine renews for another year and is not offered monthly.
+
+**Individual downgrades**: Monthly or yearly, a downgrade takes effect at the end of the current billing period.
 
 ### Can I get a refund?
 
-All subscription fees are non-refundable once paid, regardless of monthly or annual billing. You can upgrade to a higher plan at any time.
+Individual monthly and yearly fees are not refunded once paid. An individual plan can move to a higher individual plan on the shared cloud. A dedicated yearly fee is not refunded once paid, and the year cannot be changed to monthly billing.
 
 ### How do team accounts work?
 
-Pro includes 3 seats and can add 2 more (hard cap 5); seats 4–5 are billed at the Starter same-period rate and do not add Credits. **The first subscription year includes one complimentary extra seat** (total 4); from year 2, extra seats bill at Starter. Max / CRO include 10 seats; extra seats are agreed in writing (not auto-priced, no extra Credits). Team members share the organization's credit pool. See [Extra team seats](#extra-team-seats).
+Individual Pro on the shared cloud can be monthly or yearly and has no team. Pro team, Max, and CRO are yearly contracts only. See [Dedicated machines](#dedicated-machines). Members share that machine's Credits. Extra seats do not add Credits.
 
 ### Are Assistant and CRM two products? How are Credits billed?
 
