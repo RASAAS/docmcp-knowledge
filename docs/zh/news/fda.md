@@ -6,6 +6,54 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### I类召回：Compact Medical ButterflyBVM一次性球囊面罩复苏器（Z-0529-2027）
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA发布了一项I类召回（Z-0529-2027），涉及Compact Medical Inc.的ButterflyBVM一次性球囊面罩复苏器。该装置的风箱可能出现破孔，导致潮气量泄漏，可能造成通气不足和缺氧。此次召回涉及8,448台产品。使用者应遵循制造商的更正/召回说明，使用前检查设备，并确保备用通气设备可用。
+
+**标签**: `class_i_recall`, `bag_valve_mask`, `ventilation_safety`, `medical_device_recall`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0529-2027)
+
+---
+
+### Datascope Cardiosave Rescue IABP I类召回（Z-0497-2027）：自动充填故障报警
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+Datascope Corp. 根据召回编号 Z-0497-2027 召回一台 Cardiosave Rescue 主动脉内球囊反搏泵（目录号 0998-00-0800-83）。该设备可能出现自动充填失败报警，可能阻止 IABP 治疗启动或继续，带来严重患者伤害风险。FDA 已将其列为 I 类召回；通知未说明分销范围。用户应立即查找并停用受影响设备，并遵循 Datascope/Getinge 的召回指示。
+
+**标签**: `class_i_recall`, `intra_aortic_balloon_pump`, `datascope`, `autofill_failure_alarm`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0497-2027)
+
+---
+
+### COMPACT MEDICAL ButterflyBVM 一次性球囊面罩复苏器 I级召回 (Z-0528-2027)
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA 已将 COMPACT MEDICAL INC. 对 8,448 台 ButterflyBVM 一次性球囊面罩复苏器的召回定为 I 级（Z-0528-2027）。召回原因是风箱可能出现破孔，导致潮气量泄漏而无法输送给患者，可能造成通气不足和缺氧。相关机构应立即停止使用、隔离受影响产品，并按企业指示退货或处置。
+
+**标签**: `class_i_recall`, `bag_valve_mask`, `respiratory_device`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0528-2027)
+
+---
+
+### Datascope Cardiosave Hybrid IABP因自动充填失败报警风险被I级召回
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA 已对 Datascope Corp. 的 Cardiosave Hybrid 主动脉内球囊反搏泵（IABP）发布 I 级召回（编号 Z-0496-2027），原因是可能导致自动充填失败报警，从而无法启动或继续治疗。此次召回涉及 783 台设备。医疗机构应识别并隔离受影响产品，并联系 Datascope 获取纠正措施。
+
+**标签**: `fda`, `class_i_recall`, `intra_aortic_balloon_pump`, `datascope`, `autofill_failure`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0496-2027)
+
+---
+
 ### FDA通报BMC Medical与React Health Luna G3 APAP呼吸机固件修正
 
 **2026-12-08** | FDA | cdrh_news | !!! HIGH
@@ -93,6 +141,54 @@ Pulmodyne Inc. 正在召回 1,975 台 Intersurgical Smoothbore 呼吸回路（RE
 **标签**: `class_i_recall`, `breathing_systems`, `ventilation_loss`
 
 [查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0494-2027)
+
+---
+
+### VANTIVE PrisMax V2-US血液透析系统召回：触摸屏与称重报警问题
+
+**2026-11-24** | FDA | 安全通报 | !!! HIGH
+
+FDA发布召回Z-0667-2027，涉及VANTIVE US Healthcare的PrisMax V2-US血液透析输送系统（产品代码955626）。该召回针对可能中断治疗的两种设备情况：触摸屏无响应和与称重相关的“Call Service”报警。医疗机构应查阅FDA召回通知并遵循制造商指导，以减少血液透析治疗中断风险。
+
+**标签**: `device_recall`, `hemodialysis`, `fda_safety_alert`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224148)
+
+---
+
+### Vantive美国医疗召回PrisMax V3血液透析控制单元：触屏无响应与称重Call Service报警
+
+**2026-11-24** | FDA | 安全通报 | !!! HIGH
+
+Vantive US Healthcare LLC正在召回其PrisMax V3控制单元（美国版），即血液透析输送系统（产品代码955724），召回编号为Z-0668-2027。此次召回涉及两种运行问题：触屏无响应和与称重相关的Call Service报警，可能导致治疗中断。治疗中断可能影响透析充分性并危及患者安全。医疗机构应遵循制造商召回通知，关注相关报警，并联系Vantive或FDA。
+
+**标签**: `device_recall`, `hemodialysis`, `fda_safety`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224149)
+
+---
+
+### Vantive召回PrisMax V3血液透析系统控制单元：触摸屏无响应/称重报警可致治疗中断
+
+**2026-11-24** | FDA | 安全通报 | !!! HIGH
+
+美国FDA发布召回Z-0669-2027，涉及Vantive US Healthcare LLC的PrisMax V3控制单元-US血液透析输送系统（产品代码955558）。该设备在运行中可能出现触摸屏无响应或与称重相关的“Call Service”报警，从而中断治疗。相关医疗机构应根据制造商召回通知识别受影响设备，并采取检查、停用或纠正措施，以减少治疗中断风险。
+
+**标签**: `device_recall`, `hemodialysis`, `fda_safety`, `therapy_interruption`, `vantive`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224244)
+
+---
+
+### Vantive US Healthcare召回PrisMax V3血液透析系统：触摸屏无响应和称重报警
+
+**2026-11-24** | FDA | 安全通报 | !!! HIGH
+
+FDA发布Vantive US Healthcare LLC PrisMax V3控制单元（血液透析输送系统，产品代码955627）召回，编号Z-0670-2027。该设备在运行中可能出现触摸屏无响应和称重相关“Call Service”报警，从而中断治疗。治疗中断可能导致透析不充分、液体或电解质失衡及治疗延迟。医疗机构应按制造商召回通知排查受影响设备并准备替代方案，患者治疗中断时应及时联系医护团队。
+
+**标签**: `device_recall`, `fda_safety_communication`, `hemodialysis_delivery_system`, `therapy_interruption`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224245)
 
 ---
 

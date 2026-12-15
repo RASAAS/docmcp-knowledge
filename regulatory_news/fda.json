@@ -1,7 +1,111 @@
 {
   "framework": "fda",
-  "last_updated": "2026-12-08T06:21:54Z",
+  "last_updated": "2026-12-15T14:33:42Z",
   "items": [
+    {
+      "id": "fda_20261215_class_i_recall_compact_medical_butterflybvm_single_use_bvm_r",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: Compact Medical ButterflyBVM Single-Use BVM Resuscitator (Z-0529-2027)",
+        "zh": "I类召回：Compact Medical ButterflyBVM一次性球囊面罩复苏器（Z-0529-2027）"
+      },
+      "summary": {
+        "en": "FDA has posted a Class I recall (Z-0529-2027) for Compact Medical Inc.'s ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator. A hole may develop in the bellows, allowing tidal volume to leak and potentially causing inadequate ventilation and hypoxia. The recall covers 8,448 total units. Users should follow the manufacturer's correction/recall instructions, inspect devices before use, and ensure backup ventilation is available.",
+        "zh": "FDA发布了一项I类召回（Z-0529-2027），涉及Compact Medical Inc.的ButterflyBVM一次性球囊面罩复苏器。该装置的风箱可能出现破孔，导致潮气量泄漏，可能造成通气不足和缺氧。此次召回涉及8,448台产品。使用者应遵循制造商的更正/召回说明，使用前检查设备，并确保备用通气设备可用。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0529-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-09",
+      "detected_date": "2026-12-15T14:32:45Z",
+      "importance": "high",
+      "tags": [
+        "class_i_recall",
+        "bag_valve_mask",
+        "ventilation_safety",
+        "medical_device_recall"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_class_i_recall_datascope_cardiosave_rescue_iabp_z_0497_2027",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: Datascope Cardiosave Rescue IABP (Z-0497-2027) - Autofill Failure Alarm",
+        "zh": "Datascope Cardiosave Rescue IABP I类召回（Z-0497-2027）：自动充填故障报警"
+      },
+      "summary": {
+        "en": "Datascope Corp. is recalling one unit of the Cardiosave Rescue Intra-Aortic Balloon Pump (catalog number 0998-00-0800-83) under recall #Z-0497-2027. The device may trigger an Autofill Failure Alarm, potentially preventing IABP therapy from starting or continuing and creating a risk of serious patient harm. FDA has classified this as a Class I recall; the notice does not specify distribution details. Users should locate the affected unit, remove it from service, and follow Datascope/Getinge recall instructions.",
+        "zh": "Datascope Corp. 根据召回编号 Z-0497-2027 召回一台 Cardiosave Rescue 主动脉内球囊反搏泵（目录号 0998-00-0800-83）。该设备可能出现自动充填失败报警，可能阻止 IABP 治疗启动或继续，带来严重患者伤害风险。FDA 已将其列为 I 类召回；通知未说明分销范围。用户应立即查找并停用受影响设备，并遵循 Datascope/Getinge 的召回指示。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0497-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-09",
+      "detected_date": "2026-12-15T14:33:05Z",
+      "importance": "high",
+      "tags": [
+        "class_i_recall",
+        "intra_aortic_balloon_pump",
+        "datascope",
+        "autofill_failure_alarm"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_class_i_recall_compact_medical_butterflybvm_single_use_bag_v",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: COMPACT MEDICAL ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator (Z-0528-2027)",
+        "zh": "COMPACT MEDICAL ButterflyBVM 一次性球囊面罩复苏器 I级召回 (Z-0528-2027)"
+      },
+      "summary": {
+        "en": "The FDA has classified COMPACT MEDICAL INC.'s recall of 8,448 ButterflyBVM Single-Use Bag-Valve-Mask Resuscitators as Class I (Z-0528-2027). The recall was initiated because a hole may develop in the bellows, allowing tidal volume to leak and potentially causing inadequate ventilation and hypoxia. Users should immediately stop use, quarantine affected units, and follow COMPACT MEDICAL's return or disposal instructions.",
+        "zh": "FDA 已将 COMPACT MEDICAL INC. 对 8,448 台 ButterflyBVM 一次性球囊面罩复苏器的召回定为 I 级（Z-0528-2027）。召回原因是风箱可能出现破孔，导致潮气量泄漏而无法输送给患者，可能造成通气不足和缺氧。相关机构应立即停止使用、隔离受影响产品，并按企业指示退货或处置。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0528-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-09",
+      "detected_date": "2026-12-15T14:33:25Z",
+      "importance": "high",
+      "tags": [
+        "class_i_recall",
+        "bag_valve_mask",
+        "respiratory_device"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_class_i_recall_datascope_cardiosave_hybrid_iabp_autofill_fai",
+      "framework": "fda",
+      "category": "recall_class1",
+      "title": {
+        "en": "Class I Recall: Datascope Cardiosave Hybrid IABP - Autofill Failure Alarm Risk (Z-0496-2027)",
+        "zh": "Datascope Cardiosave Hybrid IABP因自动充填失败报警风险被I级召回"
+      },
+      "summary": {
+        "en": "FDA has posted a Class I recall (Z-0496-2027) for Datascope Corp.'s Cardiosave Hybrid Intra-Aortic Balloon Pump (IABP) due to a potential issue that may cause an Autofill Failure Alarm and prevent therapy from starting or continuing. The recall affects 783 units. Healthcare facilities should identify and quarantine affected devices and contact Datascope for correction.",
+        "zh": "FDA 已对 Datascope Corp. 的 Cardiosave Hybrid 主动脉内球囊反搏泵（IABP）发布 I 级召回（编号 Z-0496-2027），原因是可能导致自动充填失败报警，从而无法启动或继续治疗。此次召回涉及 783 台设备。医疗机构应识别并隔离受影响产品，并联系 Datascope 获取纠正措施。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0496-2027",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-12-09",
+      "detected_date": "2026-12-15T14:33:42Z",
+      "importance": "high",
+      "tags": [
+        "fda",
+        "class_i_recall",
+        "intra_aortic_balloon_pump",
+        "datascope",
+        "autofill_failure"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "fda_20261208_fda_announces_firmware_correction_for_bmc_medical_and_react",
       "framework": "fda",
@@ -192,6 +296,109 @@
         "class_i_recall",
         "breathing_systems",
         "ventilation_loss"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_fda_recall_z_0667_2027_vantive_prismax_v2_us_hemodialysis_sy",
+      "framework": "fda",
+      "category": "safety_communication",
+      "title": {
+        "en": "FDA Recall Z-0667-2027: VANTIVE PrisMax V2-US Hemodialysis System Touchscreen and Scale Alarm Issues",
+        "zh": "VANTIVE PrisMax V2-US血液透析系统召回：触摸屏与称重报警问题"
+      },
+      "summary": {
+        "en": "FDA posted recall Z-0667-2027 for the VANTIVE US Healthcare PrisMax V2-US Hemodialysis Delivery System (product code 955626). The recall addresses two device conditions that may interrupt therapy: touchscreen unresponsiveness and scale-related 'Call Service' alarms. Healthcare providers should review the FDA recall notice and follow manufacturer instructions to mitigate potential therapy interruptions during hemodialysis.",
+        "zh": "FDA发布召回Z-0667-2027，涉及VANTIVE US Healthcare的PrisMax V2-US血液透析输送系统（产品代码955626）。该召回针对可能中断治疗的两种设备情况：触摸屏无响应和与称重相关的“Call Service”报警。医疗机构应查阅FDA召回通知并遵循制造商指导，以减少血液透析治疗中断风险。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224148",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-11-24",
+      "detected_date": "2026-12-15T14:31:14Z",
+      "importance": "high",
+      "tags": [
+        "device_recall",
+        "hemodialysis",
+        "fda_safety_alert"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_vantive_us_healthcare_llc_recalls_prismax_v3_hemodialysis_co",
+      "framework": "fda",
+      "category": "safety_communication",
+      "title": {
+        "en": "Vantive US Healthcare LLC Recalls PrisMax V3 Hemodialysis Control Unit Over Touchscreen Unresponsiveness and Scale Alarms",
+        "zh": "Vantive美国医疗召回PrisMax V3血液透析控制单元：触屏无响应与称重Call Service报警"
+      },
+      "summary": {
+        "en": "Vantive US Healthcare LLC is recalling its PrisMax V3 Control Unit-US, a hemodialysis delivery system (product code 955724), under recall Z-0668-2027. The recall addresses two operating conditions—touchscreen unresponsiveness and scale-related Call Service alarms—that may interrupt therapy. Such interruptions could compromise dialysis adequacy and patient safety. Healthcare providers should follow the manufacturer’s recall instructions, monitor for the described alarms, and contact Vantive or FDA as appropriate.",
+        "zh": "Vantive US Healthcare LLC正在召回其PrisMax V3控制单元（美国版），即血液透析输送系统（产品代码955724），召回编号为Z-0668-2027。此次召回涉及两种运行问题：触屏无响应和与称重相关的Call Service报警，可能导致治疗中断。治疗中断可能影响透析充分性并危及患者安全。医疗机构应遵循制造商召回通知，关注相关报警，并联系Vantive或FDA。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224149",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-11-24",
+      "detected_date": "2026-12-15T14:31:38Z",
+      "importance": "high",
+      "tags": [
+        "device_recall",
+        "hemodialysis",
+        "fda_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_vantive_recall_prismax_v3_control_unit_us_hemodialysis_syste",
+      "framework": "fda",
+      "category": "safety_communication",
+      "title": {
+        "en": "Vantive Recall: PrisMax V3 Control Unit-US Hemodialysis System for Touchscreen/Scale Alarms (Z-0669-2027)",
+        "zh": "Vantive召回PrisMax V3血液透析系统控制单元：触摸屏无响应/称重报警可致治疗中断"
+      },
+      "summary": {
+        "en": "The U.S. FDA posted recall Z-0669-2027 for the Vantive US Healthcare LLC PrisMax V3 Control Unit-US, a hemodialysis delivery system with product code 955558. The device may experience touchscreen unresponsiveness or scale-related Call Service alarms during operation, which can interrupt therapy. Affected providers should review the manufacturer’s recall notice, identify affected units, and follow recommended inspection or corrective actions to reduce treatment interruptions.",
+        "zh": "美国FDA发布召回Z-0669-2027，涉及Vantive US Healthcare LLC的PrisMax V3控制单元-US血液透析输送系统（产品代码955558）。该设备在运行中可能出现触摸屏无响应或与称重相关的“Call Service”报警，从而中断治疗。相关医疗机构应根据制造商召回通知识别受影响设备，并采取检查、停用或纠正措施，以减少治疗中断风险。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224244",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-11-24",
+      "detected_date": "2026-12-15T14:32:03Z",
+      "importance": "high",
+      "tags": [
+        "device_recall",
+        "hemodialysis",
+        "fda_safety",
+        "therapy_interruption",
+        "vantive"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "fda_20261215_vantive_us_healthcare_recalls_prismax_v3_hemodialysis_system",
+      "framework": "fda",
+      "category": "safety_communication",
+      "title": {
+        "en": "Vantive US Healthcare Recalls PrisMax V3 Hemodialysis System Over Touchscreen Unresponsiveness and Scale Alarms",
+        "zh": "Vantive US Healthcare召回PrisMax V3血液透析系统：触摸屏无响应和称重报警"
+      },
+      "summary": {
+        "en": "FDA posted recall Z-0670-2027 for the Vantive US Healthcare LLC PrisMax V3 Control Unit-US, a hemodialysis delivery system under product code 955627. During operation, touchscreen unresponsiveness and scale-related Call Service alarms may occur and interrupt therapy. Interrupted hemodialysis can lead to incomplete treatment, fluid or electrolyte imbalances, and delayed care. Providers should follow the manufacturer's recall instructions, identify affected units, and establish contingency procedures; patients should contact their care team if therapy is interrupted.",
+        "zh": "FDA发布Vantive US Healthcare LLC PrisMax V3控制单元（血液透析输送系统，产品代码955627）召回，编号Z-0670-2027。该设备在运行中可能出现触摸屏无响应和称重相关“Call Service”报警，从而中断治疗。治疗中断可能导致透析不充分、液体或电解质失衡及治疗延迟。医疗机构应按制造商召回通知排查受影响设备并准备替代方案，患者治疗中断时应及时联系医护团队。"
+      },
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224245",
+      "source_name": "FDA CDRH",
+      "published_date": "2026-11-24",
+      "detected_date": "2026-12-15T14:32:26Z",
+      "importance": "high",
+      "tags": [
+        "device_recall",
+        "fda_safety_communication",
+        "hemodialysis_delivery_system",
+        "therapy_interruption"
       ],
       "related_docs": [],
       "status": "published"

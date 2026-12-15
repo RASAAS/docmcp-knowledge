@@ -64,6 +64,54 @@ Sterility
 
 ---
 
+### Class I Recall: Compact Medical ButterflyBVM Single-Use BVM Resuscitator (Z-0529-2027)
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA has posted a Class I recall (Z-0529-2027) for Compact Medical Inc.'s ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator. A hole may develop in the bellows, allowing tidal volume to leak and potentially causing inadequate ventilation and hypoxia. The recall covers 8,448 total units. Users should follow the manufacturer's correction/recall instructions, inspect devices before use, and ensure backup ventilation is available.
+
+**Tags**: `class_i_recall`, `bag_valve_mask`, `ventilation_safety`, `medical_device_recall`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0529-2027)
+
+---
+
+### Class I Recall: Datascope Cardiosave Rescue IABP (Z-0497-2027) - Autofill Failure Alarm
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+Datascope Corp. is recalling one unit of the Cardiosave Rescue Intra-Aortic Balloon Pump (catalog number 0998-00-0800-83) under recall #Z-0497-2027. The device may trigger an Autofill Failure Alarm, potentially preventing IABP therapy from starting or continuing and creating a risk of serious patient harm. FDA has classified this as a Class I recall; the notice does not specify distribution details. Users should locate the affected unit, remove it from service, and follow Datascope/Getinge recall instructions.
+
+**Tags**: `class_i_recall`, `intra_aortic_balloon_pump`, `datascope`, `autofill_failure_alarm`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0497-2027)
+
+---
+
+### Class I Recall: COMPACT MEDICAL ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator (Z-0528-2027)
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+The FDA has classified COMPACT MEDICAL INC.'s recall of 8,448 ButterflyBVM Single-Use Bag-Valve-Mask Resuscitators as Class I (Z-0528-2027). The recall was initiated because a hole may develop in the bellows, allowing tidal volume to leak and potentially causing inadequate ventilation and hypoxia. Users should immediately stop use, quarantine affected units, and follow COMPACT MEDICAL's return or disposal instructions.
+
+**Tags**: `class_i_recall`, `bag_valve_mask`, `respiratory_device`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0528-2027)
+
+---
+
+### Class I Recall: Datascope Cardiosave Hybrid IABP - Autofill Failure Alarm Risk (Z-0496-2027)
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA has posted a Class I recall (Z-0496-2027) for Datascope Corp.'s Cardiosave Hybrid Intra-Aortic Balloon Pump (IABP) due to a potential issue that may cause an Autofill Failure Alarm and prevent therapy from starting or continuing. The recall affects 783 units. Healthcare facilities should identify and quarantine affected devices and contact Datascope for correction.
+
+**Tags**: `fda`, `class_i_recall`, `intra_aortic_balloon_pump`, `datascope`, `autofill_failure`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0496-2027)
+
+---
+
 ### MHRA safety alert: Do not use heated or frozen tummy belts for baby colic due to serious burn risk (DSI/2026/017)
 
 **2026-12-09** | UK MHRA | Safety Communication | !!! HIGH
@@ -533,6 +581,54 @@ Health Canada has issued a medical device recall/alert for the Novum IQ Syringe 
 **Tags**: `health_canada`, `syringe_pump`, `performance_issue`
 
 [View Source (Health Canada)](https://recalls-rappels.canada.ca/en/alert-recall/novum-iq-syringe-pump)
+
+---
+
+### FDA Recall Z-0667-2027: VANTIVE PrisMax V2-US Hemodialysis System Touchscreen and Scale Alarm Issues
+
+**2026-11-24** | FDA | Safety Communication | !!! HIGH
+
+FDA posted recall Z-0667-2027 for the VANTIVE US Healthcare PrisMax V2-US Hemodialysis Delivery System (product code 955626). The recall addresses two device conditions that may interrupt therapy: touchscreen unresponsiveness and scale-related 'Call Service' alarms. Healthcare providers should review the FDA recall notice and follow manufacturer instructions to mitigate potential therapy interruptions during hemodialysis.
+
+**Tags**: `device_recall`, `hemodialysis`, `fda_safety_alert`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224148)
+
+---
+
+### Vantive US Healthcare LLC Recalls PrisMax V3 Hemodialysis Control Unit Over Touchscreen Unresponsiveness and Scale Alarms
+
+**2026-11-24** | FDA | Safety Communication | !!! HIGH
+
+Vantive US Healthcare LLC is recalling its PrisMax V3 Control Unit-US, a hemodialysis delivery system (product code 955724), under recall Z-0668-2027. The recall addresses two operating conditions—touchscreen unresponsiveness and scale-related Call Service alarms—that may interrupt therapy. Such interruptions could compromise dialysis adequacy and patient safety. Healthcare providers should follow the manufacturer’s recall instructions, monitor for the described alarms, and contact Vantive or FDA as appropriate.
+
+**Tags**: `device_recall`, `hemodialysis`, `fda_safety`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224149)
+
+---
+
+### Vantive Recall: PrisMax V3 Control Unit-US Hemodialysis System for Touchscreen/Scale Alarms (Z-0669-2027)
+
+**2026-11-24** | FDA | Safety Communication | !!! HIGH
+
+The U.S. FDA posted recall Z-0669-2027 for the Vantive US Healthcare LLC PrisMax V3 Control Unit-US, a hemodialysis delivery system with product code 955558. The device may experience touchscreen unresponsiveness or scale-related Call Service alarms during operation, which can interrupt therapy. Affected providers should review the manufacturer’s recall notice, identify affected units, and follow recommended inspection or corrective actions to reduce treatment interruptions.
+
+**Tags**: `device_recall`, `hemodialysis`, `fda_safety`, `therapy_interruption`, `vantive`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224244)
+
+---
+
+### Vantive US Healthcare Recalls PrisMax V3 Hemodialysis System Over Touchscreen Unresponsiveness and Scale Alarms
+
+**2026-11-24** | FDA | Safety Communication | !!! HIGH
+
+FDA posted recall Z-0670-2027 for the Vantive US Healthcare LLC PrisMax V3 Control Unit-US, a hemodialysis delivery system under product code 955627. During operation, touchscreen unresponsiveness and scale-related Call Service alarms may occur and interrupt therapy. Interrupted hemodialysis can lead to incomplete treatment, fluid or electrolyte imbalances, and delayed care. Providers should follow the manufacturer's recall instructions, identify affected units, and establish contingency procedures; patients should contact their care team if therapy is interrupted.
+
+**Tags**: `device_recall`, `fda_safety_communication`, `hemodialysis_delivery_system`, `therapy_interruption`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224245)
 
 ---
 
