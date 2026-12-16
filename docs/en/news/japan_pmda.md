@@ -6,6 +6,52 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### [Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社
+
+**2026-12-16** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Recall #2-13092: 単回使用内視鏡用結石摘出鉗子 / (1)ストーンスマッシュ(2)ストーンハンター by レイクＲ＆Ｄ株式会社. Type: 医療機器.
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13092)
+
+---
+
+### PMDA Class II Recall: Level 1 System 1000 Warming High-Flow Infusion Pump by ICU Medical Japan
+
+**2026-12-15** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has issued a Class II recall for the Level 1 System 1000 warming high-flow infusion pump, manufactured by ICU Medical Japan Co., Ltd. The available notice identifies the affected device but does not detail the specific safety issue; healthcare facilities should consult PMDA recall no. 2-13091 for the reason and affected lots. Affected users should identify the device, follow the manufacturer's recall instructions, and discontinue use if directed.
+
+**Tags**: `pmda_recall`, `class_ii`, `infusion_pump`, `medical_device_safety`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13091)
+
+---
+
+### Japan PMDA Class II Recall: Smith & Nephew Trigen Straight Humeral Nail (Upper Extremity Intramedullary Nail)
+
+**2026-12-15** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has issued a Class II recall (No. 2-13090) for the Trigen Straight Humeral Nail, an upper extremity intramedullary nail marketed by Smith & Nephew K.K. The specific safety reason is not detailed in the provided alert excerpt, but the recall is classified as moderate risk. Healthcare facilities should check affected lot numbers in the PMDA notice, quarantine the device, and follow Smith & Nephew's recall instructions.
+
+**Tags**: `japan_pmda`, `class_ii_recall`, `orthopedic_implant`, `smith_nephew`, `intramedullary_nail`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13090)
+
+---
+
+### Class II Recall: ICU Medical Japan Level 1 System Warming Tube (Blood/Fluid Warming Coil)
+
+**2026-12-15** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has issued a Class II medical device recall (#2-13089) for the Level 1 System Warming Tube (blood/fluid warming coil) manufactured by ICU Medical Japan K.K. The device is used for warming blood and drug fluids, and the recall indicates a moderate safety concern requiring field action. Affected healthcare facilities should review the official PMDA notice, identify affected lots, and follow ICU Medical Japan's instructions for quarantine, return, or correction.
+
+**Tags**: `japan_pmda`, `medical_device_recall`, `class_ii`, `warming_tube`, `icu_medical`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13089)
+
+---
+
 ### Class II Recall of FARAWAVE Ablation Catheter by Boston Scientific Japan (Recall No. 2-13076)
 
 **2026-12-08** | Japan PMDA | Safety Communication | !! MEDIUM

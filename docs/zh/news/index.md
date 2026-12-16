@@ -6,6 +6,52 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### [Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社
+
+**2026-12-16** | Japan PMDA | 安全通报 | !! MEDIUM
+
+Recall #2-13092: 単回使用内視鏡用結石摘出鉗子 / (1)ストーンスマッシュ(2)ストーンハンター by レイクＲ＆Ｄ株式会社. Type: 医療機器.
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13092)
+
+---
+
+### PMDA二级召回：ICU Medical Japan Level 1 System 1000加温高流量输液泵
+
+**2026-12-15** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA已对ICU Medical Japan株式会社生产的Level 1 System 1000加温高流量输液泵发布二级召回（中等严重程度）。现有通知未详述具体安全缺陷，医疗机构应查阅PMDA召回编号2-13091，确认原因和受影响批次。相关用户应识别该设备，遵循制造商召回指示，并在要求时停止使用。
+
+**标签**: `pmda_recall`, `class_ii`, `infusion_pump`, `medical_device_safety`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13091)
+
+---
+
+### 日本PMDA II级召回：Smith & Nephew Trigen直型肱骨髓内钉
+
+**2026-12-15** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA发布了一项II级召回（编号2-13090），涉及Smith & Nephew株式会社的Trigen直型肱骨髓内钉（上肢髓内钉）。所提供摘要中未说明具体安全原因，但该召回被列为中等风险。医疗机构应核对PMDA通知中的受影响批次，隔离该器械，并遵循Smith & Nephew的召回指示。
+
+**标签**: `japan_pmda`, `class_ii_recall`, `orthopedic_implant`, `smith_nephew`, `intramedullary_nail`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13090)
+
+---
+
+### 日本PMDA二级召回：ICU Medical Japan Level 1系统加温管路（血液/药液加温线圈）
+
+**2026-12-15** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA已发布编号为#2-13089的II类医疗器械召回，涉及ICU Medical Japan株式会社生产的Level 1系统加温管路（血液/药液加温线圈）。该产品用于血液和药液加温，本次召回提示存在中等程度的安全问题，需要采取现场纠正措施。相关医疗机构应查阅PMDA官方通知，确认受影响批次，并按制造商要求进行隔离、退回或纠正。
+
+**标签**: `japan_pmda`, `medical_device_recall`, `class_ii`, `warming_tube`, `icu_medical`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13089)
+
+---
+
 ### MHRA就软件和AI医疗器械预定变更控制计划指南征求意见
 
 **2026-12-11** | UK MHRA | 法规更新 | !!! HIGH

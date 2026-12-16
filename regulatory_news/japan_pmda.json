@@ -1,7 +1,108 @@
 {
   "framework": "japan_pmda",
-  "last_updated": "2026-12-09T04:04:36Z",
+  "last_updated": "2026-12-16T08:59:30Z",
   "items": [
+    {
+      "id": "japan_pmda_20261216_class_ii_1_2",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "[Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社",
+        "zh": "[Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社"
+      },
+      "summary": {
+        "en": "Recall #2-13092: 単回使用内視鏡用結石摘出鉗子 / (1)ストーンスマッシュ(2)ストーンハンター by レイクＲ＆Ｄ株式会社. Type: 医療機器.",
+        "zh": "Recall #2-13092: 単回使用内視鏡用結石摘出鉗子 / (1)ストーンスマッシュ(2)ストーンハンター by レイクＲ＆Ｄ株式会社. Type: 医療機器."
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13092",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-16",
+      "detected_date": "2026-12-16T08:58:17Z",
+      "importance": "medium",
+      "tags": [],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261216_pmda_class_ii_recall_level_1_system_1000_warming_high_flow_i",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall: Level 1 System 1000 Warming High-Flow Infusion Pump by ICU Medical Japan",
+        "zh": "PMDA二级召回：ICU Medical Japan Level 1 System 1000加温高流量输液泵"
+      },
+      "summary": {
+        "en": "Japan's PMDA has issued a Class II recall for the Level 1 System 1000 warming high-flow infusion pump, manufactured by ICU Medical Japan Co., Ltd. The available notice identifies the affected device but does not detail the specific safety issue; healthcare facilities should consult PMDA recall no. 2-13091 for the reason and affected lots. Affected users should identify the device, follow the manufacturer's recall instructions, and discontinue use if directed.",
+        "zh": "日本PMDA已对ICU Medical Japan株式会社生产的Level 1 System 1000加温高流量输液泵发布二级召回（中等严重程度）。现有通知未详述具体安全缺陷，医疗机构应查阅PMDA召回编号2-13091，确认原因和受影响批次。相关用户应识别该设备，遵循制造商召回指示，并在要求时停止使用。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13091",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-15",
+      "detected_date": "2026-12-16T08:58:42Z",
+      "importance": "medium",
+      "tags": [
+        "pmda_recall",
+        "class_ii",
+        "infusion_pump",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261216_japan_pmda_class_ii_recall_smith_nephew_trigen_straight_hume",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "Japan PMDA Class II Recall: Smith & Nephew Trigen Straight Humeral Nail (Upper Extremity Intramedullary Nail)",
+        "zh": "日本PMDA II级召回：Smith & Nephew Trigen直型肱骨髓内钉"
+      },
+      "summary": {
+        "en": "Japan's PMDA has issued a Class II recall (No. 2-13090) for the Trigen Straight Humeral Nail, an upper extremity intramedullary nail marketed by Smith & Nephew K.K. The specific safety reason is not detailed in the provided alert excerpt, but the recall is classified as moderate risk. Healthcare facilities should check affected lot numbers in the PMDA notice, quarantine the device, and follow Smith & Nephew's recall instructions.",
+        "zh": "日本PMDA发布了一项II级召回（编号2-13090），涉及Smith & Nephew株式会社的Trigen直型肱骨髓内钉（上肢髓内钉）。所提供摘要中未说明具体安全原因，但该召回被列为中等风险。医疗机构应核对PMDA通知中的受影响批次，隔离该器械，并遵循Smith & Nephew的召回指示。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13090",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-15",
+      "detected_date": "2026-12-16T08:59:05Z",
+      "importance": "medium",
+      "tags": [
+        "japan_pmda",
+        "class_ii_recall",
+        "orthopedic_implant",
+        "smith_nephew",
+        "intramedullary_nail"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261216_class_ii_recall_icu_medical_japan_level_1_system_warming_tub",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "Class II Recall: ICU Medical Japan Level 1 System Warming Tube (Blood/Fluid Warming Coil)",
+        "zh": "日本PMDA二级召回：ICU Medical Japan Level 1系统加温管路（血液/药液加温线圈）"
+      },
+      "summary": {
+        "en": "Japan's PMDA has issued a Class II medical device recall (#2-13089) for the Level 1 System Warming Tube (blood/fluid warming coil) manufactured by ICU Medical Japan K.K. The device is used for warming blood and drug fluids, and the recall indicates a moderate safety concern requiring field action. Affected healthcare facilities should review the official PMDA notice, identify affected lots, and follow ICU Medical Japan's instructions for quarantine, return, or correction.",
+        "zh": "日本PMDA已发布编号为#2-13089的II类医疗器械召回，涉及ICU Medical Japan株式会社生产的Level 1系统加温管路（血液/药液加温线圈）。该产品用于血液和药液加温，本次召回提示存在中等程度的安全问题，需要采取现场纠正措施。相关医疗机构应查阅PMDA官方通知，确认受影响批次，并按制造商要求进行隔离、退回或纠正。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13089",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-15",
+      "detected_date": "2026-12-16T08:59:30Z",
+      "importance": "medium",
+      "tags": [
+        "japan_pmda",
+        "medical_device_recall",
+        "class_ii",
+        "warming_tube",
+        "icu_medical"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "japan_pmda_20261209_class_ii_recall_of_farawave_ablation_catheter_by_boston_scie",
       "framework": "japan_pmda",
