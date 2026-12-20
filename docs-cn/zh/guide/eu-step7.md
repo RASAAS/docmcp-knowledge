@@ -31,7 +31,7 @@ Step 7 对拟纳入的全文做质量评分、来源分类和数据提取。来�
 
 ## 用 ArticleFetcher 按纳排归档 PDF {#af-organize}
 
-评价后可 **导出清单**，用 ArticleFetcher **Organize** 把 PDF 分到纳入/排除文件夹。须使用 **v0.5.2** 或更新版本。下载与 [Step 4](./eu-step4.html#af-fetch) 相同。
+评价后可 **导出清单**，用 ArticleFetcher **Organize** 把 PDF 分到纳入/排除文件夹。推荐使用 **v0.6.6** 或更新版本（最低 v0.5.2）。下载与 [Step 4](./eu-step4.html#af-fetch) 相同。
 
 1. 在 Step 7 汇总处 **导出清单**，得到处置 CSV。
 2. 打开 ArticleFetcher 的 **Organize** 页：选择当初下载 PDF 的文件夹和该清单。

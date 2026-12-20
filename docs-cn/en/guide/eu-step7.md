@@ -58,9 +58,9 @@ Each article's appraisal includes:
 
 After appraisal, **Export list** writes a CSV that ArticleFetcher **Organize** uses to copy (or move) PDFs into included and excluded folders.
 
-**Use v0.5.2 or later.** Download from the links below, from [Step 4](./eu-step4.html#af-fetch), or from the assistant Step 4 toolbar. Older builds have no Organize tab and cannot honour `DuplicateOf` for extra PDFs that share a DOI. v0.5.1 and earlier can also save the wrong PDF under the Step 4 filename.
+**Use v0.6.6 or later (minimum v0.5.2).** Download from the links below, from [Step 4](./eu-step4.html#af-fetch), or from the top-right header of Step 4. Older builds have no Organize tab and cannot honour `DuplicateOf` for extra PDFs that share a DOI. v0.5.1 and earlier can also save the wrong PDF under the Step 4 filename.
 
-**Download ArticleFetcher v0.5.2:**
+**Download ArticleFetcher (v0.6.6+):**
 
 - Windows: [China](https://app.reguverse.com/downloads/ArticleFetcher-Windows.zip) · [International](https://app.team-ra.org/downloads/ArticleFetcher-Windows.zip)
 - macOS: [China](https://app.reguverse.com/downloads/ArticleFetcher-macOS-GUI.zip) · [International](https://app.team-ra.org/downloads/ArticleFetcher-macOS-GUI.zip)
