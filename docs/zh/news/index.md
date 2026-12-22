@@ -6,6 +6,28 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires
+
+**2026-12-22** | FDA | cdrh_news | !! MEDIUM
+
+CDRH News
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires)
+
+---
+
+### FDA警示：特定输液器与大容量输液泵联用存在过量/不足输注及治疗延误风险
+
+**2026-12-22** | FDA | cdrh_news | !!! HIGH
+
+FDA发布致医疗提供者的信函，警示某些输液器与大容量输液泵配合使用时可能因兼容性或性能问题导致过量输注、不足输注或治疗延误/遗漏。相关医疗机构和人员应核对输液泵与输液器的兼容性，监测患者是否出现意外流速变化，并遵循输液泵说明书。应向FDA报告不良事件或产品问题。
+
+**标签**: `infusion_pump`, `infusion_set`, `safety_communication`
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion)
+
+---
+
 ### [Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社
 
 **2026-12-16** | Japan PMDA | 安全通报 | !! MEDIUM
@@ -155,6 +177,18 @@ FDA 已对 Datascope Corp. 的 Cardiosave Hybrid 主动脉内球囊反搏泵（I
 **标签**: `fda`, `class_i_recall`, `intra_aortic_balloon_pump`, `datascope`, `autofill_failure`
 
 [查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0496-2027)
+
+---
+
+### Merit Medical Surface Inside-Out导管系统I级召回：存在尖端分离风险
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA已将Merit Medical Systems的Surface Inside-Out Access Catheter System（REF 600200、REF 600200/C、REF 600200/F）召回列为I级。此次召回涉及564件产品，原因是透射线尖端可能与导管尖端分离，存在栓塞或血管损伤风险。相关团队应立即识别并隔离受影响产品，并遵循Merit Medical的召回通知。
+
+**标签**: `class_i_recall`, `catheter_tip_separation`, `vascular_access`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0495-2027)
 
 ---
 
@@ -348,6 +382,18 @@ PMDA已发布II级召回（编号2-13074），涉及西京生物科技株式会�
 
 ---
 
+### Abbott Alinity m 系统召回（Z-0694-2027）：蠕动泵管过早降解
+
+**2026-12-04** | FDA | 安全通报 | !!! HIGH
+
+FDA发布召回Z-0694-2027，涉及Abbott Molecular Alinity m系统（清单号08N53-002和08N53-32，含翻新机），原因为蠕动泵管可能过早降解和失效。受影响体外诊断系统可能出现液体处理异常，进而可能导致检测错误、结果无效或检测延迟。用户应遵循Abbott Molecular的召回指示，隔离受影响设备并按指导更换泵管。
+
+**标签**: `fda_recall`, `in_vitro_diagnostics`, `abbott_alinity_m`, `peristaltic_pump_tubing`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224552)
+
+---
+
 ### 加拿大卫生部召回ComposiTCP双线缝合锚钉：性能问题
 
 **2026-12-04** | Health Canada | 安全通报 | !!! HIGH
@@ -473,6 +519,18 @@ Pulmodyne Inc. 正在召回 1,975 台 Intersurgical Smoothbore 呼吸回路（RE
 **标签**: `pmda`, `class_ii_recall`, `ventilator`, `neonatal_pediatric`, `medical_device_safety`
 
 [查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13065)
+
+---
+
+### FDA召回Foundation Medicine F1CDx Hamilton STAR液体处理系统方法HAM_8_0_0
+
+**2026-12-01** | FDA | 安全通报 | !!! HIGH
+
+美国FDA发布召回Z-0693-2027，涉及Foundation Medicine, Inc.的F1CDx组件——Hamilton Microlab STAR液体处理系统上安装的HAM_8_0_0方法。该召回针对在富集处理过程中，因PCR Master Mix混合和吸液时产生气泡或泡沫，导致偶发的不完全液体转移。使用该系统和特定体外诊断试剂的实验室应遵循Foundation Medicine的召回通知和纠正措施，防范对检测结果可靠性的潜在影响。
+
+**标签**: `device_recall`, `ivd`, `liquid_handler`, `pcr_master_mix`, `foundation_medicine`
+
+[查看来源 (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224219)
 
 ---
 

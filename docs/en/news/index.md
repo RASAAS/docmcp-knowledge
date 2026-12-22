@@ -6,6 +6,28 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires
+
+**2026-12-22** | FDA | cdrh_news | !! MEDIUM
+
+CDRH News
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires)
+
+---
+
+### FDA Letter Warns of Over-Infusion, Under-Infusion, and Missed or Delayed Treatment with Certain Infusion Sets and Large Volume Infusion Pumps
+
+**2026-12-22** | FDA | cdrh_news | !!! HIGH
+
+The FDA issued a Letter to Health Care Providers warning that certain infusion sets used with large volume infusion pumps may cause over-infusion, under-infusion, or missed/delayed treatment due to compatibility or performance issues. Health care providers and facilities using these devices should review pump and infusion set compatibility, monitor patients for unexpected flow variations, and follow pump labeling. Adverse events or product problems should be reported to the FDA.
+
+**Tags**: `infusion_pump`, `infusion_set`, `safety_communication`
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion)
+
+---
+
 ### [Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社
 
 **2026-12-16** | Japan PMDA | Safety Communication | !! MEDIUM
@@ -155,6 +177,18 @@ FDA has posted a Class I recall (Z-0496-2027) for Datascope Corp.'s Cardiosave H
 **Tags**: `fda`, `class_i_recall`, `intra_aortic_balloon_pump`, `datascope`, `autofill_failure`
 
 [View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0496-2027)
+
+---
+
+### Class I Recall: Merit Medical Surface Inside-Out Access Catheter System (REF 600200) Due to Tip Separation Risk
+
+**2026-12-09** | FDA | recall_class1 | !!! HIGH
+
+FDA has classified Merit Medical Systems' recall of its Surface Inside-Out Access Catheter System (REF 600200, REF 600200/C, REF 600200/F) as Class I. The recall covers 564 units due to a quality issue that may cause the radiopaque tip to separate from the catheter tip, posing potential embolic or vascular injury risks. Regulatory and clinical teams should immediately identify and quarantine affected products and follow Merit Medical's recall instructions.
+
+**Tags**: `class_i_recall`, `catheter_tip_separation`, `vascular_access`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=Z-0495-2027)
 
 ---
 
@@ -348,6 +382,18 @@ Japan's PMDA has published a Class II recall (No. 2-13072) for the FLOW-i anesth
 
 ---
 
+### Abbott Alinity m System Recall (Z-0694-2027): Peristaltic Pump Tubing Premature Degradation
+
+**2026-12-04** | FDA | Safety Communication | !!! HIGH
+
+FDA posted recall Z-0694-2027 for Abbott Molecular Alinity m System list numbers 08N53-002 and 08N53-32 (refurbished) because peristaltic pump tubing may prematurely degrade and fail. Affected in vitro diagnostic systems may experience compromised fluid handling, potentially leading to assay errors, invalid results, or delayed testing. Users should follow Abbott Molecular’s recall instructions, including quarantining affected instruments and replacing tubing as directed.
+
+**Tags**: `fda_recall`, `in_vitro_diagnostics`, `abbott_alinity_m`, `peristaltic_pump_tubing`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224552)
+
+---
+
 ### Health Canada Recall: ComposiTCP Double Loaded Suture Anchors due to Performance
 
 **2026-12-04** | Health Canada | Safety Communication | !!! HIGH
@@ -473,6 +519,18 @@ The Japanese PMDA has posted a Class II recall (#2-13065) for the Humming View n
 **Tags**: `pmda`, `class_ii_recall`, `ventilator`, `neonatal_pediatric`, `medical_device_safety`
 
 [View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13065)
+
+---
+
+### FDA Recall Z-0693-2027: Foundation Medicine F1CDx Hamilton STAR Method HAM_8_0_0
+
+**2026-12-01** | FDA | Safety Communication | !!! HIGH
+
+The FDA posted recall Z-0693-2027 for Foundation Medicine, Inc.'s Hamilton STAR Method Release Version HAM_8_0_0 installed on Hamilton Microlab STAR Liquid Handlers, a component of F1CDx. The recall addresses occasional incomplete PCR Master Mix transfers during enrichment processing, linked to bubble or foam formation during mixing and aspiration. Affected laboratories using these liquid handlers with specific IVDs should follow Foundation Medicine's recall instructions and corrective actions to prevent potential impact on test performance.
+
+**Tags**: `device_recall`, `ivd`, `liquid_handler`, `pcr_master_mix`, `foundation_medicine`
+
+[View Source (FDA CDRH)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=224219)
 
 ---
 
