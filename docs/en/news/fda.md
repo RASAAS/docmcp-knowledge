@@ -28,6 +28,18 @@ The FDA issued a Letter to Health Care Providers warning that certain infusion s
 
 ---
 
+### FDA Evaluating Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks
+
+**2026-12-22** | FDA | cdrh_news | !!! HIGH
+
+FDA issued a safety communication announcing an ongoing evaluation of potential safety concerns with Shark CryoGlow and Shark CryoGlow Plus LED face masks. This is not a recall; the agency is assessing reports of adverse events and advising users to follow manufacturer instructions and report any eye pain, vision changes, or other symptoms to MedWatch. Manufacturers should cooperate with FDA requests for information and monitor adverse event reports while consumers and healthcare providers stay alert for updates.
+
+**Tags**: `safety_communication`, `led_face_mask`, `adverse_event_reporting`
+
+[View Source (FDA)](https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety)
+
+---
+
 ### Class I Recall: Compact Medical ButterflyBVM Single-Use BVM Resuscitator (Z-0529-2027)
 
 **2026-12-09** | FDA | recall_class1 | !!! HIGH

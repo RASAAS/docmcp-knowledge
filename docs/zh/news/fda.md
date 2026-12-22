@@ -28,6 +28,18 @@ FDA发布致医疗提供者的信函，警示某些输液器与大容量输液�
 
 ---
 
+### FDA评估Shark CryoGlow及Plus LED面罩安全问题
+
+**2026-12-22** | FDA | cdrh_news | !!! HIGH
+
+FDA发布安全通讯，宣布正在评估Shark CryoGlow和Shark CryoGlow Plus LED面罩的潜在安全问题，目前并非召回。FDA建议使用者遵循厂家说明，如出现眼痛、视力变化等症状应停止使用并向MedWatch报告；制造商应配合FDA的信息请求并监测不良事件。消费者和医护人员应关注后续更新。
+
+**标签**: `safety_communication`, `led_face_mask`, `adverse_event_reporting`
+
+[查看来源 (FDA)](https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety)
+
+---
+
 ### I类召回：Compact Medical ButterflyBVM一次性球囊面罩复苏器（Z-0529-2027）
 
 **2026-12-09** | FDA | recall_class1 | !!! HIGH
