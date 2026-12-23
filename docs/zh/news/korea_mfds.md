@@ -6,6 +6,18 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### 韩国MFDS发布早期阿尔茨海默病临床试验指南
+
+**2026-12-23** | Korea MFDS | 法规更新 | !!! HIGH
+
+韩国食品药品安全部（MFDS）发布了一份针对早期阿尔茨海默病临床试验的指南。该文件说明了监管机构对试验设计、终点指标和患者选择的期望，适用于开发早期阿尔茨海默病疗法的申办方。法规事务人员应审查该指南，确保试验方案符合MFDS要求。
+
+**标签**: `mfds`, `clinical_trials`, `alzheimers_disease`, `regulatory_guideline`
+
+[查看来源 (MFDS (Korea))](https://www.mfds.go.kr/eng/brd/m_61/view.do?seq=206&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1)
+
+---
+
 ### 韩国MFDS启动创新医疗产品快速审评，目标240天获批
 
 **2026-07-01** | Korea MFDS | 法规更新 | !!! HIGH

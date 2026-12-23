@@ -6,6 +6,42 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### PMDA Posts Self-Inspection Notification for Package Inserts of Digoxin Test Kits and Other IVDs
+
+**2026-12-23** | Japan PMDA | Regulation Update | !!! HIGH
+
+The PMDA has posted a notification requiring self-inspection of package inserts for digoxin test kits and certain other in vitro diagnostics. Marketing authorization holders for the affected IVDs should review the notification, check whether their package inserts need revision, and take the required corrective actions within the specified period. Affected parties should consult the PMDA page for details and deadlines.
+
+**Tags**: `pmda`, `in_vitro_diagnostics`, `package_insert`, `self_inspection`, `digoxin_test_kits`
+
+[View Source (PMDA (Japan))](https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html)
+
+---
+
+### PMDA Class II Recall: Nihon Kohden Life Scope G7/G5 CSM-1000 Series Bedside Monitors (Recall #2-13098)
+
+**2026-12-23** | Japan PMDA | Safety Communication | !! MEDIUM
+
+The Japan PMDA has issued a Class II (moderate) recall for Nihon Kohden's bedside monitor CSM-1000 series Life Scope G7/G5, multi-parameter monitors with important parameters (recall no. 2-13098). The recall affects healthcare facilities using these devices. The PMDA notice and manufacturer communication should be reviewed for the specific safety reason and affected serial numbers. Users should follow Nihon Kohden's corrective instructions, such as inspection, repair, or replacement.
+
+**Tags**: `pmda_recall`, `class_ii`, `bedside_monitor`, `nihon_kohden`, `medical_device_safety`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13098)
+
+---
+
+### MFDS Issues Guideline on Clinical Trials for Early Alzheimer’s Disease
+
+**2026-12-23** | Korea MFDS | Regulation Update | !!! HIGH
+
+The Ministry of Food and Drug Safety (MFDS) has issued a new guideline on clinical trials for early Alzheimer’s disease. The guideline outlines regulatory expectations for trial design, endpoints, and patient selection for sponsors developing therapies in this area. Regulatory affairs professionals should review the document to align upcoming protocols with MFDS requirements.
+
+**Tags**: `mfds`, `clinical_trials`, `alzheimers_disease`, `regulatory_guideline`
+
+[View Source (MFDS (Korea))](https://www.mfds.go.kr/eng/brd/m_61/view.do?seq=206&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1)
+
+---
+
 ### Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires
 
 **2026-12-22** | FDA | cdrh_news | !! MEDIUM
@@ -37,6 +73,30 @@ FDA issued a safety communication announcing an ongoing evaluation of potential 
 **Tags**: `safety_communication`, `led_face_mask`, `adverse_event_reporting`
 
 [View Source (FDA)](https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety)
+
+---
+
+### PMDA Class II Recall #2-13096: OPMI Lumera i Portable Surgical Microscope - Carl Zeiss Meditec
+
+**2026-12-21** | Japan PMDA | Safety Communication | !! MEDIUM
+
+The Japanese PMDA has issued a Class II recall (No. 2-13096) for the OPMI Lumera i, a portable surgical microscope manufactured by Carl Zeiss Meditec K.K. This moderate-risk recall affects users of this surgical microscope in Japan. Healthcare facilities and regulatory professionals should consult the PMDA notice for the specific safety issue and follow the manufacturer's corrective action, inspection, or return/replacement instructions.
+
+**Tags**: `pmda`, `class_ii_recall`, `surgical_microscope`, `opmi_lumera_i`, `carl_zeiss_meditec`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13096)
+
+---
+
+### PMDA Class II Recall #2-13095: YDM Handy Torch Dental Burner
+
+**2026-12-21** | Japan PMDA | Safety Communication | !! MEDIUM
+
+Japan's PMDA has issued a Class II recall (No. 2-13095) for the Handy Torch, a dental burner manufactured by YDM Corporation. The recall affects dental healthcare facilities using this device. Users should check the PMDA recall notice and follow YDM's recall instructions, including quarantining and returning affected units.
+
+**Tags**: `pmda_recall`, `class_ii`, `dental_device`
+
+[View Source (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13095)
 
 ---
 

@@ -6,6 +6,54 @@ title: 法规速递
 
 > 医疗器械合规领域的最新法规动态、标准更新和指南发布。
 
+### PMDA发布地高辛检测试剂盒等体外诊断试剂说明书自查通知
+
+**2026-12-23** | Japan PMDA | 法规更新 | !!! HIGH
+
+日本PMDA发布了一则涉及地高辛检测试剂盒等体外诊断试剂的说明书自查通知。相关产品的上市许可持有人需根据通知对包装说明书进行自查，确认是否需要修订，并在规定期限内完成整改。请相关企业查阅PMDA页面获取具体要求和截止日期。
+
+**标签**: `pmda`, `in_vitro_diagnostics`, `package_insert`, `self_inspection`, `digoxin_test_kits`
+
+[查看来源 (PMDA (Japan))](https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html)
+
+---
+
+### 日本光电CSM-1000系列Life Scope G7/G5床边监护仪PMDA II级召回（编号2-13098）
+
+**2026-12-23** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA已对日本光电工业株式会社的床边监护仪CSM-1000系列Life Scope G7/G5（带重要参数的多项目监护仪）发布II级（中度）召回，编号为2-13098。该召回涉及使用这些设备的医疗机构。应查阅PMDA通知和制造商沟通内容，了解具体安全原因及受影响序列号。用户应按照日本光电的整改指示进行检查、修理或更换。
+
+**标签**: `pmda_recall`, `class_ii`, `bedside_monitor`, `nihon_kohden`, `medical_device_safety`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13098)
+
+---
+
+### PMDA II类召回 #2-13096：卡尔蔡司 OPMI Lumera i 便携式手术显微镜
+
+**2026-12-21** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA已发布II类召回（编号2-13096），涉及卡尔蔡司医疗株式会社制造的便携式手术显微镜OPMI Lumera i。此次为中等风险召回，影响日本使用该设备的医疗机构。相关方应查阅PMDA通知了解具体安全原因，并遵循制造商的检查、纠正措施或退回/更换指示。
+
+**标签**: `pmda`, `class_ii_recall`, `surgical_microscope`, `opmi_lumera_i`, `carl_zeiss_meditec`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13096)
+
+---
+
+### PMDA II类召回 #2-13095：YDM手持式牙科用燃烧器
+
+**2026-12-21** | Japan PMDA | 安全通报 | !! MEDIUM
+
+日本PMDA已发布株式会社YDM生产的牙科用燃烧器“Handy Torch”的II类召回（编号2-13095）。该召回涉及使用该器械的牙科医疗机构。相关用户应查阅PMDA召回通知，遵循YDM的召回指示，包括隔离并退回受影响设备。
+
+**标签**: `pmda_recall`, `class_ii`, `dental_device`
+
+[查看来源 (PMDA (Japan))](https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13095)
+
+---
+
 ### [Class II] (1)ストーンスマッシュ(2)ストーンハンター (単回使用内視鏡用結石摘出鉗子) - レイクＲ＆Ｄ株式会社
 
 **2026-12-16** | Japan PMDA | 安全通报 | !! MEDIUM

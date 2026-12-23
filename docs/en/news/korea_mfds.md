@@ -6,6 +6,18 @@ title: Regulatory News
 
 > Latest regulatory updates, standard revisions, and guidance publications in the medical device compliance space.
 
+### MFDS Issues Guideline on Clinical Trials for Early Alzheimer’s Disease
+
+**2026-12-23** | Korea MFDS | Regulation Update | !!! HIGH
+
+The Ministry of Food and Drug Safety (MFDS) has issued a new guideline on clinical trials for early Alzheimer’s disease. The guideline outlines regulatory expectations for trial design, endpoints, and patient selection for sponsors developing therapies in this area. Regulatory affairs professionals should review the document to align upcoming protocols with MFDS requirements.
+
+**Tags**: `mfds`, `clinical_trials`, `alzheimers_disease`, `regulatory_guideline`
+
+[View Source (MFDS (Korea))](https://www.mfds.go.kr/eng/brd/m_61/view.do?seq=206&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1)
+
+---
+
 ### MFDS Launches Innovative Medical Product Fast-Track Review with 240-Day Approval Target
 
 **2026-07-01** | Korea MFDS | Regulation Update | !!! HIGH

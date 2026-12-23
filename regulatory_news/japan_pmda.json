@@ -1,7 +1,113 @@
 {
   "framework": "japan_pmda",
-  "last_updated": "2026-12-16T08:59:30Z",
+  "last_updated": "2026-12-23T23:40:25Z",
   "items": [
+    {
+      "id": "japan_pmda_20261223_pmda_posts_self_inspection_notification_for_package_inserts",
+      "framework": "japan_pmda",
+      "category": "regulation_update",
+      "title": {
+        "en": "PMDA Posts Self-Inspection Notification for Package Inserts of Digoxin Test Kits and Other IVDs",
+        "zh": "PMDA发布地高辛检测试剂盒等体外诊断试剂说明书自查通知"
+      },
+      "summary": {
+        "en": "The PMDA has posted a notification requiring self-inspection of package inserts for digoxin test kits and certain other in vitro diagnostics. Marketing authorization holders for the affected IVDs should review the notification, check whether their package inserts need revision, and take the required corrective actions within the specified period. Affected parties should consult the PMDA page for details and deadlines.",
+        "zh": "日本PMDA发布了一则涉及地高辛检测试剂盒等体外诊断试剂的说明书自查通知。相关产品的上市许可持有人需根据通知对包装说明书进行自查，确认是否需要修订，并在规定期限内完成整改。请相关企业查阅PMDA页面获取具体要求和截止日期。"
+      },
+      "source_url": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-23",
+      "detected_date": "2026-12-23T23:39:42Z",
+      "importance": "high",
+      "tags": [
+        "pmda",
+        "in_vitro_diagnostics",
+        "package_insert",
+        "self_inspection",
+        "digoxin_test_kits"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261223_pmda_class_ii_recall_nihon_kohden_life_scope_g7_g5_csm_1000",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall: Nihon Kohden Life Scope G7/G5 CSM-1000 Series Bedside Monitors (Recall #2-13098)",
+        "zh": "日本光电CSM-1000系列Life Scope G7/G5床边监护仪PMDA II级召回（编号2-13098）"
+      },
+      "summary": {
+        "en": "The Japan PMDA has issued a Class II (moderate) recall for Nihon Kohden's bedside monitor CSM-1000 series Life Scope G7/G5, multi-parameter monitors with important parameters (recall no. 2-13098). The recall affects healthcare facilities using these devices. The PMDA notice and manufacturer communication should be reviewed for the specific safety reason and affected serial numbers. Users should follow Nihon Kohden's corrective instructions, such as inspection, repair, or replacement.",
+        "zh": "日本PMDA已对日本光电工业株式会社的床边监护仪CSM-1000系列Life Scope G7/G5（带重要参数的多项目监护仪）发布II级（中度）召回，编号为2-13098。该召回涉及使用这些设备的医疗机构。应查阅PMDA通知和制造商沟通内容，了解具体安全原因及受影响序列号。用户应按照日本光电的整改指示进行检查、修理或更换。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13098",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-23",
+      "detected_date": "2026-12-23T23:39:55Z",
+      "importance": "medium",
+      "tags": [
+        "pmda_recall",
+        "class_ii",
+        "bedside_monitor",
+        "nihon_kohden",
+        "medical_device_safety"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261223_pmda_class_ii_recall_2_13096_opmi_lumera_i_portable_surgical",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall #2-13096: OPMI Lumera i Portable Surgical Microscope - Carl Zeiss Meditec",
+        "zh": "PMDA II类召回 #2-13096：卡尔蔡司 OPMI Lumera i 便携式手术显微镜"
+      },
+      "summary": {
+        "en": "The Japanese PMDA has issued a Class II recall (No. 2-13096) for the OPMI Lumera i, a portable surgical microscope manufactured by Carl Zeiss Meditec K.K. This moderate-risk recall affects users of this surgical microscope in Japan. Healthcare facilities and regulatory professionals should consult the PMDA notice for the specific safety issue and follow the manufacturer's corrective action, inspection, or return/replacement instructions.",
+        "zh": "日本PMDA已发布II类召回（编号2-13096），涉及卡尔蔡司医疗株式会社制造的便携式手术显微镜OPMI Lumera i。此次为中等风险召回，影响日本使用该设备的医疗机构。相关方应查阅PMDA通知了解具体安全原因，并遵循制造商的检查、纠正措施或退回/更换指示。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13096",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-21",
+      "detected_date": "2026-12-23T23:40:07Z",
+      "importance": "medium",
+      "tags": [
+        "pmda",
+        "class_ii_recall",
+        "surgical_microscope",
+        "opmi_lumera_i",
+        "carl_zeiss_meditec"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
+    {
+      "id": "japan_pmda_20261223_pmda_class_ii_recall_2_13095_ydm_handy_torch_dental_burner",
+      "framework": "japan_pmda",
+      "category": "safety_communication",
+      "title": {
+        "en": "PMDA Class II Recall #2-13095: YDM Handy Torch Dental Burner",
+        "zh": "PMDA II类召回 #2-13095：YDM手持式牙科用燃烧器"
+      },
+      "summary": {
+        "en": "Japan's PMDA has issued a Class II recall (No. 2-13095) for the Handy Torch, a dental burner manufactured by YDM Corporation. The recall affects dental healthcare facilities using this device. Users should check the PMDA recall notice and follow YDM's recall instructions, including quarantining and returning affected units.",
+        "zh": "日本PMDA已发布株式会社YDM生产的牙科用燃烧器“Handy Torch”的II类召回（编号2-13095）。该召回涉及使用该器械的牙科医疗机构。相关用户应查阅PMDA召回通知，遵循YDM的召回指示，包括隔离并退回受影响设备。"
+      },
+      "source_url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13095",
+      "source_name": "PMDA (Japan)",
+      "published_date": "2026-12-21",
+      "detected_date": "2026-12-23T23:40:15Z",
+      "importance": "medium",
+      "tags": [
+        "pmda_recall",
+        "class_ii",
+        "dental_device"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "japan_pmda_20261216_class_ii_1_2",
       "framework": "japan_pmda",

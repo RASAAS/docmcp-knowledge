@@ -1,7 +1,33 @@
 {
   "framework": "korea_mfds",
-  "last_updated": "2026-07-01T15:22:14Z",
+  "last_updated": "2026-12-23T23:40:25Z",
   "items": [
+    {
+      "id": "korea_mfds_20261223_mfds_issues_guideline_on_clinical_trials_for_early_alzheimer",
+      "framework": "korea_mfds",
+      "category": "regulation_update",
+      "title": {
+        "en": "MFDS Issues Guideline on Clinical Trials for Early Alzheimer’s Disease",
+        "zh": "韩国MFDS发布早期阿尔茨海默病临床试验指南"
+      },
+      "summary": {
+        "en": "The Ministry of Food and Drug Safety (MFDS) has issued a new guideline on clinical trials for early Alzheimer’s disease. The guideline outlines regulatory expectations for trial design, endpoints, and patient selection for sponsors developing therapies in this area. Regulatory affairs professionals should review the document to align upcoming protocols with MFDS requirements.",
+        "zh": "韩国食品药品安全部（MFDS）发布了一份针对早期阿尔茨海默病临床试验的指南。该文件说明了监管机构对试验设计、终点指标和患者选择的期望，适用于开发早期阿尔茨海默病疗法的申办方。法规事务人员应审查该指南，确保试验方案符合MFDS要求。"
+      },
+      "source_url": "https://www.mfds.go.kr/eng/brd/m_61/view.do?seq=206&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&page=1",
+      "source_name": "MFDS (Korea)",
+      "published_date": "2026-12-23",
+      "detected_date": "2026-12-23T23:40:25Z",
+      "importance": "high",
+      "tags": [
+        "mfds",
+        "clinical_trials",
+        "alzheimers_disease",
+        "regulatory_guideline"
+      ],
+      "related_docs": [],
+      "status": "published"
+    },
     {
       "id": "korea_mfds_20260701_mfds_launches_innovative_medical_product_fast_track_review_w",
       "framework": "korea_mfds",
